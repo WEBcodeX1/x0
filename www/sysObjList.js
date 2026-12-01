@@ -500,7 +500,7 @@ sysList.prototype.renderPage = function()
     this.renderRows();
 
     //- process navigation / pages
-    if (Attributes.Navigation !== undefined) {
+    if (Attributes.Navigation !== undefined && Attributes.Navigation == true) {
         this.PaginationObject.update();
     }
 
@@ -658,9 +658,14 @@ sysList.prototype.syncRuntimeData = function()
     let i = 0;
     for (const Row of this.RowItems) {
         for (const ColumnObj of Row.ColItems) {
-            const SetValue = ColumnObj.RuntimeGetDataFunc();
-            //console.debug('::sysList syncRuntimeData() ColumnObj:%o SetValue:%o', ColumnObj, SetValue);
-            this.RuntimeData[i][ColumnObj.KeyID] = SetValue;
+            try {
+                const SetValue = ColumnObj.RuntimeGetDataFunc();
+                //console.debug('::sysList syncRuntimeData() ColumnObj:%o SetValue:%o', ColumnObj, SetValue);
+                this.RuntimeData[i][ColumnObj.KeyID] = SetValue;
+            }
+            catch(err) {
+                console.debug('::sysList syncRuntimeData() column object is static:', err);
+            }
         }
         ++i;
     }
@@ -784,7 +789,7 @@ sysList.prototype.appendData = function(Data)
 
     //- only set data where data key exists in columnIDs
     let AppendRowData = this.convertObjectDataKeyValue(Data);
-    console.debug('::appendData AppendRowObj:%o', AppendRowData);
+    console.debug('::appendData Data:%o AppendRowData:%o', Data, AppendRowData);
 
     //- check validity of append data
     if (this.checkMaxRows(ErrorObj) == false) { return; }
