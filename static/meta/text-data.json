@@ -1321,8 +1321,8 @@
     "TXT.HEADER.EXAMPLE.OVERLAY": {
         "id": "TXT.HEADER.EXAMPLE.OVERLAY",
         "group": "header",
-        "value_de": "Beispiel Overlay - Mitarbeiter Daten bearbeiten",
-        "value_en": "Example Overlay - Edit Worker Data"
+        "value_de": "Beispiel Overlay - Personalfragebogen (Deutschland)",
+        "value_en": "Example Overlay - Personnel Questionnaire (Germany)"
     },
     "TXT.HEADER.EXAMPLE.DRAGDROP": {
         "id": "TXT.HEADER.EXAMPLE.DRAGDROP",
@@ -1635,5 +1635,947 @@
         "group": "error",
         "value_de": "Das Interval Minimum muss zwischen 100 und 500 liegen, Erhöhung innerhalb 1 bis 10",
         "value_en": "The interval minimum must be between 100 and 500, increase value between 1 and 10"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.PERSONAL_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.PERSONAL_DATA",
+        "group": "tab",
+        "value_de": "Persönliche Angaben",
+        "value_en": "Personal Data"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.BANK_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.BANK_DATA",
+        "group": "tab",
+        "value_de": "Bank Daten",
+        "value_en": "Bank Data"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONTRACT_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONTRACT_DATA",
+        "group": "tab",
+        "value_de": "Vertrags Daten",
+        "value_en": "Contract Data"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.SCHOOL_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.SCHOOL_DATA",
+        "group": "tab",
+        "value_de": "Schule",
+        "value_en": "School"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.WORKING_HOURS": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.WORKING_HOURS",
+        "group": "tab",
+        "value_de": "Arbeitszeit",
+        "value_en": "Working Hours"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.TAX_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.TAX_DATA",
+        "group": "tab",
+        "value_de": "Steuer/Versicherung",
+        "value_en": "Tax/Insurance"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ASSETS_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ASSETS_DATA",
+        "group": "tab",
+        "value_de": "Vermögenswerte",
+        "value_en": "Assets"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ADDITIONAL_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ADDITIONAL_DATA",
+        "group": "tab",
+        "value_de": "Weitere Daten",
+        "value_en": "Additional Data"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONCLUSION": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONCLUSION",
+        "group": "tab",
+        "value_de": "Abschluss",
+        "value_en": "Conclusion"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PERSONAL_NR": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PERSONAL_NR",
+        "group": "form-label",
+        "value_de": "Personalnummer",
+        "value_en": "Employee Number"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_NAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_NAME",
+        "group": "form-label",
+        "value_de": "Familienname",
+        "value_en": "Family Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_FIRSTNAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_FIRSTNAME",
+        "group": "form-label",
+        "value_de": "Vorname",
+        "value_en": "First Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHNAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHNAME",
+        "group": "form-label",
+        "value_de": "Geburtsname",
+        "value_en": "Birth Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHDATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHDATE",
+        "group": "form-label",
+        "value_de": "Geburtsdatum",
+        "value_en": "Birth Date"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_CITY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_CITY",
+        "group": "form-label",
+        "value_de": "Geburtsstadt",
+        "value_en": "Birth City"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_COUNTRY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_COUNTRY",
+        "group": "form-label",
+        "value_de": "Geburtsland",
+        "value_en": "Birth Country"
+    },
+    "TXT.EXAMPLES.OVERLAY.COUNTRY.GERMANY": {
+        "id": "TXT.EXAMPLES.OVERLAY.COUNTRY.GERMANY",
+        "group": "pulldown-option",
+        "value_de": "Deutschland",
+        "value_en": "Germany"
+    },
+    "TXT.EXAMPLES.OVERLAY.COUNTRY.ENGLAND": {
+        "id": "TXT.EXAMPLES.OVERLAY.COUNTRY.ENGLAND",
+        "group": "pulldown-option",
+        "value_de": "England",
+        "value_en": "Great Britain"
+    },
+    "TXT.EXAMPLES.OVERLAY.COUNTRY.USA": {
+        "id": "TXT.EXAMPLES.OVERLAY.COUNTRY.USA",
+        "group": "pulldown-option",
+        "value_de": "Amerika",
+        "value_en": "United States of America"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.NATIONALITY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.NATIONALITY",
+        "group": "form-label",
+        "value_de": "Staatsangehörigkeit",
+        "value_en": "Nationality"
+    },
+    "TXT.EXAMPLES.OVERLAY.NATIONALITY.GERMAN": {
+        "id": "TXT.EXAMPLES.OVERLAY.NATIONALITY.GERMAN",
+        "group": "pulldown-option",
+        "value_de": "Deutsch",
+        "value_en": "German"
+    },
+    "TXT.EXAMPLES.OVERLAY.NATIONALITY.TURKISH": {
+        "id": "TXT.EXAMPLES.OVERLAY.NATIONALITY.TURKISH",
+        "group": "pulldown-option",
+        "value_de": "Türkisch",
+        "value_en": "Turkish"
+    },
+    "TXT.EXAMPLES.OVERLAY.NATIONALITY.ITALIAN": {
+        "id": "TXT.EXAMPLES.OVERLAY.NATIONALITY.ITALIAN",
+        "group": "pulldown-option",
+        "value_de": "Italienisch",
+        "value_en": "Italian"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.MARITAL_STATUS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.MARITAL_STATUS",
+        "group": "form-label",
+        "value_de": "Familienstand",
+        "value_en": "Marital Status"
+    },
+    "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.SINGLE": {
+        "id": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.SINGLE",
+        "group": "pulldown-option",
+        "value_de": "Ledig",
+        "value_en": "Single"
+    },
+    "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.MARRIED": {
+        "id": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.MARRIED",
+        "group": "pulldown-option",
+        "value_de": "Verheiratet",
+        "value_en": "Married"
+    },
+    "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.WIDOWED": {
+        "id": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.WIDOWED",
+        "group": "pulldown-option",
+        "value_de": "Verwitwet",
+        "value_en": "Widowed"
+    },
+    "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.DIVORCED": {
+        "id": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.DIVORCED",
+        "group": "pulldown-option",
+        "value_de": "Geschieden",
+        "value_en": "Divorced"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.GENDER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.GENDER",
+        "group": "form-label",
+        "value_de": "Geschlecht",
+        "value_en": "Gender"
+    },
+    "TXT.EXAMPLES.OVERLAY.GENDER.INDEFINITE": {
+        "id": "TXT.EXAMPLES.OVERLAY.GENDER.INDEFINITE",
+        "group": "pulldown-option",
+        "value_de": "Unbestimmt",
+        "value_en": "Indefinite"
+    },
+    "TXT.EXAMPLES.OVERLAY.GENDER.MALE": {
+        "id": "TXT.EXAMPLES.OVERLAY.GENDER.MALE",
+        "group": "pulldown-option",
+        "value_de": "Männlich",
+        "value_en": "Male"
+    },
+    "TXT.EXAMPLES.OVERLAY.GENDER.FEMALE": {
+        "id": "TXT.EXAMPLES.OVERLAY.GENDER.FEMALE",
+        "group": "pulldown-option",
+        "value_de": "Weiblich",
+        "value_en": "Female"
+    },
+    "TXT.EXAMPLES.OVERLAY.GENDER.DIVERSE": {
+        "id": "TXT.EXAMPLES.OVERLAY.GENDER.DIVERSE",
+        "group": "pulldown-option",
+        "value_de": "Divers",
+        "value_en": "Diverse"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.DISABLED": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.DISABLED",
+        "group": "form-label",
+        "value_de": "Schwerbehindert",
+        "value_en": "Severly Disabled"
+    },
+    "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE": {
+        "id": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
+        "group": "pulldown-option",
+        "value_de": "Nein",
+        "value_en": "No"
+    },
+    "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE": {
+        "id": "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE",
+        "group": "pulldown-option",
+        "value_de": "Ja",
+        "value_en": "Yes"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NAME",
+        "group": "form-label",
+        "value_de": "Straßenname",
+        "value_en": "Street Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NR": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NR",
+        "group": "form-label",
+        "value_de": "Nummer",
+        "value_en": "Number"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ZIPCODE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ZIPCODE",
+        "group": "form-label",
+        "value_de": "Postleitzahl",
+        "value_en": "Zipcode"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CITY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CITY",
+        "group": "form-label",
+        "value_de": "Stadt",
+        "value_en": "City"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.INSURANCE_ID": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.INSURANCE_ID",
+        "group": "form-label",
+        "value_de": "Versicherungsnummer gemäß SV-Ausweis",
+        "value_en": "Insurance Number (SV-ID)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BANK_IBAN": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BANK_IBAN",
+        "group": "form-label",
+        "value_de": "IBAN",
+        "value_en": "IBAN"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BANK_BIC": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BANK_BIC",
+        "group": "form-label",
+        "value_de": "BIC",
+        "value_en": "BIC"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BANK_DIFFERENT_OWNER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BANK_DIFFERENT_OWNER",
+        "group": "form-label",
+        "value_de": "Abweichender Kontoinhaber",
+        "value_en": "Different Account Owner"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_START_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_START_DATE",
+        "group": "form-label",
+        "value_de": "Eintrittsdatum",
+        "value_en": "Start Date"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_MAIN_OCCUPATION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_MAIN_OCCUPATION",
+        "group": "form-label",
+        "value_de": "Haupt/Nebenbeschäftigung",
+        "value_en": "Main Occupation/Secondary Employment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_INITIAL_ENTRY_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_INITIAL_ENTRY_DATE",
+        "group": "form-label",
+        "value_de": "Ersteintrittsdatum",
+        "value_en": "Date of Initial Entry"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXERCISED_ACTIVITY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXERCISED_ACTIVITY",
+        "group": "form-label",
+        "value_de": "Ausgeübte Tätigkeit",
+        "value_en": "Exercised Activity"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EMPLOYMENT_ENTERPRISE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EMPLOYMENT_ENTERPRISE",
+        "group": "form-label",
+        "value_de": "Beschäftigungsbetrieb",
+        "value_en": "Employment Enterprise"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_JOB_TITLE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_JOB_TITLE",
+        "group": "form-label",
+        "value_de": "Berufsbezeichnung",
+        "value_en": "Job Title"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD",
+        "group": "form-label",
+        "value_de": "Probezeit",
+        "value_en": "Probationary Period"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD_DURATION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD_DURATION",
+        "group": "form-label",
+        "value_de": "Dauer Probezeit",
+        "value_en": "Probationary Period Duration"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_CONTRACTS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_CONTRACTS",
+        "group": "form-label",
+        "value_de": "Weitere Beschäftigungen",
+        "value_en": "Existing Contracts"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_MINOR_EMPLOYMENT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_MINOR_EMPLOYMENT",
+        "group": "form-label",
+        "value_de": "Geringfügige Beschäftigung?",
+        "value_en": "Minor Employment?"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_COST_CENTER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_COST_CENTER",
+        "group": "form-label",
+        "value_de": "Kostenstelle",
+        "value_en": "Cost Center"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_DEPARTMENT_NUMBER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_DEPARTMENT_NUMBER",
+        "group": "form-label",
+        "value_de": "Abteilungsnummer",
+        "value_en": "Department Number"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_DEGREE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_DEGREE",
+        "group": "form-label",
+        "value_de": "Höchster Schulabschluss",
+        "value_en": "Highest School Degree"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_PROFESSIONAL_TRAINING": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_PROFESSIONAL_TRAINING",
+        "group": "form-label",
+        "value_de": "Höchste Berufsausbildung",
+        "value_en": "Highest Professional Training"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING",
+        "group": "form-label",
+        "value_de": "Berufsausbildung",
+        "value_en": "Professional Training"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_START_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_START_DATE",
+        "group": "form-label",
+        "value_de": "Beginn der Ausbildung",
+        "value_en": "Professional Training Start"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_END_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_END_DATE",
+        "group": "form-label",
+        "value_de": "Voraussichtliches Ende der Ausbildung",
+        "value_en": "Professional Training Expected End"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS",
+        "group": "form-label",
+        "value_de": "Wöchentliche Arbeitszeit",
+        "value_en": "Weekly Working Hours"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_FULLTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_FULLTIME",
+        "group": "form-label",
+        "value_de": "Vollzeit/Teilzeit",
+        "value_en": "Fulltime/Part-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_DAYS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_DAYS",
+        "group": "form-label",
+        "value_de": "Urlaubsanspruch (Tage)",
+        "value_en": "Vacation (Days)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_DISTRIBUTION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_DISTRIBUTION",
+        "group": "form-label",
+        "value_de": "Verteilung",
+        "value_en": "Distribution"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_TYPE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_TYPE",
+        "group": "form-label",
+        "value_de": "Vertragsform",
+        "value_en": "Contract Type"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_FIXED_TERM_CONCLUSION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_FIXED_TERM_CONCLUSION",
+        "group": "form-label",
+        "value_de": "Schriftlicher Abschluss befristeter Vertrag",
+        "value_en": "Fixed Term Conclusion"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_PURPOSE_TERM": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_PURPOSE_TERM",
+        "group": "form-label",
+        "value_de": "Zweckbefristung",
+        "value_en": "Fixed Purpose Term"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_TERM_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_TERM_DATE",
+        "group": "form-label",
+        "value_de": "Befristung Arbeitsvertrag zum",
+        "value_en": "Fixed Term Date"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.EMPLOYMENT_CONCLUSION_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.EMPLOYMENT_CONCLUSION_DATE",
+        "group": "form-label",
+        "value_de": "Abschluss Arbeitsvertrag am",
+        "value_en": "Conclusion Date"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.TAX_ID": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_ID",
+        "group": "form-label",
+        "value_de": "Steuer-ID",
+        "value_en": "Tax-ID"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CLASS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CLASS",
+        "group": "form-label",
+        "value_de": "Steuerklasse/Faktor",
+        "value_en": "Tax Class"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CHILD_ALLOWANCE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CHILD_ALLOWANCE",
+        "group": "form-label",
+        "value_de": "Kinderfreibeträge",
+        "value_en": "Child Tax Allowances"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.TAX_DENOMINATION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_DENOMINATION",
+        "group": "form-label",
+        "value_de": "Konfession",
+        "value_en": "Denomination"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_TYPE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_TYPE",
+        "group": "form-label",
+        "value_de": "Krankenversicherungs-Typ",
+        "value_en": "Healthinsurance Type"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_COMPANY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_COMPANY",
+        "group": "form-label",
+        "value_de": "Name Krankenversicherung",
+        "value_en": "Healthinsurance Company"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_KV": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_KV",
+        "group": "form-label",
+        "value_de": "KV",
+        "value_en": "KV"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_RV": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_RV",
+        "group": "form-label",
+        "value_de": "RV",
+        "value_en": "RV"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_AV": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_AV",
+        "group": "form-label",
+        "value_de": "AV",
+        "value_en": "AV"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_PV": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_PV",
+        "group": "form-label",
+        "value_de": "PV",
+        "value_en": "PV"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_UV_RISK_TARIFF": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_UV_RISK_TARIFF",
+        "group": "form-label",
+        "value_de": "UV Gefahrentarif",
+        "value_en": "UV Risk Tariff"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_RECEIVER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_RECEIVER",
+        "group": "form-label",
+        "value_de": "Empfänger",
+        "value_en": "Receiver"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AMMOUNT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AMMOUNT",
+        "group": "form-label",
+        "value_de": "Betrag (€)",
+        "value_en": "Ammount (€)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_SINCE_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_SINCE_DATE",
+        "group": "form-label",
+        "value_de": "Empfang seit",
+        "value_en": "Assets received since"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_CONTRACT_ID": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_CONTRACT_ID",
+        "group": "form-label",
+        "value_de": "Vertragsnummer",
+        "value_en": "Contract ID"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_IBAN": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_IBAN",
+        "group": "form-label",
+        "value_de": "IBAN",
+        "value_en": "IBAN"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_BIC": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_BIC",
+        "group": "form-label",
+        "value_de": "BIC",
+        "value_en": "BIC"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AG_PORTION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AG_PORTION",
+        "group": "form-label",
+        "value_de": "AG-Anteil (Höhe mtl/€)",
+        "value_en": "AG-Portion (monthly/€)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_MON": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_MON",
+        "group": "form-label",
+        "value_de": "Mo",
+        "value_en": "Mon"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_TUE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_TUE",
+        "group": "form-label",
+        "value_de": "Di",
+        "value_en": "Tue"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_WED": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_WED",
+        "group": "form-label",
+        "value_de": "Mi",
+        "value_en": "Wed"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_THU": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_THU",
+        "group": "form-label",
+        "value_de": "Do",
+        "value_en": "Thu"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_FRI": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_FRI",
+        "group": "form-label",
+        "value_de": "Fr",
+        "value_en": "Fri"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SAT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SAT",
+        "group": "form-label",
+        "value_de": "Sa",
+        "value_en": "Sat"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SUN": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SUN",
+        "group": "form-label",
+        "value_de": "So",
+        "value_en": "Sun"
+    },
+    "TXT.EXAMPLES.OVERLAY.OCCUPATION_MAIN": {
+        "id": "TXT.EXAMPLES.OVERLAY.OCCUPATION_MAIN",
+        "group": "pulldown-option",
+        "value_de": "Hauptbeschäftigung",
+        "value_en": "Main Occupation"
+    },
+    "TXT.EXAMPLES.OVERLAY.OCCUPATION_SECONDARY": {
+        "id": "TXT.EXAMPLES.OVERLAY.OCCUPATION_SECONDARY",
+        "group": "pulldown-option",
+        "value_de": "Nebenbeschäftigung",
+        "value_en": "Secondary Employment"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.NONE": {
+        "id": "TXT.EXAMPLES.OVERLAY.OCCUPATION_SECONDARY",
+        "group": "pulldown-option",
+        "value_de": "Kein Schulabschluss",
+        "value_en": "No School Leaving Qualification"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.LOWER_SECONDARY_SCHOOL": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.LOWER_SECONDARY_SCHOOL",
+        "group": "pulldown-option",
+        "value_de": "Haupt-/Volksschule",
+        "value_en": "Secondary School"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.INTERMEDIATE_SCHOOL": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.INTERMEDIATE_SCHOOL",
+        "group": "pulldown-option",
+        "value_de": "Mittlere Reife",
+        "value_en": "Intermediate School"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.HIGH_SCHOOL": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.HIGH_SCHOOL",
+        "group": "pulldown-option",
+        "value_de": "Abitur/Fachabitur",
+        "value_en": "High School"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.NONE": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.NONE",
+        "group": "pulldown-option",
+        "value_de": "Ohne Abschluss",
+        "value_en": "Without a degree"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.RECOGNIZED_TRAINING": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.RECOGNIZED_TRAINING",
+        "group": "pulldown-option",
+        "value_de": "Anerkannte Ausbildung",
+        "value_en": "Recognized Training"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.MASTER": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.MASTER",
+        "group": "pulldown-option",
+        "value_de": "Meister/Techniker",
+        "value_en": "Master"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.BACHELOR": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.BACHELOR",
+        "group": "pulldown-option",
+        "value_de": "Bachelor",
+        "value_en": "Bachelor"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.DIPLOMA": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.DIPLOMA",
+        "group": "pulldown-option",
+        "value_de": "Diploma",
+        "value_en": "Diploma"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.PROMOTION": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.PROMOTION",
+        "group": "pulldown-option",
+        "value_de": "Promotion",
+        "value_en": "Promotion"
+    },
+    "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.FULLTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.FULLTIME",
+        "group": "pulldown-option",
+        "value_de": "Vollzeit",
+        "value_en": "Full-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.PARTTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.PARTTIME",
+        "group": "pulldown-option",
+        "value_de": "Teilzeit",
+        "value_en": "Part-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_FULLTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_FULLTIME",
+        "group": "pulldown-option",
+        "value_de": "Unbefristet, Vollzeit",
+        "value_en": "Indefinite, Full-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_PARTTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_PARTTIME",
+        "group": "pulldown-option",
+        "value_de": "Unbefristet, Teilzeit",
+        "value_en": "Indefinite, Part-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_FULLTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_FULLTIME",
+        "group": "pulldown-option",
+        "value_de": "Befristet, Vollzeit",
+        "value_en": "Fixed Term, Full-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_PARTTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_PARTTIME",
+        "group": "pulldown-option",
+        "value_de": "Befristet, Teilzeit",
+        "value_en": "Fixed Term, Part-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PUBLIC_HEALTH_INSURANCE": {
+        "id": "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PUBLIC_HEALTH_INSURANCE",
+        "group": "pulldown-option",
+        "value_de": "Gesetzlich",
+        "value_en": "Public"
+    },
+    "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PRIVATE_HEALTH_INSURANCE": {
+        "id": "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PRIVATE_HEALTH_INSURANCE",
+        "group": "pulldown-option",
+        "value_de": "Privat",
+        "value_en": "Private"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.SEQUENCE_NR": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.SEQUENCE_NR",
+        "group": "table-header",
+        "value_de": "Nr.",
+        "value_en": "Nr."
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_DETAIL": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_DETAIL",
+        "group": "table-header",
+        "value_de": "Bezeichnung/Ausbildungsjahr",
+        "value_en": "Designation/Year"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_AMMOUNT": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_AMMOUNT",
+        "group": "table-header",
+        "value_de": "Betrag (€)",
+        "value_en": "Ammount (€)"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.HOURLY_WAGE": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.HOURLY_WAGE",
+        "group": "table-header",
+        "value_de": "Stundenlohn",
+        "value_en": "Hourly Wage"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_VALID_FROM": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_VALID_FROM",
+        "group": "table-header",
+        "value_de": "Gültig ab",
+        "value_en": "Valid from"
+    },
+    "TXT.BUTTON.EXAMPLE.OVERLAY.PAYMENT_ADD": {
+        "id": "TXT.BUTTON.EXAMPLE.OVERLAY.PAYMENT_ADD",
+        "group": "button",
+        "value_de": "Beschäftigung hinzufügen",
+        "value_en": "Add Payment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_DETAIL": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_DETAIL",
+        "group": "form-label",
+        "value_de": "Bezeichnung/Ausbildungsjahr",
+        "value_en": "Designation/Year"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_AMMOUNT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_AMMOUNT",
+        "group": "form-label",
+        "value_de": "Betrag (€)",
+        "value_en": "Ammount (€)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_HOURLY_WAGE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_HOURLY_WAGE",
+        "group": "form-label",
+        "value_de": "Stundenlohn",
+        "value_en": "Hourly Wage"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_VALID_FROM": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_VALID_FROM",
+        "group": "form-label",
+        "value_de": "Gültig ab",
+        "value_en": "Valid from"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_REMOVE": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_REMOVE",
+        "group": "table-header",
+        "value_de": "Entfernen",
+        "value_en": "Remove"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_NAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_NAME",
+        "group": "table-header",
+        "value_de": "Kind Name",
+        "value_en": "Child Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_FIRSTNAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_FIRSTNAME",
+        "group": "table-header",
+        "value_de": "Kind Vorname",
+        "value_en": "Child Firstname"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_BIRTHDATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_BIRTHDATE",
+        "group": "table-header",
+        "value_de": "Geburtsdatum",
+        "value_en": "Date of Birth"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_NAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_NAME",
+        "group": "form-label",
+        "value_de": "Kind Nachname",
+        "value_en": "Child Surename"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_FIRSTNAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_FIRSTNAME",
+        "group": "form-label",
+        "value_de": "Kind Vorname",
+        "value_en": "Child Firstname"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_BIRTHDATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_BIRTHDATE",
+        "group": "form-label",
+        "value_de": "Kind Geburtsdatum",
+        "value_en": "Child Birthdate"
+    },
+    "TXT.BUTTON.EXAMPLE.OVERLAY.CHILD_ADD": {
+        "id": "TXT.BUTTON.EXAMPLE.OVERLAY.CHILD_ADD",
+        "group": "button",
+        "value_de": "Kind hinzufügen",
+        "value_en": "Add Child"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_FROM": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_FROM",
+        "group": "table-header",
+        "value_de": "Vorbeschäftigung von",
+        "value_en": "Prior Employment Start"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_UNTIL": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_UNTIL",
+        "group": "table-header",
+        "value_de": "Vorbeschäftigung bis",
+        "value_en": "Prior Employment End"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_TYPE": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_TYPE",
+        "group": "table-header",
+        "value_de": "Art der Beschäftigung",
+        "value_en": "Employment Type"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_DAYS": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_DAYS",
+        "group": "table-header",
+        "value_de": "Anzahl Beschäftigungstage",
+        "value_en": "Employment Days"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_FROM": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_FROM",
+        "group": "form-label",
+        "value_de": "Zeitraum von",
+        "value_en": "Employment from"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_UNTIL": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_UNTIL",
+        "group": "form-label",
+        "value_de": "Zeitraum bis",
+        "value_en": "Employment until"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_TYPE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_TYPE",
+        "group": "form-label",
+        "value_de": "Art der Beschäftigung",
+        "value_en": "Employment Type"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_DAYS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_DAYS",
+        "group": "form-label",
+        "value_de": "Anzahl Beschäftigungstage",
+        "value_en": "Employment Days"
+    },
+    "TXT.BUTTON.EXAMPLE.OVERLAY.PRIOREMPLOYMENT_ADD": {
+        "id": "TXT.BUTTON.EXAMPLE.OVERLAY.PRIOREMPLOYMENT_ADD",
+        "group": "button",
+        "value_de": "Vorbeschäftigungszeit hinzufügen",
+        "value_en": "Add Prior Employment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_HEADER",
+        "group": "header",
+        "value_de": "Erklärung und Unterschriften",
+        "value_en": "Conclusion and Signatures"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT",
+        "group": "paragraph-text",
+        "value_de": "<b>Erklärung der beschäftigten Person:</b> ich versichere, dass die vorstehende Angaben der Wahrheit entsprechen. Ich verpflichte mich, meinem Arbeitgeber alle Änderungen, insbesondere in Bezug auf weitere Beschäftigungen (in Bezug auf Art, Dauer und Entgelt) unverzüglich mitzuteilen.",
+        "value_en": "<b>Declaration of the employee:</b> I assure that ..."
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_PAYMENT_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_PAYMENT_HEADER",
+        "group": "header",
+        "value_de": "Entlohnung",
+        "value_en": "Payment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_ACCUMULATION_BENEFITS_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_ACCUMULATION_BENEFITS_HEADER",
+        "group": "header",
+        "value_de": "Vermögenswirksame Leistungen",
+        "value_en": "Capital Accumulation Benefits"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CHILDREN_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CHILDREN_HEADER",
+        "group": "header",
+        "value_de": "Kinder",
+        "value_en": "Children"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CARS_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CARS_HEADER",
+        "group": "header",
+        "value_de": "Genutzte Kraftfahrzeuge",
+        "value_en": "Used Motor Vehicles"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_PRIOR_EMPLOYMENT_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_PRIOR_EMPLOYMENT_HEADER",
+        "group": "header",
+        "value_de": "Steuerpflichtige Vorbeschäftigungszeiten",
+        "value_en": "Taxable Periods of Prior Employment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGN": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGN",
+        "group": "label",
+        "value_de": "Signatur",
+        "value_en": "Signature"
+    },
+    "TXT.BUTTON.EXAMPLE.OVERLAY.CONCLUSION_PKCS_SIGN": {
+        "id": "TXT.BUTTON.EXAMPLE.OVERLAY.CONCLUSION_PKCS_SIGN",
+        "group": "label",
+        "value_de": "PKCS signieren",
+        "value_en": "PKCS sign"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNATURE_UPLOAD": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNATURE_UPLOAD",
+        "group": "label",
+        "value_de": "Signatur Upload",
+        "value_en": "Upload Signature"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNED_AT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNED_AT",
+        "group": "label",
+        "value_de": "Unterzeichnungs-Datum",
+        "value_en": "Date of Signing"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_WORKER_SIGNATURE_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_WORKER_SIGNATURE_HEADER",
+        "group": "header",
+        "value_de": "Unterschrift Arbeitnehmer",
+        "value_en": "Employee Signature"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_EMPLOYERS_SIGNATURE_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_EMPLOYERS_SIGNATURE_HEADER",
+        "group": "header",
+        "value_de": "Unterschrift Arbeitgeber",
+        "value_en": "Employer's Signature"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_MINORS_SIGNATURE_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_MINORS_SIGNATURE_HEADER",
+        "group": "header",
+        "value_de": "Unterschrift gesetzlicher Vertreter",
+        "value_en": "Legal Representative Signature"
+    },
+    "TXT.NOTIFYMSG.SAVE_WORKER_DATA": {
+        "id": "TXT.NOTIFYMSG.SAVE_WORKER_DATA",
+        "group": "notify-indicator",
+        "value_de": "Personalfragebogen speichern",
+        "value_en": "Save Personnel Questionnaire"
     }
 }
