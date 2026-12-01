@@ -33,6 +33,8 @@ function sysObjButtonInternal()
 sysObjButtonInternal.prototype = new sysBaseObject();
 
 sysObjButtonInternal.prototype.init = sysObjButton.prototype.init;
+sysObjButtonInternal.prototype.enable = sysObjButton.prototype.enable;
+sysObjButtonInternal.prototype.disable = sysObjButton.prototype.disable;
 sysObjButtonInternal.prototype.validateForm = sysObjButton.prototype.validateForm;
 
 sysObjButtonInternal.prototype.processActions = sysObjButton.prototype.processActions;
