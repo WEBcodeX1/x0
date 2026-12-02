@@ -726,20 +726,20 @@
     "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START",
         "group": "infobox-text",
-        "value_de": "Overlay",
-        "value_en": "Overlay"
+        "value_de": "Der Unterabschnitt für Overlay-Beispiele demonstriert das <b>globale Overlay</b>, das sich vollständig über jedem anderen <b>x0-screen</b> öffnet. Es existieren zwar noch weitere Overlay-Typen, diese sind jedoch nicht Gegenstand dieses Abschnitts.",
+        "value_en": "The overlay examples subsection demonstrates the <b>global overlay</b> that opens completely on top of any other <b>x0-screen</b>. While other overlay types exist, they are beyond the scope of this section."
     },
     "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Overlay",
-        "value_en": "Overlay"
+        "value_de": "Um schließlich das globale Overlay zu öffnen: 1. Daten in das Formular eingeben, 2. per Rechtsklick in die Zwischenablage kopieren, 3. Daten an die rechte Tabelle anhängen (Rechtsklick auf den Tabellenkopf und <i>Daten anhängen</i> auswählen), 4. Rechtsklick auf eine Tabellenzeile und <i>Im Overlay editieren</i> auswählen.",
+        "value_en": "To finally open the global overlay: 1. enter data into the form, 2. copy (right-click) to the clipboard, 3. append data to the right-hand table (right-click on the table header and select Append Data), 4. right-click on a data containing table row and select Edit in Overlay."
     },
     "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Overlay",
-        "value_en": "Overlay"
+        "value_de": "Neben dem <b>globalen Overlay</b> unterstützt das <b>x0-framework</b> auch kontextgesteuerte Overlay-Typen, die sich dynamisch an der aktuellen Position des Mauszeigers ausrichten. Diese kontextbezogenen Overlays sind unter dem Menüpunkt <b>Examples/Editable Templates</b> zu finden.",
+        "value_en": "In addition to the <b>global overlay</b>, the <b>x0-framework</b> also supports context-driven overlay types that dynamically align themselves with the current mouse cursor position. You can explore and test these contextual overlays in action under the <b>Examples/Editable Templates</b> menu item."
     },
     "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH3": {
         "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH3",
