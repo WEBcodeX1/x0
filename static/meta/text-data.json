@@ -660,20 +660,20 @@
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "In den nachfolgenden ... wird das x0-framework und seine Features ...",
-        "value_en": "The following demonstration will show what the <b>x0-framework</b> is capable of. Here, on the introduction <b>x0-screen</b>, it is demonstrated how easy it is using some very basic <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b> and <b>DivUnique</b>) in combination with the <b>x0-skeleton</b> positioning system to setup two simple <i>Bootstrap 5.3</i> containers and combining <i>Fontawesome Icons</i> side by side."
+        "value_de": "Die folgende Demonstration zeigt, wozu das <b>x0-framework</b> in der Lage ist. Auf diesem einführenden <b>x0-screen</b> siehst du, wie einfach es ist, grundlegende <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b> und <b>Div</b>) in Kombination mit dem <b>x0-skeleton</b>-Positionierungssystem zu verwenden, um zwei einfache <i>Bootstrap 5.3</i>-Container und <i>Font Awesome</i>-Icons nebeneinander darzustellen.",
+        "value_en": "The following demonstration will show what the <b>x0-framework</b> is capable of. On this introductory <b>x0-screen</b>, you'll see how easy it is to use basic <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b>, and <b>Div</b>) in combination with the <b>x0-skeleton</b> positioning system to set up two simple <i>Bootstrap 5.3</i> containers and combine <i>Font Awesome</i> icons side-by-side."
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "In den nachfolgenden ... wird das x0-framework und seine Features ...",
-        "value_en": "You should also make use of your own custom, programmatic <b>x0-system-objects</b> (JavaScript Classes); with a strict, clean OOP model (System Base Classes / Inheritance) they open up a new dimension of dynamic real-time object creation / combination / interaction - without contacting the backend at all."
+        "value_de": "Die Nutzung deiner eigenen, programmatischen <b>x0-system-objects</b> (JavaScript-Klassen) entfaltet erst das <b>volle Potenzial</b> des <b>x0-systems</b>. Aufbauend auf einem sauberen, strikten OOP-Modell (System-Basisklassen und Vererbung) eröffnet das <b>x0-system</b> eine neue Dimension der dynamischen Echtzeit-Objekterstellung, -Kombination und -Interaktion – ganz ohne Kontakt zum Backend.",
+        "value_en": "Using your own custom, programmatic <b>x0-system-objects</b> (JavaScript classes) is what truly unlocks the <b>full potential</b> of the <b>x0-system</b>. Built on a clean, strict OOP model (system base classes and inheritance), the <b>x0-system</b> opens up a new dimension of dynamic, real-time object creation, combination, and interaction—without contacting the backend at all."
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH3": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "In den nachfolgenden ... wird das x0-framework und seine Features ...",
-        "value_en": "Through its <b>100% generic OOP model</b>, also the data abstraction (recursive) for getting data from objects or setting complex (dependend / multi-dimensional) data (JSON format) will save you <b>a lot</b> of time regarding application service modeling / SOA; even better: any of your Class-based objects are runtime instantiatable, its runtime-data can be (recursively) copied and be used for object-cloning and / or targeted data mix-ins."
+        "value_de": "Dank des <b>100 % generischen OOP-Modells</b> spart dir die systeminterne, rekursive Datenabstraktion – sowohl beim Auslesen von Objekt-Metadaten als auch beim Erstellen komplexer, verschachtelter Objektinstanzen – <b>enorm viel</b> Zeit bei der übergreifenden Service-Modellierung (SOA). Jedes deiner klassenbasierten Objekte lässt sich zur Laufzeit instanziieren, was Echtzeit-Object-Cloning inklusive aller rekursiven Objektdaten ermöglicht.",
+        "value_en": "Thanks to its <b>100% generic OOP model</b>, recursive data abstraction for retrieving data from objects—or setting complex, dependent, multi-dimensional data in JSON format—will save you <b>a lot</b> of time in application service modeling (SOA). Even better, any of your class-based objects can be instantiated at runtime, and their runtime data can be recursively copied for object cloning or targeted data mix-ins."
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START",
