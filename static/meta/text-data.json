@@ -1020,14 +1020,14 @@
     "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Mit ... kann die Sprache in real-time umgestellt werden ...",
-        "value_en": "The <b>x0-framework</b> is multi-language capable, currently english and german. Also adding languages is possible with small programming effort."
+        "value_de": "Eines der beeindruckendsten <b>x0-features</b> ist die Sprachumschaltung in Echtzeit (Mehrsprachigkeit). Beim Wechsel der Sprache werden alle Anwendungsobjekte, die lokalisierte Texte enthalten, automatisch mit den entsprechenden Übersetzungen aktualisiert. Derzeit werden Englisch und Deutsch unterstützt, das System lässt sich mit moderatem Aufwand um weitere Sprachen erweitern.",
+        "value_en": "One of the most impressive <b>x0-feature</b> is that language (multi-language) is switchable in real-time, when the language is getting switched, the whole applications objects holding multi-language texts will be updated with the corresponding language texts. Currently english and german languages are supported, but also with moderate effort, this is extendable to additional languages."
     },
     "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Mit ... kann die Sprache in real-time umgestellt werden ...",
-        "value_en": "Here you can switch between these languages in real time, without any backend communication taking place."
+        "value_de": "Teste die Sprachumschaltung, indem du im untenstehenden Dropdown-Menü eine Option auswählst und anschließend auf die Schaltfläche <b>Sprache festlegen</b> klickst.",
+        "value_en": "Try switching the language by selecting an option from the dropdown below and then clicking the <b>Set language</b> button."
     },
     "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START": {
         "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START",
