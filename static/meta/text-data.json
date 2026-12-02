@@ -768,8 +768,8 @@
     "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH3": {
         "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH3",
         "group": "infobox-text",
-        "value_de": "Das rechte Beispiel demonstriert im Detail, wie zuverlässige, abhängige Interaktionen über Callbacks, die Integration positionierbarer Overlays sowie die interne Datenverarbeitung zusammenspielen. Zudem dient es als Prototyp für den <b>x0-generic-data-abstraction-layer</b>, bis dieses Feature in <b>x0</b> Version 1.1 produktionsreif wird.",
-        "value_en": "The right example demonstrates in detail how reliable dependent interaction via callbacks, positionable overlay integration, and internal data handling work together. It also serves as a prototype for the <b>x0-generic-data-abstraction-layer</b> until this feature becomes production-ready in <b>x0</b> version 1.1."
+        "value_de": "Das rechte Beispiel demonstriert im Detail, wie zuverlässige, abhängige Interaktionen über Callbacks, die Integration positionierbarer Overlays sowie die interne Datenverarbeitung zusammenspielen. Zudem dient es als Prototyp für den <b>x0-generic-data-abstraction-layer</b>, bis dieses Feature in <b>x0</b> Version 1.2 produktionsreif wird.",
+        "value_en": "The right example demonstrates in detail how reliable dependent interaction via callbacks, positionable overlay integration, and internal data handling work together. It also serves as a prototype for the <b>x0-generic-data-abstraction-layer</b> until this feature becomes production-ready in <b>x0</b> version 1.2."
     },
     "TXT.INTRODUCTION.CONTAINER_RIGHT.HEADER": {
         "id": "TXT.INTRODUCTION.CONTAINER_RIGHT.HEADER",
@@ -1047,17 +1047,11 @@
         "value_de": "Drag&Drop",
         "value_en": "Drag&Drop"
     },
-    "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START": {
-        "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START",
-        "group": "infobox-text",
-        "value_de": "Drag&Drop",
-        "value_en": "Drag&Drop"
-    },
     "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Das <b>x0-feature</b> ",
-        "value_en": "The <b>x0-feature</b> Drag&Drop will be implemented in x0 version 1.2 ..."
+        "value_de": "Das <b>x0-drag-and-drop</b> Feature wurde bereits vorbereitet, jedoch wurde die strategische Entscheidung getroffen, die Implementierung zurückzustellen, bis der <b>x0-generic-data-abstraction-layer</b> in <b>x0</b> Version 1.2 fertiggestellt ist.",
+        "value_en": "The <b>x0-drag-and-drop</b> feature has already been prepared, but a strategic decision was made to defer its implementation until the <b>x0-generic-data-abstraction-layer</b> has been completed in <b>x0</b> version 1.2."
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.THEME": {
         "id": "TXT.SYSTEMSETTINGS.SYSTEM.THEME",
