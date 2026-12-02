@@ -1038,8 +1038,14 @@
     "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "&nbsp;Das ist die Beschreibung der Systemsettings ...",
-        "value_en": "&nbsp;This is the description of the systemsettings ..."
+        "value_de": "Der Bereich „System Settings“ dient lediglich als virtuelles Beispiel (hier werden keine echten Systemeinstellungen verwaltet), um zu demonstrieren, wie sich benutzerdefinierte <b>x0-classes</b> programmatisch erstellen lassen, die als Container fungieren. Wirf einen genaueren Blick in die Dateien <b>sysObjSystemSettingsContainer.js</b> und <b>sysObjSystemSettingsContainerGrid.js</b>, um nachzuvollziehen, wie diese Einstellungen implementiert sind, und sieh dir auch die Datei <b>object.json</b> für die deklarative Konfiguration an.",
+        "value_en": "The „System Settings“ section is a virtual example only (no actual system settings are managed here) designed to demonstrate how to programmatically build custom <b>x0-classes</b> that act as containers. Take a closer look at <b>sysObjSystemSettingsContainer.js</b> and <b>sysObjSystemSettingsContainerGrid.js</b> to see how these settings are implemented, and also check <b>object.json</b> for the declarative configuration."
+    },
+    "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH2": {
+        "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1",
+        "group": "infobox-text",
+        "value_de": "Um erweiterte <b>x0-rendering</b>-Funktionen zu demonstrieren, wirf einen genaueren Blick auf die Messaging Server Settings unter dem Tab <b>System Settings</b>: Diese werden automatisch rekursiv aktiviert oder deaktiviert, sobald das Kontrollkästchen <b>System Settings</b> unter der Messaging Server Component umgeschaltet wird. Beachte außerdem, dass der Tab <b>Default Settings</b> das Laufzeit-View-Switching-Feature von <b>x0-grid</b> demonstriert, mit dem du zwischen einem 3-spaltigen und einem 6-spaltigen Layout wechseln kannst, ohne Formulareingabedaten zu verlieren.",
+        "value_en": "To demonstrate advanced <b>x0-rendering</b> capabilities, take a closer look at the Messaging Server Settings under the <b>System Settings</b> tab, which are automatically enabled or disabled recursively when the <b>System Settings</b> checkbox under the Messaging Server Component is toggled. Also note that the <b>Default Settings</b> tab demonstrates the <b>x0-grid</b> runtime view-switching feature, allowing you to switch between a 3-column and a 6-column layout without losing form input data."
     },
     "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START",
