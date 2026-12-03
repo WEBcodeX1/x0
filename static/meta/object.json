@@ -439,8 +439,10 @@
 		"Type": "InfoParagraph",
 		"Attributes": {
 			"Text": [
-				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START", "Style": "text-dark text-opacity-75 fw-bold float-start" },
-				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1", "Style": "text-dark text-opacitiy-50" }
+				{ "ID": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-star" },
+				{ "ID": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH3", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
 			]
 		}
 	},
@@ -555,8 +557,10 @@
 		"Type": "InfoParagraph",
 		"Attributes": {
 			"Text": [
-				{ "ID": "TXT.EXAMPLES_BASIC.EDITABLE_TEMPLATES.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-edit" },
-				{ "ID": "TXT.EXAMPLES_BASIC.EDITABLE_TEMPLATES..PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" }
+				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-edit" },
+				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH3", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" }
 			]
 		}
 	},
@@ -612,15 +616,24 @@
 		}
 	},
 
+	"ExamplesBasicEditableTemplate1ErrorContainer": {
+		"Type": "ErrorContainer"
+	},
+
 	"ExamplesBasicEditableTemplate1AddItemButton": {
-		"Type": "Button",
+		"Type": "ButtonInternal",
 		"Attributes": {
 			"TextID": "TXT.BUTTON.EXAMPLE.TEMPLATE1.ADD_ITEM",
 			"Style": "btn btn-primary w-100 mt-2 mb-2",
 			"IconStylePost": "fa-solid fa-arrow-down",
 			"Action": "append",
 			"SrcDataObject": "ExamplesBasicEditableTemplate1EditableItem",
-			"DstDataObject": "ExamplesBasicEditableTemplate1"
+			"DstDataObject": "ExamplesBasicEditableTemplate1",
+			"Validate": {
+				"SrcDataObject": true,
+				"ErrorContainer": "ExamplesBasicEditableTemplate1ErrorContainer",
+				"ErrorText": "TXT.EXAMPLE.EDITABLE_ITEM.ERROR.MISSING_DATA"
+			}
 		}
 	},
 
@@ -630,7 +643,7 @@
 		"Attributes": {
 			"HeaderTextID": "TXT.HEADER.EXAMPLES_BASIC_EDITABLE_TEMPLATE1_HEADER",
 			"HeaderStyle": "h3 text-primary-emphasis",
-			"HeaderIconStyle": "fa-solid fa-card-shopping"
+			"HeaderIconStyle": "fa-solid fa-cart-shopping"
 		}
 	},
 
@@ -683,12 +696,18 @@
 		}
 	},
 
+	"ExamplesBasicSlidersErrorContainer":
+	{
+		"Type": "ErrorContainer"
+	},
+
 	"ExamplesBasicSlidersSlider1":
 	{
 		"Type": "TimedProgress",
 		"Attributes": {
 			"Interval": 100,
-			"IncreaseBy": 1
+			"IncreaseBy": 1,
+			"ErrorContainer": "ExamplesBasicSlidersErrorContainer"
 		}
 	},
 
@@ -697,7 +716,8 @@
 		"Type": "TimedProgress",
 		"Attributes": {
 			"Interval": 120,
-			"IncreaseBy": 2
+			"IncreaseBy": 2,
+			"ErrorContainer": "ExamplesBasicSlidersErrorContainer"
 		}
 	},
 
@@ -706,7 +726,8 @@
 		"Type": "TimedProgress",
 		"Attributes": {
 			"Interval": 150,
-			"IncreaseBy": 5
+			"IncreaseBy": 5,
+			"ErrorContainer": "ExamplesBasicSlidersErrorContainer"
 		}
 	},
 
@@ -788,7 +809,8 @@
 		"Attributes": {
 			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis",
 			"Placeholder": "michael@michael-meier.de",
-			"ValidateRef": "MailAddress"
+			"ValidateRef": "MailAddress",
+			"ValidateErrorTextID": "TXT.VALIDATE.EMAIL"
 		}
 	},
 
@@ -846,7 +868,8 @@
 		"Attributes": {
 			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis",
 			"Placeholder": "micha747",
-			"ValidateRef": "UserName"
+			"ValidateRef": "UserName",
+			"ValidateErrorTextID": "TXT.VALIDATE.LOGIN_NAME"
 		}
 	},
 
@@ -868,7 +891,8 @@
 			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis",
 			"Placeholder": "secretpass",
 			"Type": "password",
-			"ValidateRef": "UserPass"
+			"ValidateRef": "UserPass",
+			"ValidateErrorTextID": "TXT.VALIDATE.LOGIN_PASS"
 		}
 	},
 
@@ -888,7 +912,8 @@
 		"Type": "FormfieldText",
 		"Attributes": {
 			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis",
-			"ValidateRef": "DefaultString"
+			"ValidateRef": "DefaultString",
+			"ValidateErrorTextID": "TXT.VALIDATE.STREET_NAME"
 		}
 	},
 
@@ -908,7 +933,8 @@
 		"Type": "FormfieldText",
 		"Attributes": {
 			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis",
-			"ValidateRef": "StreetNr"
+			"ValidateRef": "StreetNr",
+			"ValidateErrorTextID": "TXT.VALIDATE.STREET_NR"
 		}
 	},
 
@@ -928,7 +954,8 @@
 		"Type": "FormfieldText",
 		"Attributes": {
 			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis",
-			"ValidateRef": "ZipCodeGerman"
+			"ValidateRef": "ZipCodeGerman",
+			"ValidateErrorTextID": "TXT.VALIDATE.ZIPCODE_GERMAN"
 		}
 	},
 
@@ -948,7 +975,8 @@
 		"Type": "FormfieldText",
 		"Attributes": {
 			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis",
-			"ValidateRef": "DefaultString"
+			"ValidateRef": "DefaultString",
+			"ValidateErrorTextID": "TXT.VALIDATE.CITY"
 		}
 	},
 
@@ -966,7 +994,10 @@
 	{
 		"Type": "FormfieldText",
 		"Attributes": {
-			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis"
+			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"ValidateRef": "PhoneNrAreaGerman",
+			"ValidateNullable": true,
+			"ValidateErrorTextID": "TXT.VALIDATE.PHONENR_PREFIX"
 		}
 	},
 
@@ -984,7 +1015,10 @@
 	{
 		"Type": "FormfieldText",
 		"Attributes": {
-			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis"
+			"Style": "form-control m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"ValidateRef": "DefaultInteger",
+			"ValidateNullable": true,
+			"ValidateErrorTextID": "TXT.VALIDATE.PHONENR"
 		}
 	},
 
@@ -1143,7 +1177,8 @@
 					"HeaderStyle": "col-md-3 p-3 border-end",
 					"ObjectType": "DynRadioList",
 					"ObjectAttributes": {
-						"ButtonTextDisabled": true
+						"ButtonTextDisabled": true,
+						"MaxEntries": 8
 					}
 				},
 				{
@@ -1152,7 +1187,8 @@
 					"HeaderStyle": "col-md-3 p-3",
 					"ObjectType": "DynRadioList",
 					"ObjectAttributes": {
-						"ButtonTextDisabled": true
+						"ButtonTextDisabled": true,
+						"MaxEntries": 8
 					}
 				}
 			],
@@ -1171,9 +1207,22 @@
 				{ "FlightDetails": { "Icon": "icon-airfrance.png", "Airline": "AIRFRANCE", "FlightNr": "AF9453", "Airport": "CDG" }, "FlightStatus": { "Type": "Delayed",  "Time": "09:47", "Alert": "warning" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
 				{ "FlightDetails": { "Icon": "icon-easyjet.png", "Airline": "easyJet", "FlightNr": "LHE231", "Airport": "LHR" }, "FlightStatus": { "Type": "Canceled",  "Time": "18:21", "Alert": "danger" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
 				{ "FlightDetails": { "Icon": "icon-lufthansa.png", "Airline": "Lufthansa", "FlightNr": "CPH924", "Airport": "CPH" }, "FlightStatus": { "Type": "Landed",  "Time": "23:10", "Alert": "success" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
+				{ "FlightDetails": { "Icon": "icon-airfrance.png", "Airline": "AIRFRANCE", "FlightNr": "WAF711", "Airport": "WAW" }, "FlightStatus": { "Type": "Incoming",  "Time": "06:20", "Alert": "success" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
+				{ "FlightDetails": { "Icon": "icon-airfrance.png", "Airline": "AIRFRANCE", "FlightNr": "AF9453", "Airport": "CDG" }, "FlightStatus": { "Type": "Delayed",  "Time": "09:47", "Alert": "warning" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
+				{ "FlightDetails": { "Icon": "icon-easyjet.png", "Airline": "easyJet", "FlightNr": "LHE231", "Airport": "LHR" }, "FlightStatus": { "Type": "Canceled",  "Time": "18:21", "Alert": "danger" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
+				{ "FlightDetails": { "Icon": "icon-aeroflot.png", "Airline": "Aeroflot", "FlightNr": "AR732", "Airport": "SVO" }, "FlightStatus": { "Type": "Landed",  "Time": "07:10", "Alert": "success" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
+				{ "FlightDetails": { "Icon": "icon-airfrance.png", "Airline": "AIRFRANCE", "FlightNr": "WAF711", "Airport": "WAW" }, "FlightStatus": { "Type": "Incoming",  "Time": "06:20", "Alert": "success" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
+				{ "FlightDetails": { "Icon": "icon-easyjet.png", "Airline": "easyJet", "FlightNr": "LHE231", "Airport": "LHR" }, "FlightStatus": { "Type": "Canceled",  "Time": "18:21", "Alert": "danger" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
+				{ "FlightDetails": { "Icon": "icon-lufthansa.png", "Airline": "Lufthansa", "FlightNr": "CPH924", "Airport": "CPH" }, "FlightStatus": { "Type": "Landed",  "Time": "23:10", "Alert": "success" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
+				{ "FlightDetails": { "Icon": "icon-airfrance.png", "Airline": "AIRFRANCE", "FlightNr": "AF9453", "Airport": "CDG" }, "FlightStatus": { "Type": "Delayed",  "Time": "09:47", "Alert": "warning" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} },
 				{ "FlightDetails": { "Icon": "icon-airfrance.png", "Airline": "AIRFRANCE", "FlightNr": "WAF711", "Airport": "WAW" }, "FlightStatus": { "Type": "Incoming",  "Time": "06:20", "Alert": "success" }, "LuggageGroup": {}, "LuggagePersonalGroup": {} }
 			]
 		}
+	},
+
+	"ExamplesBasicEditableListErrorOutput":
+	{
+		"Type": "ErrorContainer"
 	},
 
 	"ExamplesBasicEditableList":
@@ -1190,7 +1239,10 @@
 					"ID": "WorkerName",
 					"HeaderTextID": "TXT.TABLE.EXAMPLES_COPYPASTE.DSTLIST.HEADER.WORKER_NAME",
 					"HeaderStyle": "col-md-2 p-3 border-end",
-					"ObjectInstanceOf": "WorkerName"
+					"ObjectInstanceOf": "WorkerName",
+					"AttributesOverwrite": {
+						"AutoUpdateOnChange": true
+					}
 				},
 				{
 					"ID": "WorkerSurename",
@@ -1211,8 +1263,7 @@
 					"ObjectType": "RangeSliderContainer",
 					"ObjectAttributes": {
 						"Min": 1,
-						"Max": 100,
-						"UnitTextID": "TXT.EXAMPLE.RANGESLIDER.UNIT.PERCENTAGE"
+						"Max": 100
 					}
 				},
 				{
@@ -1222,8 +1273,7 @@
 					"ObjectType": "RangeSliderContainer",
 					"ObjectAttributes": {
 						"Min": 1,
-						"Max": 100,
-						"UnitTextID": "TXT.EXAMPLE.RANGESLIDER.UNIT.PERCENTAGE"
+						"Max": 100
 					}
 				}
 			],
@@ -1276,7 +1326,10 @@
 				{ "WorkerName": "Weber", "WorkerSurename": "Barbara", "TeamGroup": 30, "TeamPercentageMin": 60, "TeamPercentageMax": 80 },
 				{ "WorkerName": "Grant", "WorkerSurename": "Hugh", "TeamGroup": 40, "TeamPercentageMin": 55, "TeamPercentageMax": 70 },
 				{ "WorkerName": "Griffith", "WorkerSurename": "Melany", "TeamGroup": 10, "TeamPercentageMin": 25, "TeamPercentageMax": 50 }
-			]
+			],
+			"DataMaxRows": 48,
+			"CheckEmptyColumns": [ "WorkerName", "WorkerSurename" ],
+			"ErrorContainer": "ExamplesBasicEditableListErrorOutput"
 		}
 	},
 
@@ -1457,8 +1510,10 @@
 		"Type": "InfoParagraph",
 		"Attributes": {
 			"Text": [
-				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START", "Style": "text-dark text-opacity-75 fw-bold float-start" },
-				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1", "Style": "text-dark text-opacitiy-50" }
+				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-clipboard" },
+				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH3", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
 			]
 		}
 	},
@@ -1687,6 +1742,11 @@
 		}
 	},
 
+	"ExamplesCopyPasteDestinationListErrorOutput":
+	{
+		"Type": "ErrorContainer"
+	},
+
 	"ExamplesCopyPasteDestinationList":
 	{
 		"Type": "List",
@@ -1771,7 +1831,91 @@
 				"col-md-3 p-2 pe-3 border-end",
 				"col-md-2 p-3 border-end",
 				"col-md-3 p-3"
+			],
+			"DataMaxRows": 25,
+			"CheckEmptyColumns": [
+				"WorkerName",
+				"WorkerSurename"
+			],
+			"ErrorContainer": "ExamplesCopyPasteDestinationListErrorOutput"
+		}
+	},
+
+	"ExamplesDragDropCardContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "card text-bg-light mb-3"
+		}
+	},
+
+	"ExamplesDragDropHeaderContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "card-header"
+		}
+	},
+
+	"ExamplesDragDropHeaderContainerRow":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row p-0 m-0"
+		}
+	},
+
+	"ExamplesDragDropHeaderContainerColHeader":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-9"
+		}
+	},
+
+	"ExamplesDragDropHeaderContainerColIcon":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-3 p-0 pe-1 h1 fw-bold text-end text-primary-emphasis",
+			"Value": "<i class=\"fa-solid fa-grip-vertical\">"
+		}
+	},
+
+	"ExamplesDragDropHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"DOMType": "h1",
+			"Style": "text-primary-emphasis",
+			"TextID": "TXT.HEADER.EXAMPLE.DRAGDROP"
+		}
+	},
+
+	"ExamplesDragDropBodyContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "card-body"
+		}
+	},
+
+	"ExamplesDragDropBodyInfo":
+	{
+		"Type": "InfoParagraph",
+		"Attributes": {
+			"Text": [
+				{ "ID": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-grip-vertical" },
+				{ "ID": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
 			]
+		}
+	},
+
+	"ExamplesDragDropSpacerTop":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "container p-2"
 		}
 	},
 
@@ -1839,8 +1983,10 @@
 		"Type": "InfoParagraph",
 		"Attributes": {
 			"Text": [
-				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START", "Style": "text-dark text-opacity-75 fw-bold float-start" },
-				{ "ID": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1", "Style": "text-dark text-opacitiy-50" }
+				{ "ID": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-layer-group" },
+				{ "ID": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH3", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
 			]
 		}
 	},
@@ -1902,6 +2048,11 @@
 		}
 	},
 
+	"ExamplesOverlayListErrorOutput":
+	{
+		"Type": "ErrorContainer"
+	},
+
 	"ExamplesOverlayList":
 	{
 		"Type": "List",
@@ -1912,7 +2063,7 @@
 			"Navigation": true,
 			"Columns": [
 				{
-					"ID": "SequenceNr",
+					"ID": "PersonalNr",
 					"HeaderTextID": "TXT.TABLE.EXAMPLES_OVERLAY.HEADER.SEQUENCE_NUMBER",
 					"HeaderStyle": "col-md-3 p-3 border-end",
 					"IndexGenerator": true
@@ -1976,7 +2127,10 @@
 				"col-md-3 p-3 border-end",
 				"col-md-3 p-3 border-end",
 				"col-md-3 p-3"
-			]
+			],
+			"DataMaxRows": 24,
+			"CheckEmptyColumns": [ "WorkerName", "WorkerSurename" ],
+			"ErrorContainer": "ExamplesOverlayListErrorOutput"
 		}
 	},
 
@@ -2044,8 +2198,8 @@
 		"Type": "InfoParagraph",
 		"Attributes": {
 			"Text": [
-				{ "ID": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START", "Style": "text-dark text-opacity-75 fw-bold float-start" },
-				{ "ID": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1", "Style": "text-dark text-opacitiy-50" }
+				{ "ID": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-globe" },
+				{ "ID": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
 			]
 		}
 	},
@@ -2127,6 +2281,7 @@
 						"ObjectType": "FormfieldPulldown",
 						"Attributes": {
 							"Style": "form-select border-secondary mb-1 p-1 w-100",
+							"Value": 20,
 							"Options": [
 								{
 									"TextID": "TXT.SYSTEMSETTINGS.SYSTEM.PULLDOWN_OPT.THEME.DARK",
@@ -2148,6 +2303,7 @@
 						"ObjectType": "FormfieldPulldown",
 						"Attributes": {
 							"Style": "form-select border-secondary mb-1 p-1 w-100",
+							"Value": 20,
 							"Options": [
 								{
 									"TextID": "TXT.SYSTEMSETTINGS.SYSTEM.PULLDOWN_OPT.DEBUGLEVEL.INFO",
@@ -2209,6 +2365,7 @@
 						"ObjectType": "FormfieldPulldown",
 						"Attributes": {
 							"Style": "form-select border-secondary mb-1 p-1 w-100",
+							"Value": 20,
 							"Options": [
 								{
 									"TextID": "TXT.SYSTEMSETTINGS.MSGSERVER.PULLDOWN_OPT.REQUEST_METHOD.WEBSOCKETS",
@@ -2280,12 +2437,13 @@
 					"TextID": "TXT.SYSTEMSETTINGS.VIDEO.BRIGHTNESS",
 					"IconStyle": "fa-solid fa-sun",
 					"SettingsObject": {
-						"ObjectType": "RangeSlider",
+						"ObjectType": "RangeSliderContainer",
 						"Attributes": {
-							"Style": "w-100",
+							"Style": "row",
 							"Min": 1,
 							"Max": 100,
-							"Value": 90
+							"Value": 90,
+							"UnitTextID": "TXT.EXAMPLE.RANGESLIDER.UNIT.PERCENTAGE"
 						}
 					}
 				},
@@ -2293,12 +2451,13 @@
 					"TextID": "TXT.SYSTEMSETTINGS.VIDEO.SATURATION",
 					"IconStyle": "fa-solid fa-droplet",
 					"SettingsObject": {
-						"ObjectType": "RangeSlider",
+						"ObjectType": "RangeSliderContainer",
 						"Attributes": {
-							"Style": "w-100",
+							"Style": "row",
 							"Min": 1,
 							"Max": 100,
-							"Value": 70
+							"Value": 90,
+							"UnitTextID": "TXT.EXAMPLE.RANGESLIDER.UNIT.PERCENTAGE"
 						}
 					}
 				},
@@ -2309,6 +2468,7 @@
 						"ObjectType": "FormfieldPulldown",
 						"Attributes": {
 							"Style": "form-select border-secondary mb-1 p-1 w-100",
+							"Value": 120,
 							"Options": [
 								{
 									"TextID": "TXT.SYSTEMSETTINGS.SYSTEM.PULLDOWN_OPT.REFRESHRATE.60HZ",
@@ -2352,12 +2512,13 @@
 					"Style": "text-danger",
 					"IconStyle": "fa-solid fa-palette",
 					"SettingsObject": {
-						"ObjectType": "RangeSlider",
+						"ObjectType": "RangeSliderContainer",
 						"Attributes": {
-							"Style": "w-100",
+							"Style": "row",
 							"Min": 1,
 							"Max": 100,
-							"Value": 70
+							"Value": 70,
+							"UnitTextID": "TXT.EXAMPLE.RANGESLIDER.UNIT.PERCENTAGE"
 						}
 					}
 				},
@@ -2366,12 +2527,13 @@
 					"Style": "text-success",
 					"IconStyle": "fa-solid fa-palette",
 					"SettingsObject": {
-						"ObjectType": "RangeSlider",
+						"ObjectType": "RangeSliderContainer",
 						"Attributes": {
-							"Style": "w-100",
+							"Style": "row",
 							"Min": 1,
 							"Max": 100,
-							"Value": 70
+							"Value": 70,
+							"UnitTextID": "TXT.EXAMPLE.RANGESLIDER.UNIT.PERCENTAGE"
 						}
 					}
 				},
@@ -2380,12 +2542,13 @@
 					"Style": "text-primary",
 					"IconStyle": "fa-solid fa-palette",
 					"SettingsObject": {
-						"ObjectType": "RangeSlider",
+						"ObjectType": "RangeSliderContainer",
 						"Attributes": {
-							"Style": "w-100",
+							"Style": "row",
 							"Min": 1,
 							"Max": 100,
-							"Value": 70
+							"Value": 70,
+							"UnitTextID": "TXT.EXAMPLE.RANGESLIDER.UNIT.PERCENTAGE"
 						}
 					}
 				}
@@ -2425,7 +2588,8 @@
 				"Variants": [
 					{
 						"ColStyles": [ "col col-md-3", "col col-md-6", "col col-md-3" ],
-						"RowAfterElements": 3
+						"RowAfterElements": 3,
+						"TextID": "TXT.SETTINGS.GRID_COLUMN_VIEW.ONE_SETTING_PER_ROW"
 					},
 					{
 						"ColStyles": [
@@ -2436,7 +2600,8 @@
 							"col col-md-2",
 							"col col-md-2"
 						],
-						"RowAfterElements": 6
+						"RowAfterElements": 6,
+						"TextID": "TXT.SETTINGS.GRID_COLUMN_VIEW.TWO_SETTINGS_PER_ROW"
 					}
 				]
 			},
@@ -2448,7 +2613,8 @@
 						"ObjectType": "FormfieldText",
 						"Attributes": {
 							"Style": "form-control border-secondary mb-1 p-1 w-100",
-							"Value": "screen-absolute-pos"
+							"Value": "screen-absolute-pos",
+							"AutoUpdateOnChange": true
 						}
 					}
 				},
@@ -2459,7 +2625,8 @@
 						"ObjectType": "FormfieldText",
 						"Attributes": {
 							"Style": "form-control border-secondary mb-1 p-1 w-100",
-							"Value": "menu-absolute-pos"
+							"Value": "menu-absolute-pos",
+							"AutoUpdateOnChange": true
 						}
 					}
 				},
@@ -2470,7 +2637,8 @@
 						"ObjectType": "FormfieldText",
 						"Attributes": {
 							"Style": "form-control border-secondary mb-1 p-1 w-100",
-							"Value": "p-3 shadow-lg border bg-gradient bg-opacity-75 overlay-default"
+							"Value": "p-3 shadow-lg border bg-gradient bg-opacity-75 overlay-default",
+							"AutoUpdateOnChange": true
 						}
 					}
 				},
@@ -2481,7 +2649,8 @@
 						"ObjectType": "FormfieldText",
 						"Attributes": {
 							"Style": "form-control border-secondary mb-1 p-1 w-100",
-							"Value": "col-6 p-4 pl-0"
+							"Value": "col-6 p-4 pl-0",
+							"AutoUpdateOnChange": true
 						}
 					}
 				},
@@ -2492,7 +2661,8 @@
 						"ObjectType": "FormfieldText",
 						"Attributes": {
 							"Style": "form-control border-secondary mb-1 p-1 w-100",
-							"Value": "col-6 p-4 float-end text-end pr-0"
+							"Value": "col-6 p-4 float-end text-end pr-0",
+							"AutoUpdateOnChange": true
 						}
 					}
 				}
@@ -2524,33 +2694,77 @@
 				"Variants": [
 					{
 						"ColStyles": [ "col col-md-3", "col col-md-6", "col col-md-3" ],
-						"RowAfterElements": 3
+						"RowAfterElements": 3,
+						"TextID": "TXT.SETTINGS.GRID_COLUMN_VIEW.ONE_SETTING_PER_ROW"
 					},
 					{
 						"ColStyles": [
-							"col col-md-2",
-							"col col-md-2",
+							"col col-md-1",
+							"col col-md-3",
 							"col col-md-2 border border-start-0 border-top-0 border-bottom-0",
-							"col col-md-2",
-							"col col-md-2",
+							"col col-md-1",
+							"col col-md-3",
 							"col col-md-2"
 						],
-						"RowAfterElements": 6
+						"RowAfterElements": 6,
+						"TextID": "TXT.SETTINGS.GRID_COLUMN_VIEW.TWO_SETTINGS_PER_ROW"
 					}
 				]
 			},
 			"Settings": [
 				{
 					"TextID": "TXT.SYSTEMSETTINGS.TIMEOUT.INDICATOR_BACKEND_SERVICE",
-					"Style": "text-primary",
 					"IconStyle": "fa-solid fa-server",
 					"SettingsObject": {
-						"ObjectType": "RangeSlider",
+						"ObjectType": "RangeSliderContainer",
 						"Attributes": {
-							"Style": "w-100",
+							"Style": "row",
 							"Min": 1,
 							"Max": 30,
-							"Value": 10
+							"Value": 10,
+							"AutoUpdateOnChange": true
+						}
+					}
+				},
+				{
+					"TextID": "TXT.SYSTEMSETTINGS.TIMEOUT.INDICATOR_INTERNAL",
+					"IconStyle": "fa-solid fa-floppy-disk",
+					"SettingsObject": {
+						"ObjectType": "RangeSliderContainer",
+						"Attributes": {
+							"Style": "row",
+							"Min": 1,
+							"Max": 30,
+							"Value": 5,
+							"AutoUpdateOnChange": true
+						}
+					}
+				},
+				{
+					"TextID": "TXT.SYSTEMSETTINGS.TIMEOUT.DRAG_DROP",
+					"IconStyle": "fa-solid fa-grip-vertical",
+					"SettingsObject": {
+						"ObjectType": "RangeSliderContainer",
+						"Attributes": {
+							"Style": "row",
+							"Min": 1,
+							"Max": 30,
+							"Value": 10,
+							"AutoUpdateOnChange": true
+						}
+					}
+				},
+				{
+					"TextID": "TXT.SYSTEMSETTINGS.TIMEOUT.AI_TIPS",
+					"IconStyle": "fa-solid fa-lightbulb",
+					"SettingsObject": {
+						"ObjectType": "RangeSliderContainer",
+						"Attributes": {
+							"Style": "row",
+							"Min": 1,
+							"Max": 30,
+							"Value": 10,
+							"AutoUpdateOnChange": true
 						}
 					}
 				}
@@ -2688,8 +2902,9 @@
 		"Type": "InfoParagraph",
 		"Attributes": {
 			"Text": [
-				{ "ID": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.START", "Style": "text-dark text-opacity-75 fw-bold float-start" },
-				{ "ID": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1", "Style": "text-dark text-opacitiy-50" }
+				{ "ID": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-language" },
+				{ "ID": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
 			]
 		}
 	},
@@ -2751,6 +2966,17 @@
 		}
 	},
 
+	"ExamplesOverlayEditOverlayDataHeaderCloseButton":
+	{
+		"Type": "ButtonInternal",
+		"Attributes": {
+			"Style": "btn m-0 p-0 pe-3 text-primary-emphasis float-start",
+			"DOMValue": "<i class=\"h2 fa-solid fa-rectangle-xmark\">",
+			"Action": "closeoverlay",
+			"ScreenID": "ExamplesOverlayEditData"
+		}
+	},
+
 	"ExamplesOverlayEditOverlayDataHeader":
 	{
 		"Type": "SQLText",
@@ -2779,7 +3005,555 @@
 				"WorkerSurenameLabel",
 				"WorkerSurename",
 				"TeamGroupLabel",
-				"TeamGroup"
+				"TeamGroup",
+				"PersonalNrLabel",
+				"PersonalNr"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 4,
+			"ColAfterElements": 2,
+			"ColStyle": [
+				"col-md-6 mb-4",
+				"col-md-6 mb-4"
+			],
+			"Disable": true
+		}
+	},
+
+	"PersonalNrLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-hashtag",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.PERSONAL_NR"
+		}
+	},
+
+	"PersonalNr":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataTabs":
+	{
+		"Type": "TabContainer",
+		"Attributes":
+		{
+			"Tabs": [
+				{
+					"ID": "TabExamplesOverlayEditOverlayDataPersonalData",
+					"Attributes": {
+						"TextID": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.PERSONAL_DATA",
+						"Style": "col-md-3",
+						"IconStyle": "fa-solid fa-person",
+						"Default": true
+					}
+				},
+				{
+					"ID": "TabExamplesOverlayEditOverlayDataBankData",
+					"Attributes": {
+						"TextID": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.BANK_DATA",
+						"Style": "col-md-3",
+						"IconStyle": "fa-solid fa-landmark"
+					}
+				},
+				{
+					"ID": "TabExamplesOverlayEditOverlayDataContractData",
+					"Attributes": {
+						"TextID": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONTRACT_DATA",
+						"Style": "col-md-3",
+						"IconStyle": "fa-solid fa-file-contract"
+					}
+				},
+				{
+					"ID": "TabExamplesOverlayEditOverlayDataSchoolData",
+					"Attributes": {
+						"TextID": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.SCHOOL_DATA",
+						"Style": "col-md-3",
+						"IconStyle": "fa-solid fa-school"
+					}
+				},
+				{
+					"ID": "TabExamplesOverlayEditOverlayDataWorkingHoursData",
+					"Attributes": {
+						"TextID": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.WORKING_HOURS",
+						"Style": "col-md-3",
+						"IconStyle": "fa-solid fa-clock"
+					}
+				},
+				{
+					"ID": "TabExamplesOverlayEditOverlayDataTaxData",
+					"Attributes": {
+						"TextID": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.TAX_DATA",
+						"Style": "col-md-3",
+						"IconStyle": "fa-solid fa-file-invoice-dollar"
+					}
+				},
+				{
+					"ID": "TabExamplesOverlayEditOverlayDataAssetsData",
+					"Attributes": {
+						"TextID": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ASSETS_DATA",
+						"Style": "col-md-3",
+						"IconStyle": "fa-solid fa-coins"
+					}
+				},
+				{
+					"ID": "TabExamplesOverlayEditOverlayDataAdditionalData",
+					"Attributes": {
+						"TextID": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ADDITIONAL_DATA",
+						"Style": "col-md-3",
+						"IconStyle": "fa-solid fa-plus"
+					}
+				},
+				{
+					"ID": "TabExamplesOverlayEditOverlayDataConclusion",
+					"Attributes": {
+						"TextID": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONCLUSION",
+						"Style": "col-md-3",
+						"IconStyle": "fa-solid fa-file-signature"
+					}
+				}
+			]
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPersonalData":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"Style": "row mt-0 ms-0 m-1 p-3 border border-4 border-light rounded-bottom",
+			"ObjectIDs": [
+				"FamilyNameLabel",
+				"FamilyName",
+				"FamilyFirstnameLabel",
+				"FamilyFirstname",
+				"BirthNameLabel",
+				"BirthName",
+				"BirthDateLabel",
+				"BirthDate",
+				"BirthCityLabel",
+				"BirthCity",
+				"BirthCountryLabel",
+				"BirthCountry",
+				"NationalityLabel",
+				"Nationality",
+				"MaritalStatusLabel",
+				"MaritalStatus",
+				"GenderLabel",
+				"Gender",
+				"SeverlyDisabledLabel",
+				"SeverlyDisabled",
+				"StreetNameLabel",
+				"StreetName",
+				"StreetNrLabel",
+				"StreetNr",
+				"ZipcodeLabel",
+				"Zipcode",
+				"CityLabel",
+				"City",
+				"InsuranceNrLabel",
+				"InsuranceNr"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": [ 8, 8, 12, 2 ],
+			"ColAfterElements": 2,
+			"ColStyle": [
+				"col-md-3 mb-4",
+				"col-md-3 mb-4",
+				"col-md-3 mb-4",
+				"col-md-3 mb-4",
+				"col-md-3 mb-4",
+				"col-md-3 mb-4",
+				"col-md-3 mb-4",
+				"col-md-3 mb-4",
+				"col-md-2 mb-4",
+				"col-md-2 mb-4",
+				"col-md-3 mb-4",
+				"col-md-1 mb-4",
+				"col-md-2 mb-4",
+				"col-md-2 mb-4",
+				"col-md-12 mb-4"
+			]
+		}
+	},
+
+	"FamilyNameLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_NAME"
+		}
+	},
+
+	"FamilyName":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"FamilyFirstnameLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user-tag",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_FIRSTNAME"
+		}
+	},
+
+	"FamilyFirstname":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"BirthNameLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-baby",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHNAME"
+		}
+	},
+
+	"BirthName":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"BirthDateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-birthday-cake",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHDATE"
+		}
+	},
+
+	"BirthDate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis",
+			"Type": "date"
+		}
+	},
+
+	"BirthCityLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-city",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_CITY"
+		}
+	},
+
+	"BirthCity":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"BirthCountryLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-globe",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_COUNTRY"
+		}
+	},
+
+	"BirthCountry":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.COUNTRY.GERMANY",
+					"Value": "GER",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.COUNTRY.ENGLAND",
+					"Value": "ENG"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.COUNTRY.USA",
+					"Value": "USA"
+				}
+			]
+		}
+	},
+
+	"NationalityLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-passport",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.NATIONALITY"
+		}
+	},
+
+	"Nationality":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.NATIONALITY.GERMAN",
+					"Value": "GER",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.NATIONALITY.TURKISH",
+					"Value": "TUR"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.NATIONALITY.ITALIAN",
+					"Value": "ITA"
+				}
+			]
+		}
+	},
+
+	"MaritalStatusLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-ring",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.MARITAL_STATUS"
+		}
+	},
+
+	"MaritalStatus":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.SINGLE",
+					"Value": "Single"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.MARRIED",
+					"Value": "Married",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.WIDOWED",
+					"Value": "Widowed"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.DIVORCED",
+					"Value": "Divorced"
+				}
+			]
+		}
+	},
+
+	"GenderLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-venus-mars",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.GENDER"
+		}
+	},
+
+	"Gender":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.GENDER.INDEFINITE",
+					"Value": "Indefinite",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.GENDER.MALE",
+					"Value": "Male"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.GENDER.FEMALE",
+					"Value": "Female"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.GENDER.DIVERSE",
+					"Value": "Diverse"
+				}
+			]
+		}
+	},
+
+	"SeverlyDisabledLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-wheelchair",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.DISABLED"
+		}
+	},
+
+	"SeverlyDisabled":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
+					"Value": false,
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE",
+					"Value": true
+				}
+			]
+		}
+	},
+
+	"StreetNameLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-road",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NAME"
+		}
+	},
+
+	"StreetName":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"StreetNrLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-hashtag",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NR"
+		}
+	},
+
+	"StreetNr":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ZipcodeLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-map-pin",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ZIPCODE"
+		}
+	},
+
+	"Zipcode":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"CityLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-city",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CITY"
+		}
+	},
+
+	"City":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"InsuranceNrLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-shield",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.INSURANCE_ID"
+		}
+	},
+
+	"InsuranceNr":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerBankDataStyle":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row mt-0 ms-0 m-1 p-3 border border-4 border-light rounded-bottom"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerBankData":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"BankIBANLabel",
+				"BankIBAN",
+				"BankBICLabel",
+				"BankBIC",
+				"BankDifferentOwnerLabel",
+				"BankDifferentOwner"
 			],
 			"RowStyle": [
 				"row mb-6"
@@ -2789,18 +3563,2589 @@
 			"ColStyle": [
 				"col-md-6 mb-4",
 				"col-md-6 mb-4",
-				"col-md-12 mb-6"
-			],
-			"Disable": true
+				"col-md-12 mb-4"
+			]
 		}
 	},
 
-	"ExamplesOverlayEditOverlayDataFormWorkerDetail":
+	"BankIBANLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-credit-card",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.BANK_IBAN"
+		}
+	},
+
+	"BankIBAN":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"BankBICLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-credit-card",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.BANK_BIC"
+		}
+	},
+
+	"BankBIC":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"BankDifferentOwnerLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user-slash",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.BANK_DIFFERENT_OWNER"
+		}
+	},
+
+	"BankDifferentOwner":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50",
+			"OnChange": {
+				"EnableOnValues": [ true ],
+				"DisableOnValues": [ false ],
+				"ObjectID": "ExamplesOverlayEditOverlayDataFormWorkerBankDataDiffOwner"
+			}
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerBankDataDiffOwner":
 	{
 		"Type": "FormfieldList",
 		"Attributes": {
 			"ObjectIDs": [
+				"BankDifferentOwnerNameLabel",
+				"BankDifferentOwnerName",
+				"BankDifferentOwnerFirstnameLabel",
+				"BankDifferentOwnerFirstname",
+				"BankDifferentOwnerStreetLabel",
+				"BankDifferentOwnerStreet",
+				"BankDifferentOwnerStreetNrLabel",
+				"BankDifferentOwnerStreetNr"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 8,
+			"ColAfterElements": 2,
+			"ColStyle": "col-md-3 mb-4"
+		}
+	},
+
+	"BankDifferentOwnerNameLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_NAME"
+		}
+	},
+
+	"BankDifferentOwnerName":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis",
+			"Disabled": true
+		}
+	},
+
+	"BankDifferentOwnerFirstnameLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user-tag",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_FIRSTNAME"
+		}
+	},
+
+	"BankDifferentOwnerFirstname":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis",
+			"Disabled": true
+		}
+	},
+
+	"BankDifferentOwnerStreetLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-road",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NAME"
+		}
+	},
+
+	"BankDifferentOwnerStreet":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis",
+			"Disabled": true
+		}
+	},
+
+	"BankDifferentOwnerStreetNrLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-hashtag",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NR"
+		}
+	},
+
+	"BankDifferentOwnerStreetNr":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis",
+			"Disabled": true
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerOccupationData":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"Style": "row mt-0 ms-0 m-1 p-3 border border-4 border-light rounded-bottom",
+			"ObjectIDs": [
+				"ContractStartDateLabel",
+				"ContractStartDate",
+				"ContractMainOccupationLabel",
+				"ContractMainOccupation",
+				"ContractInitialEntryDateLabel",
+				"ContractInitialEntryDate",
+				"ContractExercisedActivityLabel",
+				"ContractExercisedActivity",
+				"ContractEmploymentEnterpriseLabel",
+				"ContractEmploymentEnterprise",
+				"ContractJobTitleLabel",
+				"ContractJobTitle",
+				"ContractProbationaryPeriodLabel",
+				"ContractProbationaryPeriod",
+				"ContractProbationaryPeriodDurationLabel",
+				"ContractProbationaryPeriodDuration",
+				"ContractExistingContractsLabel",
+				"ContractExistingContracts",
+				"ContractExistingMinorEmploymentLabel",
+				"ContractExistingMinorEmployment",
+				"ContractCostCenterLabel",
+				"ContractCostCenter",
+				"ContractDepartmentNumberLabel",
+				"ContractDepartmentNumber"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 8,
+			"ColAfterElements": 2,
+			"ColStyle": "col-md-3 mb-4"
+		}
+	},
+
+	"ContractStartDateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_START_DATE"
+		}
+	},
+
+	"ContractStartDate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ContractMainOccupationLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user-clock",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_MAIN_OCCUPATION"
+		}
+	},
+
+	"ContractMainOccupation":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.OCCUPATION_MAIN",
+					"Value": 1,
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.OCCUPATION_SECONDARY",
+					"Value": 2
+				}
 			]
+		}
+	},
+
+	"ContractInitialEntryDateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_INITIAL_ENTRY_DATE"
+		}
+	},
+
+	"ContractInitialEntryDate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ContractExercisedActivityLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-briefcase",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXERCISED_ACTIVITY"
+		}
+	},
+
+	"ContractExercisedActivity":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ContractEmploymentEnterpriseLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-building",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EMPLOYMENT_ENTERPRISE"
+		}
+	},
+
+	"ContractEmploymentEnterprise":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ContractJobTitleLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user-tie",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_JOB_TITLE"
+		}
+	},
+
+	"ContractJobTitle":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ContractProbationaryPeriodLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user-graduate",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD"
+		}
+	},
+
+	"ContractProbationaryPeriod":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
+					"Value": "no",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE",
+					"Value": "yes"
+				}
+			],
+			"OnChange": {
+				"EnableOnValues": [ "yes" ],
+				"DisableOnValues": [ "no" ],
+				"ObjectID": "ExamplesOverlayEditOverlayDataFormWorkerOccupationDataContractProbationaryPeriodDuration"
+			}
+		}
+	},
+
+	"ContractProbationaryPeriodDurationLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-timeline",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD_DURATION"
+		}
+	},
+
+	"ContractProbationaryPeriodDuration":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis",
+			"Disabled": true
+		}
+	},
+
+	"ContractExistingContractsLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-file-contract",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_CONTRACTS"
+		}
+	},
+
+	"ContractExistingContracts":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
+					"Value": "no",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE",
+					"Value": "yes"
+				}
+			],
+			"OnChange": {
+				"EnableOnValues": [ "yes" ],
+				"DisableOnValues": [ "no" ],
+				"ObjectID": "ExamplesOverlayEditOverlayDataFormWorkerOccupationDataContractExistingMinorEmployment"
+			}
+		}
+	},
+
+	"ContractExistingMinorEmploymentLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-ban",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_MINOR_EMPLOYMENT"
+		}
+	},
+
+	"ContractExistingMinorEmployment":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
+					"Value": "no",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE",
+					"Value": "yes"
+				}
+			],
+			"Disabled": true
+		}
+	},
+
+	"ContractCostCenterLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-tags",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_COST_CENTER"
+		}
+	},
+
+	"ContractCostCenter":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ContractDepartmentNumberLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-barcode",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_DEPARTMENT_NUMBER"
+		}
+	},
+
+	"ContractDepartmentNumber":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerSchoolDataStyle":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row mt-0 ms-0 m-1 p-3 border border-4 border-light rounded-bottom"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerSchoolData":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"SchoolHighestSchoolDegreeLabel",
+				"SchoolHighestSchoolDegree",
+				"SchoolHighestProfessionalTrainingLabel",
+				"SchoolHighestProfessionalTraining",
+				"SchoolProfessionalTrainingLabel",
+				"SchoolProfessionalTraining"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 6,
+			"ColAfterElements": 2,
+			"ColStyle": "col-md-4 mb-4"
+		}
+	},
+
+	"SchoolHighestSchoolDegreeLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-graduation-cap",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_DEGREE"
+		}
+	},
+
+	"SchoolHighestSchoolDegree":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.NONE",
+					"Value": "None",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.LOWER_SECONDARY_SCHOOL",
+					"Value": "LowerSecondary"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.INTERMEDIATE_SCHOOL",
+					"Value": "Intermediate"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.HIGH_SCHOOL",
+					"Value": "Highschool"
+				}
+			]
+		}
+	},
+
+	"SchoolHighestProfessionalTrainingLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-award",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_PROFESSIONAL_TRAINING"
+		}
+	},
+
+	"SchoolHighestProfessionalTraining":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.NONE",
+					"Value": "None",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.RECOGNIZED_TRAINING",
+					"Value": "RecognizedTraining"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.MASTER",
+					"Value": "Master"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.BACHELOR",
+					"Value": "Bachelor"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.DIPLOMA",
+					"Value": "Diploma"
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.PROMOTION",
+					"Value": "Promotion"
+				}
+			]
+		}
+	},
+
+	"SchoolProfessionalTrainingLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-square-check",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING"
+		}
+	},
+
+	"SchoolProfessionalTraining":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
+					"Value": "no",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE",
+					"Value": "yes"
+				}
+			],
+			"OnChange": {
+				"EnableOnValues": [ "yes" ],
+				"DisableOnValues": [ "no" ],
+				"ObjectID": "ExamplesOverlayEditOverlayDataFormWorkerTrainingData"
+			}
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerTrainingData":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"SchoolProfessionalTrainingStartLabel",
+				"SchoolProfessionalTrainingStart",
+				"SchoolProfessionalTrainingEndLabel",
+				"SchoolProfessionalTrainingEnd"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 4,
+			"ColAfterElements": 2,
+			"ColStyle": "col-md-6 mb-4"
+		}
+	},
+
+	"SchoolProfessionalTrainingStartLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_START_DATE"
+		}
+	},
+
+	"SchoolProfessionalTrainingStart":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis",
+			"Disabled": true
+		}
+	},
+
+	"SchoolProfessionalTrainingEndLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_END_DATE"
+		}
+	},
+
+	"SchoolProfessionalTrainingEnd":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis",
+			"Disabled": true
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerContractDataStyle":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row mt-0 ms-0 m-1 p-3 border border-4 border-light rounded-bottom"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerWorkingHoursVacation":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"WorkingHoursLabel",
+				"WorkingHours",
+				"WorkingHoursFullTimeLabel",
+				"WorkingHoursFullTime",
+				"WorkingHoursVacationDaysLabel",
+				"WorkingHoursVacationDays",
+				"WorkingHoursVacationDayMonLabel",
+				"WorkingHoursVacationDayMon",
+				"WorkingHoursVacationDayTueLabel",
+				"WorkingHoursVacationDayTue",
+				"WorkingHoursVacationDayWedLabel",
+				"WorkingHoursVacationDayWed",
+				"WorkingHoursVacationDayThuLabel",
+				"WorkingHoursVacationDayThu",
+				"WorkingHoursVacationDayFriLabel",
+				"WorkingHoursVacationDayFri",
+				"WorkingHoursVacationDaySatLabel",
+				"WorkingHoursVacationDaySat",
+				"WorkingHoursVacationDaySunLabel",
+				"WorkingHoursVacationDaySun"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": [ 4, 16 ],
+			"ColAfterElements": 2,
+			"ColStyle": [
+				"col-md-5 mb-4",
+				"col-md-7 mb-4",
+				"col-md-5 mb-4",
+				"col-md-1 mb-4",
+				"col-md-1 mb-4",
+				"col-md-1 mb-4",
+				"col-md-1 mb-4",
+				"col-md-1 mb-4",
+				"col-md-1 mb-4",
+				"col-md-1 mb-4"
+			]
+		}
+	},
+
+	"WorkingHoursLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-business-time",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS"
+		}
+	},
+
+	"WorkingHours":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"WorkingHoursFullTimeLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-clock",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_FULLTIME"
+		}
+	},
+
+	"WorkingHoursFullTime":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.FULLTIME",
+					"Value": "Fulltime",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.PARTTIME",
+					"Value": "Parttime"
+				}
+			]
+		}
+	},
+
+	"WorkingHoursVacationDaysLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-hotel",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_DAYS"
+		}
+	},
+
+	"WorkingHoursVacationDays":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"WorkingHoursVacationDayMonLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar-day",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_MON"
+		}
+	},
+
+	"WorkingHoursVacationDayMon":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"WorkingHoursVacationDayTueLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar-day",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_TUE"
+		}
+	},
+
+	"WorkingHoursVacationDayTue":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"WorkingHoursVacationDayWedLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar-day",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_WED"
+		}
+	},
+
+	"WorkingHoursVacationDayWed":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"WorkingHoursVacationDayThuLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar-day",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_THU"
+		}
+	},
+
+	"WorkingHoursVacationDayThu":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"WorkingHoursVacationDayFriLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar-day",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_FRI"
+		}
+	},
+
+	"WorkingHoursVacationDayFri":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"WorkingHoursVacationDaySatLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar-day",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SAT"
+		}
+	},
+
+	"WorkingHoursVacationDaySat":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"WorkingHoursVacationDaySunLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar-day",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SUN"
+		}
+	},
+
+	"WorkingHoursVacationDaySun":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerContractData":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"ContractTypeLabel",
+				"ContractType",
+				"ContractFixedTermConclusionLabel",
+				"ContractFixedTermConclusion",
+				"ContractFixedPurposeTermLabel",
+				"ContractFixedPurposeTerm",
+				"ContractFixedTermDateLabel",
+				"ContractFixedTermDate",
+				"ContractEmploymentConclusionDateLabel",
+				"ContractEmploymentConclusionDate"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": [ 6, 4 ],
+			"ColAfterElements": 2,
+			"ColStyle": [
+				"col-md-4 mb-4",
+				"col-md-4 mb-4",
+				"col-md-4 mb-4",
+				"col-md-6 mb-4",
+				"col-md-6 mb-4"
+			]
+		}
+	},
+
+	"ContractTypeLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-file-contract",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_TYPE"
+		}
+	},
+
+	"ContractType":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_FULLTIME",
+					"Value": 1,
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_PARTTIME",
+					"Value": 2
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_FULLTIME",
+					"Value": 3
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_PARTTIME",
+					"Value": 4
+				}
+			]
+		}
+	},
+
+	"ContractFixedTermConclusionLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-equals",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_FIXED_TERM_CONCLUSION"
+		}
+	},
+
+	"ContractFixedTermConclusion":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
+					"Value": "no",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE",
+					"Value": "yes"
+				}
+			]
+		}
+	},
+
+	"ContractFixedPurposeTermLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-equals",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_PURPOSE_TERM"
+		}
+	},
+
+	"ContractFixedPurposeTerm":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
+					"Value": "no",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE",
+					"Value": "yes"
+				}
+			]
+		}
+	},
+
+	"ContractFixedTermDateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_TERM_DATE"
+		}
+	},
+
+	"ContractFixedTermDate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ContractEmploymentConclusionDateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.EMPLOYMENT_CONCLUSION_DATE"
+		}
+	},
+
+	"ContractEmploymentConclusionDate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row mt-0 ms-0 m-1 p-3 border border-4 border-light rounded-bottom"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerTaxData":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"TaxIDLabel",
+				"TaxID",
+				"TaxClassLabel",
+				"TaxClass",
+				"TaxChildAllowanceLabel",
+				"TaxChildAllowance",
+				"TaxDenominationLabel",
+				"TaxDenomination"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 8,
+			"ColAfterElements": 2,
+			"ColStyle": "col-md-3 mb-4"
+		}
+	},
+
+	"TaxIDLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-barcode",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_ID"
+		}
+	},
+
+	"TaxID":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"TaxClassLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-file-invoice",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CLASS"
+		}
+	},
+
+	"TaxClass":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"TaxChildAllowanceLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-children",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CHILD_ALLOWANCE"
+		}
+	},
+
+	"TaxChildAllowance":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"TaxDenominationLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-church",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_DENOMINATION"
+		}
+	},
+
+	"TaxDenomination":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerTaxDataSeparator":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"DOMType": "hr",
+			"Style": "p-1"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerSocialSecurityData":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"SocialSecurityHealthInsuranceTypeLabel",
+				"SocialSecurityHealthInsuranceType",
+				"SocialSecurityHealthInsuranceCompanyLabel",
+				"SocialSecurityHealthInsuranceCompany",
+				"SocialSecurityHealthInsuranceKVLabel",
+				"SocialSecurityHealthInsuranceKV",
+				"SocialSecurityHealthInsuranceRVLabel",
+				"SocialSecurityHealthInsuranceRV",
+				"SocialSecurityHealthInsuranceAVLabel",
+				"SocialSecurityHealthInsuranceAV",
+				"SocialSecurityHealthInsurancePVLabel",
+				"SocialSecurityHealthInsurancePV",
+				"SocialSecurityHealthInsuranceUVRiskTariffLabel",
+				"SocialSecurityHealthInsuranceUVRiskTariff"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": [ 12, 2 ],
+			"ColAfterElements": 2,
+			"ColStyle": [
+				"col-md-4 mb-4",
+				"col-md-4 mb-4",
+				"col-md-1 mb-4",
+				"col-md-1 mb-4",
+				"col-md-1 mb-4",
+				"col-md-1 mb-4",
+				"col-md-12 mb-4"
+			]
+		}
+	},
+
+	"SocialSecurityHealthInsuranceTypeLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-shield-heart",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_TYPE"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceType":
+	{
+		"Type": "FormfieldPulldown",
+		"Attributes": {
+			"Style": "form-select m-1 p-2 border-secondary w-100 text-primary-emphasis",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PUBLIC_HEALTH_INSURANCE",
+					"Value": "PublicInsurance",
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PRIVATE_HEALTH_INSURANCE",
+					"Value": "PrivateInsurance"
+				}
+			]
+		}
+	},
+
+	"SocialSecurityHealthInsuranceCompanyLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-building",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_COMPANY"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceCompany":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceKVLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-bed",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_KV"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceKV":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceRVLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-sack-dollar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_RV"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceRV":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceAVLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-hand-holding-dollar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_AV"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceAV":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"SocialSecurityHealthInsurancePVLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-person-cane",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_PV"
+		}
+	},
+
+	"SocialSecurityHealthInsurancePV":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100 h-50"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceUVRiskTariffLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-helmet-safety",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_UV_RISK_TARIFF"
+		}
+	},
+
+	"SocialSecurityHealthInsuranceUVRiskTariff":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerAssetsDataStyle":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row mt-0 ms-0 m-1 p-3 border border-4 border-light rounded-bottom"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerAssetsDataHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_PAYMENT_HEADER",
+			"Style": "h4 p-2 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerAssetsDataCtrTable":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "p-2 pt-0"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPaymentErrorContainer":
+	{
+		"Type": "ErrorContainer"
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPayment":
+	{
+		"Type": "List",
+		"Attributes": {
+			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom border-secondary",
+			"DataMaxRows": 4,
+			"RowsSelectable": false,
+			"Navigation": false,
+			"Columns": [
+				{
+					"ID": "SequenceNr",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.SEQUENCE_NR",
+					"HeaderStyle": "col-md-1 p-3 pt-2 border-secondary border-end text-primary-emphasis rounded-0",
+					"IndexGenerator": true
+				},
+				{
+					"ID": "PaymentDetail",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_DETAIL",
+					"HeaderStyle": "col-md-3 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "PaymentAmmount",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_AMMOUNT",
+					"HeaderStyle": "col-md-2 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "PaymentHourlyWage",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.HOURLY_WAGE",
+					"HeaderStyle": "col-md-2 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "PaymentValidFrom",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_VALID_FROM",
+					"HeaderStyle": "col-md-3 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Type": "date",
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "BtnRemove",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_REMOVE",
+					"HeaderStyle": "col-md-1 p-3 pt-2 text-primary-emphasis",
+					"ObjectType": "ButtonInternal",
+					"ObjectAttributes": {
+						"Style": "btn m-0 p-1 w-100 text-primary-emphasis",
+						"DOMValue": "<i class=\"h2 fa-solid fa-trash\">",
+						"Action": "remove"
+					}
+				}
+			],
+			"RowStyle": "row m-0 border-bottom border-right",
+			"RowAfterElements": 6,
+			"ColStyle": [
+				"col-md-1 p-2 ps-4 border-secondary border-end",
+				"col-md-3 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-2 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-2 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-3 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-1 p-0 ps-1 pe-3"
+			],
+			"ErrorContainer": "ExamplesOverlayEditOverlayDataFormWorkerPaymentErrorContainer"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPaymentAddButton":
+	{
+		"Type": "ButtonInternal",
+		"Attributes": {
+			"TextID": "TXT.BUTTON.EXAMPLE.OVERLAY.PAYMENT_ADD",
+			"Style": "btn btn-primary w-100 mt-2 mb-2",
+			"IconStylePost": "fa-solid fa-arrow-up",
+			"Action": "append",
+			"SrcDataObject": "ExamplesOverlayEditOverlayDataFormWorkerPaymentAdd",
+			"DstDataObject": "ExamplesOverlayEditOverlayDataFormWorkerPayment"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPaymentAdd":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"PaymentDetailLabel",
+				"PaymentDetail",
+				"PaymentAmmountLabel",
+				"PaymentAmmount",
+				"PaymentHourlyWageLabel",
+				"PaymentHourlyWage",
+				"PaymentValidFromLabel",
+				"PaymentValidFrom"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 8,
+			"ColAfterElements": 2,
+			"ColStyle": "col-md-3 mb-4"
+		}
+	},
+
+	"PaymentDetailLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-magnifying-glass",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_DETAIL"
+		}
+	},
+
+	"PaymentDetail":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"PaymentAmmountLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-money-bill",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_AMMOUNT"
+		}
+	},
+
+	"PaymentAmmount":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"PaymentHourlyWageLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-dollar-sign",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_HOURLY_WAGE"
+		}
+	},
+
+	"PaymentHourlyWage":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"PaymentValidFromLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_VALID_FROM"
+		}
+	},
+
+	"PaymentValidFrom":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPaymentSeparator":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"DOMType": "hr",
+			"Style": "p-1"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerAssetsAccumulationBenefitsHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_ACCUMULATION_BENEFITS_HEADER",
+			"Style": "h4 p-2 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerAssetsData":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"AssetsReceiverLabel",
+				"AssetsReceiver",
+				"AssetsAmmountLabel",
+				"AssetsAmmount",
+				"AssetsSinceDateLabel",
+				"AssetsSinceDate",
+				"AssetsContractIDLabel",
+				"AssetsContractID",
+				"AssetsIBANLabel",
+				"AssetsIBAN",
+				"AssetsBICLabel",
+				"AssetsBIC",
+				"AssetsAGPortionLabel",
+				"AssetsAGPortion"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 8,
+			"ColAfterElements": 2,
+			"ColStyle": "col-md-3 mb-4"
+		}
+	},
+
+	"AssetsReceiverLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_RECEIVER"
+		}
+	},
+
+	"AssetsReceiver":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"AssetsAmmountLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-money-bill",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AMMOUNT"
+		}
+	},
+
+	"AssetsAmmount":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"AssetsSinceDateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_SINCE_DATE"
+		}
+	},
+
+	"AssetsSinceDate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"AssetsContractIDLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-barcode",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_CONTRACT_ID"
+		}
+	},
+
+	"AssetsContractID":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"AssetsIBANLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-credit-card",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_IBAN"
+		}
+	},
+
+	"AssetsIBAN":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"AssetsBICLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-credit-card",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_BIC"
+		}
+	},
+
+	"AssetsBIC":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"AssetsAGPortionLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-dollar-sign",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AG_PORTION"
+		}
+	},
+
+	"AssetsAGPortion":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataStyle":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row mt-0 ms-0 m-1 p-3 border border-4 border-light rounded-bottom"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataChildrenHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CHILDREN_HEADER",
+			"Style": "h4 p-2 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerChildrenCtr":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "p-2"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerChildrenErrorContainer":
+	{
+		"Type": "ErrorContainer"
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerChildren":
+	{
+		"Type": "List",
+		"Attributes": {
+			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom border-secondary",
+			"DataMaxRows": 5,
+			"RowsSelectable": false,
+			"Navigation": false,
+			"Columns": [
+				{
+					"ID": "SequenceNr",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.SEQUENCE_NR",
+					"HeaderStyle": "col-md-1 p-3 pt-2 border-secondary border-end text-primary-emphasis rounded-0",
+					"IndexGenerator": true
+				},
+				{
+					"ID": "ChildName",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_NAME",
+					"HeaderStyle": "col-md-4 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "ChildFirstname",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_FIRSTNAME",
+					"HeaderStyle": "col-md-4 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "ChildBirthdate",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_BIRTHDATE",
+					"HeaderStyle": "col-md-2 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Type": "date",
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "BtnRemove",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_REMOVE",
+					"HeaderStyle": "col-md-1 p-3 pt-2 text-primary-emphasis",
+					"ObjectType": "ButtonInternal",
+					"ObjectAttributes": {
+						"Style": "btn m-0 p-1 w-100 text-primary-emphasis",
+						"DOMValue": "<i class=\"h2 fa-solid fa-trash\">",
+						"Action": "remove"
+					}
+				}
+			],
+			"RowStyle": "row m-0 border-bottom border-right",
+			"RowAfterElements": 5,
+			"ColStyle": [
+				"col-md-1 p-2 ps-4 border-secondary border-end",
+				"col-md-4 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-4 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-2 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-1 p-0 ps-1 pe-3"
+			],
+			"ErrorContainer": "ExamplesOverlayEditOverlayDataFormWorkerChildrenErrorContainer"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerChildrenAddButton":
+	{
+		"Type": "ButtonInternal",
+		"Attributes": {
+			"TextID": "TXT.BUTTON.EXAMPLE.OVERLAY.CHILD_ADD",
+			"Style": "btn btn-primary w-100 mt-2 mb-2",
+			"IconStylePost": "fa-solid fa-arrow-up",
+			"Action": "append",
+			"SrcDataObject": "ExamplesOverlayEditOverlayDataFormWorkerChildrenAdd",
+			"DstDataObject": "ExamplesOverlayEditOverlayDataFormWorkerChildren"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerChildrenAdd":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"ChildNameLabel",
+				"ChildName",
+				"ChildFirstnameLabel",
+				"ChildFirstname",
+				"ChildBirthdateLabel",
+				"ChildBirthdate"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 6,
+			"ColAfterElements": 2,
+			"ColStyle": "col-md-4 mb-4"
+		}
+	},
+
+	"ChildNameLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_NAME"
+		}
+	},
+
+	"ChildName":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ChildFirstnameLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user-label",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_FIRSTNAME"
+		}
+	},
+
+	"ChildFirstname":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ChildBirthdateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-birthday-cake",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_BIRTHDATE"
+		}
+	},
+
+	"ChildBirthdate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerCarsSeparator":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"DOMType": "hr",
+			"Style": "p-1"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerCarsHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CARS_HEADER",
+			"Style": "h4 p-2 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerCars":
+	{
+		"Type": "DynRadioList",
+		"Attributes": {
+			"MaxEntries": 5
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row mt-0 ms-0 m-1 p-3 border border-4 border-light rounded-bottom"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_PRIOR_EMPLOYMENT_HEADER",
+			"Style": "h4 p-2 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentCtr":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "p-2"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentErrorContainer":
+	{
+		"Type": "ErrorContainer"
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPriorEmployment":
+	{
+		"Type": "List",
+		"Attributes": {
+			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom border-secondary",
+			"DataMaxRows": 5,
+			"RowsSelectable": false,
+			"Navigation": false,
+			"Columns": [
+				{
+					"ID": "SequenceNr",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.SEQUENCE_NR",
+					"HeaderStyle": "col-md-1 p-3 pt-2 border-secondary border-end text-primary-emphasis rounded-0",
+					"IndexGenerator": true
+				},
+				{
+					"ID": "PriorEmploymentFrom",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_FROM",
+					"HeaderStyle": "col-md-3 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "PriorEmploymentUntil",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_UNTIL",
+					"HeaderStyle": "col-md-2 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "PriorEmploymentType",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_TYPE",
+					"HeaderStyle": "col-md-2 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "PriorEmploymentDays",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_DAYS",
+					"HeaderStyle": "col-md-3 p-3 pt-2 border-secondary border-end text-primary-emphasis",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Type": "date",
+						"Style": "form-control m-1 p-2 w-100 text-primary-emphasis rounded-0"
+					}
+				},
+				{
+					"ID": "BtnRemove",
+					"HeaderTextID": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_REMOVE",
+					"HeaderStyle": "col-md-1 p-3 pt-2 text-primary-emphasis",
+					"ObjectType": "ButtonInternal",
+					"ObjectAttributes": {
+						"Style": "btn m-0 p-1 w-100 text-primary-emphasis",
+						"DOMValue": "<i class=\"h2 fa-solid fa-trash\">",
+						"Action": "remove"
+					}
+				}
+			],
+			"RowStyle": "row m-0 border-bottom border-right",
+			"RowAfterElements": 6,
+			"ColStyle": [
+				"col-md-1 p-2 ps-4 border-secondary border-end",
+				"col-md-3 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-2 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-2 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-3 p-0 ps-1 pe-3 border-secondary border-end",
+				"col-md-1 p-0 ps-1 pe-3"
+			],
+			"ErrorContainer": "ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentErrorContainer"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentAddButton":
+	{
+		"Type": "ButtonInternal",
+		"Attributes": {
+			"TextID": "TXT.BUTTON.EXAMPLE.OVERLAY.PRIOREMPLOYMENT_ADD",
+			"Style": "btn btn-primary w-100 mt-2 mb-2",
+			"IconStylePost": "fa-solid fa-arrow-up",
+			"Action": "append",
+			"SrcDataObject": "ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentAdd",
+			"DstDataObject": "ExamplesOverlayEditOverlayDataFormWorkerPriorEmployment"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentAdd":
+	{
+		"Type": "FormfieldList",
+		"Attributes": {
+			"ObjectIDs": [
+				"PriorEmploymentFromLabel",
+				"PriorEmploymentFrom",
+				"PriorEmploymentUntilLabel",
+				"PriorEmploymentUntil",
+				"PriorEmploymentTypeLabel",
+				"PriorEmploymentType",
+				"PriorEmploymentDaysLabel",
+				"PriorEmploymentDays"
+			],
+			"RowStyle": [
+				"row mb-6"
+			],
+			"RowAfterElements": 8,
+			"ColAfterElements": 2,
+			"ColStyle": "col-md-3 mb-4"
+		}
+	},
+
+	"PriorEmploymentFromLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-magnifying-glass",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_FROM"
+		}
+	},
+
+	"PriorEmploymentFrom":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"PriorEmploymentUntilLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-money-bill",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_UNTIL"
+		}
+	},
+
+	"PriorEmploymentUntil":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"PriorEmploymentTypeLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-dollar-sign",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_TYPE"
+		}
+	},
+
+	"PriorEmploymentType":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"PriorEmploymentDaysLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_DAYS"
+		}
+	},
+
+	"PriorEmploymentDays":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentSeparator":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"DOMType": "hr",
+			"Style": "p-1"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_HEADER",
+			"Style": "h3 p-1 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionText":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT",
+			"Style": "p-1 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerSignature1Separator":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"DOMType": "hr",
+			"Style": "p-1"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_WORKER_SIGNATURE_HEADER",
+			"Style": "h3 p-1 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerRow":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColLeft":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-2"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColMid":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-8"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColRight":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-2"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerDateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNED_AT"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerDate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerUploadLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-signature",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNATURE_UPLOAD"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerUpload":
+	{
+		"Type": "FileUpload",
+		"Attributes": {
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerBtnSignLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-fingerprint",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGN"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerBtnSign":
+	{
+		"Type": "ButtonInternal",
+		"Attributes": {
+			"TextID": "TXT.BUTTON.EXAMPLE.OVERLAY.CONCLUSION_PKCS_SIGN",
+			"Style": "btn btn-primary w-100 mt-2 mb-2",
+			"IconStylePost": "fa-solid fa-file-signature",
+			"Disabled": true
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerSignature2Separator":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"DOMType": "hr",
+			"Style": "p-1"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_MINORS_SIGNATURE_HEADER",
+			"Style": "h3 p-1 text-primary-emphasis float-start"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsSelect":
+	{
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100",
+			"Value": false,
+			"OnChange": {
+				"EnableOnValues": [ true ],
+				"DisableOnValues": [ false ],
+				"ObjectID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsRow"
+			}
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsRow":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColLeft":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-2"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColMid":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-8"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColRight":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-2"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsDateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNED_AT"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsDate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis",
+			"Disabled": true
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsUploadLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-signature",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNATURE_UPLOAD"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsUpload":
+	{
+		"Type": "FileUpload",
+		"Attributes": {
+			"Disabled": true
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsBtnSignLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-fingerprint",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGN"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsBtnSign":
+	{
+		"Type": "ButtonInternal",
+		"Attributes": {
+			"TextID": "TXT.BUTTON.EXAMPLE.OVERLAY.CONCLUSION_PKCS_SIGN",
+			"Style": "btn btn-primary w-100 mt-2 mb-2",
+			"IconStylePost": "fa-solid fa-file-signature",
+			"Disabled": true
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerSignature3Separator":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"DOMType": "hr",
+			"Style": "p-1"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_WORKER_SIGNATURE_HEADER",
+			"Style": "h3 p-1 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerRow":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColLeft":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-2"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColMid":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-8"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColRight":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-2"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerDateLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-calendar",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNED_AT"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerDate":
+	{
+		"Type": "FormfieldText",
+		"Attributes": {
+			"Type": "date",
+			"Style": "form-control border-secondary m-1 p-2 w-100 text-primary-emphasis"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerUploadLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-signature",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNATURE_UPLOAD"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerUpload":
+	{
+		"Type": "FileUpload",
+		"Attributes": {
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerBtnSignLabel":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-fingerprint",
+			"TextID": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGN"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerBtnSign":
+	{
+		"Type": "ButtonInternal",
+		"Attributes": {
+			"TextID": "TXT.BUTTON.EXAMPLE.OVERLAY.CONCLUSION_PKCS_SIGN",
+			"Style": "btn btn-primary w-100 mt-2 mb-2",
+			"IconStylePost": "fa-solid fa-file-signature",
+			"Disabled": true
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerSignature4Separator":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"DOMType": "hr",
+			"Style": "p-1"
+		}
+	},
+
+	"ExamplesOverlayEditOverlayDataFormWorkerBtnSaveDataBackend": {
+		"Type": "Button",
+		"Attributes": {
+			"TextID": "TXT.BUTTON.EXAMPLE.OVERLAY.SAVE_DATA",
+			"Style": "btn btn-primary btn-lg w-100 mt-3",
+			"IconStyle": "fa-solid fa-floppy-disk",
+			"OnClick": "/python/SaveWorkerData.py",
+			"RequestMethod": "POST",
+			"Notify": {
+				"ID": "SaveSystemSettings",
+				"DisplayHeaderID": "TXT.NOTIFYMSG.SAVE_WORKER_DATA"
+			}
 		}
 	},
 

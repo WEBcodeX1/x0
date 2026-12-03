@@ -144,14 +144,14 @@
     "TXT.SYS.FILEUPLOAD.STATUS.FAILED": {
         "id": "TXT.SYS.FILEUPLOAD.STATUS.FAILED",
         "group": "text",
-        "value_de": "Upload Fehler",
-        "value_en": "Upload Error"
+        "value_de": "Fehler",
+        "value_en": "Error"
     },
     "TXT.SYS.FILEUPLOAD.STATUS.SUCCESS": {
         "id": "TXT.SYS.FILEUPLOAD.STATUS.SUCCESS",
         "group": "text",
-        "value_de": "Upload erfolgreich",
-        "value_en": "Upload successful"
+        "value_de": "Erfolg",
+        "value_en": "Success"
     },
     "TXT.SYS.IMAGESELECTOR.ROW.FILE.DESCRIPTION": {
         "id": "TXT.SYS.IMAGESELECTOR.ROW.FILE.DESCRIPTION",
@@ -209,21 +209,51 @@
     },
     "TXT.SYS.ERROR.FORMVALIDATE.DEFAULT": {
         "id": "TXT.SYS.ERROR.FORMVALIDATE.DEFAULT",
-        "group": "form-validate",
+        "group": "sys-error",
         "value_de": "Während der Formularvalidierung ist ein Fehler aufgetreten.",
         "value_en": "An error occurred during form validation."
     },
-    "TXT.SYS.ERROR.FORMVALIDATE.DATE-INTERNATIONAL-FORMAT": {
-        "id": "TXT.SYS.ERROR.FORMVALIDATE.DATE-INTERNATIONAL-FORMAT",
-        "group": "form-validate",
+    "TXT.SYS.ERROR.FORMVALIDATE.DATE_INTERNATIONAL_FORMAT": {
+        "id": "TXT.SYS.ERROR.FORMVALIDATE.DATE_INTERNATIONAL_FORMAT",
+        "group": "sys-error",
         "value_de": "Ungültiges Datum-Format",
         "value_en": "Invalid date format"
     },
-    "TXT.SYS.ERROR.FORMVALIDATE.DATE-GLOBAL-INVALIDDATE": {
-        "id": "TXT.SYS.ERROR.FORMVALIDATE.DATE-GLOBAL-INVALIDDATE",
-        "group": "form-validate",
+    "TXT.SYS.ERROR.FORMVALIDATE.DATE_GLOBAL_INVALIDDATE": {
+        "id": "TXT.SYS.ERROR.FORMVALIDATE.DATE_GLOBAL_INVALIDDATE",
+        "group": "sys-error",
         "value_de": "Ungültiges Datum",
         "value_en": "Invalid Date"
+    },
+    "TXT.SYS.ERROR.TABLE.EMPTY_APPEND_DATA": {
+        "id": "TXT.SYS.ERROR.TABLE.EMPTY_APPEND_DATA",
+        "group": "sys-error",
+        "value_de": "Keine Daten.",
+        "value_en": "No data."
+    },
+    "TXT.SYS.ERROR.TABLE.MAX_ROW_COUNT": {
+        "id": "TXT.SYS.ERROR.TABLE.MAX_ROW_COUNT",
+        "group": "sys-error",
+        "value_de": "Maximum Zeilen erreicht.",
+        "value_en": "Maximum rows reached."
+    },
+    "TXT.SYS.ERROR.TABLE.COLUMN_DOUBLE_ENTRY": {
+        "id": "TXT.SYS.ERROR.TABLE.COLUMN_DOUBLE_ENTRY",
+        "group": "sys-error",
+        "value_de": "Keine doppelten Einträge erlaubt in Spalte: ",
+        "value_en": "Double entries not allowed in column: "
+    },
+    "TXT.SYS.ERROR.TABLE.COLUMN_EMPTY_VALUE": {
+        "id": "TXT.SYS.ERROR.TABLE.COLUMN_EMPTY_VALUE",
+        "group": "sys-error",
+        "value_de": "Keine leeren Spalten erlaubt in Spalte: ",
+        "value_en": "No empty columns allowed in column: "
+    },
+    "TXT.SYS.ERROR.DYNRADIOLIST.MAX_ENTRIES": {
+        "id": "TXT.SYS.ERROR.DYNRADIOLIST.MAX_ENTRIES",
+        "group": "sys-error",
+        "value_de": "Maximale Anzahl Einträge erreicht.",
+        "value_en": "Maximum entries reached."
     },
     "TXT.SYS.BUTTON.SYSSETTING.RESET": {
         "id": "TXT.SYS.BUTTON.SYSSETTING.RESET",
@@ -315,6 +345,12 @@
         "value_de": "Nächste Seite",
         "value_en": "Next Page"
     },
+    "TXT.SYS.PAGINATION.PAGE_DESCRIPTION": {
+        "id": "TXT.SYS.PAGINATION.PAGE_DESCRIPTION",
+        "group": "nav-text",
+        "value_de": "Seite",
+        "value_en": "Page"
+    },
     "TXT.VALIDATE.ERROR.DATE": {
         "id": "TXT.VALIDATE.ERROR.DATE",
         "group": "form-validate",
@@ -344,6 +380,60 @@
         "group": "form-validate",
         "value_de": "Fehlerhafte Sekunde",
         "value_en": "Wrong Second Format"
+    },
+    "TXT.VALIDATE.EMAIL": {
+        "id": "TXT.VALIDATE.EMAIL",
+        "group": "form-validate",
+        "value_de": "Fehlerhaftes Email Format",
+        "value_en": "Wrong email format"
+    },
+    "TXT.VALIDATE.LOGIN_NAME": {
+        "id": "TXT.VALIDATE.LOGIN_NAME",
+        "group": "form-validate",
+        "value_de": "Fehlerhaftes Format Login-Name",
+        "value_en": "Wrong login-name format"
+    },
+    "TXT.VALIDATE.LOGIN_PASS": {
+        "id": "TXT.VALIDATE.LOGIN_PASS",
+        "group": "form-validate",
+        "value_de": "Fehlerhaftes Format Login-Passwort",
+        "value_en": "Wrong login-password format"
+    },
+    "TXT.VALIDATE.STREET_NAME": {
+        "id": "TXT.VALIDATE.STREET_NAME",
+        "group": "form-validate",
+        "value_de": "Fehlerhaftes Format Straßen-Name",
+        "value_en": "Wrong street-name format"
+    },
+    "TXT.VALIDATE.STREET_NR": {
+        "id": "TXT.VALIDATE.STREET_NR",
+        "group": "form-validate",
+        "value_de": "Fehlerhaftes Format Straßen-Nummer",
+        "value_en": "Wrong street-number format"
+    },
+    "TXT.VALIDATE.ZIPCODE_GERMAN": {
+        "id": "TXT.VALIDATE.ZIPCODE_GERMAN",
+        "group": "form-validate",
+        "value_de": "Fehlerhaftes Format Postleitzahl",
+        "value_en": "Wrong zip-code format"
+    },
+    "TXT.VALIDATE.CITY": {
+        "id": "TXT.VALIDATE.CITY",
+        "group": "form-validate",
+        "value_de": "Fehlerhaftes Format Stadt-Name",
+        "value_en": "Wrong city-name format"
+    },
+    "TXT.VALIDATE.PHONENR_PREFIX": {
+        "id": "TXT.VALIDATE.PHONENR_PREFIX",
+        "group": "form-validate",
+        "value_de": "Fehlerhaftes Format Telefonnummer-Prefix",
+        "value_en": "Wrong phonenumber-prefix format"
+    },
+    "TXT.VALIDATE.PHONENR": {
+        "id": "TXT.VALIDATE.PHONENR",
+        "group": "form-validate",
+        "value_de": "Fehlerhaftes Format Telefonnummer",
+        "value_en": "Wrong phonenumber format"
     },
     "TXT.TREE.NODE.INTRO": {
         "id": "TXT.TREE.NODE.INTRO",
@@ -474,8 +564,8 @@
     "TXT.HEADER.EXAMPLES_OVERLAY": {
         "id": "TXT.HEADER.EXAMPLES_OVERLAY",
         "group": "header",
-        "value_de": "Overlay",
-        "value_en": "Overlay"
+        "value_de": "Overlay Beispiele",
+        "value_en": "Overlay Examples"
     },
     "TXT.HEADER.EXAMPLES_BASIC.SLIDERS.TIMER_CONTROLLED": {
         "id": "TXT.HEADER.EXAMPLES_BASIC.SLIDERS.TIMER_CONTROLLED",
@@ -570,38 +660,128 @@
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "In den nachfolgenden ... wird das x0-Framework und seine Features ...",
-        "value_en": "The following demonstration will show what the <b>x0-Framework</b> is capable of. Here, on the introduction <b>x0-Screen</b>, it is demonstrated how easy it is using some very basic System-Objects (<b>sysObjInfoParagraph</b>, <b>sysObjHeaderBodyContainer</b> and <b>sysObjDiv</b>) in combination with the <b>x0-Skeleton</b> positioning system to setup two simple <i>Bootstrap 5.3</i> containers and combining <i>Fontawesome Icons</i> side by side."
+        "value_de": "Die folgende Demonstration zeigt, wozu das <b>x0-framework</b> in der Lage ist. Auf diesem einführenden <b>x0-screen</b> siehst du, wie einfach es ist, grundlegende <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b> und <b>Div</b>) in Kombination mit dem <b>x0-skeleton</b>-Positionierungssystem zu verwenden, um zwei einfache <i>Bootstrap 5.3</i>-Container und <i>Font Awesome</i>-Icons nebeneinander darzustellen.",
+        "value_en": "The following demonstration will show what the <b>x0-framework</b> is capable of. On this introductory <b>x0-screen</b>, you'll see how easy it is to use basic <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b>, and <b>Div</b>) in combination with the <b>x0-skeleton</b> positioning system to set up two simple <i>Bootstrap 5.3</i> containers and combine <i>Font Awesome</i> icons side-by-side."
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "In den nachfolgenden ... wird das x0 Framework und seine Features ...",
-        "value_en": "You should also make use of your own <b>Programmed System Objects (JavaScript Classes)</b>; with a strict, clean OOP model (System Base Classes / Inheritance) they open up a new dimension of dynamic real-time object creation / combination / interaction - without contacting the backend at all."
+        "value_de": "Die Nutzung deiner eigenen, programmatischen <b>x0-system-objects</b> (JavaScript-Klassen) entfaltet erst das <b>volle Potenzial</b> des <b>x0-systems</b>. Aufbauend auf einem sauberen, strikten OOP-Modell (System-Basisklassen und Vererbung) eröffnet das <b>x0-system</b> eine neue Dimension der dynamischen Echtzeit-Objekterstellung, -Kombination und -Interaktion – ganz ohne Kontakt zum Backend.",
+        "value_en": "Using your own custom, programmatic <b>x0-system-objects</b> (JavaScript classes) is what truly unlocks the <b>full potential</b> of the <b>x0-system</b>. Built on a clean, strict OOP model (system base classes and inheritance), the <b>x0-system</b> opens up a new dimension of dynamic, real-time object creation, combination, and interaction—without contacting the backend at all."
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH3": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "In den nachfolgenden ... wird das x0 Framework und seine Features ...",
-        "value_en": "Through its <b>100% generic OOP model</b>, also the data abstraction (recursive) for getting data from objects or setting complex (dependend / multi-dimensional) data (JSON format) will save you <b>a lot</b> of time regarding application service modeling / SOA; even better: any of your Class-based objects are runtime instantiatable, its runtime-data can be (recursively) copied and be used for object-cloning and / or targeted data mix-ins."
+        "value_de": "Dank des <b>100 % generischen OOP-Modells</b> spart dir die systeminterne, rekursive Datenabstraktion – sowohl beim Auslesen von Objekt-Metadaten als auch beim Erstellen komplexer, verschachtelter Objektinstanzen – <b>enorm viel</b> Zeit bei der übergreifenden Service-Modellierung (SOA). Jedes deiner klassenbasierten Objekte lässt sich zur Laufzeit instanziieren, was Echtzeit-Object-Cloning inklusive aller rekursiven Objektdaten ermöglicht.",
+        "value_en": "Thanks to its <b>100% generic OOP model</b>, recursive data abstraction for retrieving data from objects—or setting complex, dependent, multi-dimensional data in JSON format—will save you <b>a lot</b> of time in application service modeling (SOA). Even better, any of your class-based objects can be instantiated at runtime, and their runtime data can be recursively copied for object cloning or targeted data mix-ins."
+    },
+    "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START": {
+        "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START",
+        "group": "infobox-text",
+        "value_de": "Basis-Können",
+        "value_en": "Basic Skills"
+    },
+    "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1": {
+        "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1",
+        "group": "infobox-text",
+        "value_de": "Diese interaktiven Beispiele (Menüpunkt Basic/Examples) zeigen ausschließlich <b>Basisbeispiele</b> von UI-Komponenten in Aktion; <b>erweiterte Beispiele</b> folgen in den weiteren Unterkapiteln des Menüs. Der erste Tab <b>Progress/Sliders</b> veranschaulicht sowohl <i>zeitgesteuerte</i> als auch <i>schrittgesteuerte</i> <b>Fortschrittsbalken</b>.",
+        "value_en": "These interactive examples inside the Basic/Examples menu-point showcase only <b>basic examples</b> of ready-to-use UI components in action—more <b>enhanced examples</b> are covered in the following menu sub-chapters. In the first <b>Progress/Sliders</b> tab, you'll find both <i>timer-based</i> and <i>step-controlled</i> <b>progress bars</b>."
+    },
+    "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2": {
+        "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2",
+        "group": "infobox-text",
+        "value_de": "Während der zweite Tab die Darstellung verschachtelter <i>Combined Objects</i> anhand von Flugdaten in einem <b>List</b>-Systemobjekt demonstriert, zeigt der dritte Tab ein <b>editierbares</b> <b>List</b>-Objekt für die Datenbearbeitung in Echtzeit.",
+        "value_en": "The second tab demonstrates how nested <i>combined objects</i> can be rendered inside a <b>List</b> system object using flight data, while the third tab showcases a fully <b>editable</b> <b>List</b> for dynamic data manipulation."
+    },
+    "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH3": {
+        "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH3",
+        "group": "infobox-text",
+        "value_de": "Ein Blick in die Datei <b>userObjExampleWizard.js</b> (passend zum Beispiel <i>Step-Controlled Progress</i>) zeigt, wie sauber sich die programmatische Umsetzung des Wizards inklusive Schrittsteuerung, Formularvalidierung und dynamischer Button-Aktivierung gestaltet. Die übrigen <b>List</b>-Beispiele sind rein deklarativ aufgebaut – hier lohnt sich ein Blick auf deren Konfiguration in der <b>object.json</b>-Datei.",
+        "value_en": "You should take a look inside <b>userObjExampleWizard.js</b>, reflecting the <i>Step-Controlled Progress</i> example, to see how simple a programmatic wizard implementation—including step control, form validation, and dynamic button activation—is. The other <b>List</b> examples are declarative only; it is worth a look at how they are configured inside <b>object.json</b>."
     },
     "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START",
         "group": "infobox-text",
-        "value_de": "Beschreibung:",
-        "value_en": "Description:"
+        "value_de": "Copy/Paste",
+        "value_en": "Copy/Paste"
+    },
+    "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1": {
+        "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1",
+        "group": "infobox-text",
+        "value_de": "Copy & Paste ist ein zentrales <b>x0-feature</b>: Ob per Kontextmenü oder Button – Daten lassen sich über die interne Zwischenablage problemlos zwischen Objekten kopieren und einfügen. Da das Feature strikt objektorientiert umgesetzt ist und im gesamten x0-Ökosystem alles ein <b>Objekt</b> ist, lässt sich nahezu jedes Element mit dieser Funktion erweitern.",
+        "value_en": "Copy/paste is a fundamental <b>x0-feature</b>—whether triggered via a right-click context menu or dedicated buttons, interacting with the internal clipboard across objects is seamless. Because it follows a strict OOP design and everything inside the x0-ecosystem is an <b>object</b>, virtually any element can be decorated with this functionality."
+    },
+    "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH2": {
+        "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH2",
+        "group": "infobox-text",
+        "value_de": "Im Detail: Ein Rechtsklick an einer beliebigen Stelle des Formularelements <i>Source ObjectType - FormfieldList</i> öffnet ein Kontextmenü mit den Optionen <i>Daten kopieren</i> und <i>Daten einfügen</i>. Über <i>Daten kopieren</i> lassen sich erfasste Formularwerte direkt in die interne Zwischenablage übernehmen, während <i>Daten einfügen</i> die aktuell dort hinterlegten Daten in das Formular zurückschreibt.",
+        "value_en": "Now, in detail: right-clicking anywhere within the boundaries of the <i>Source ObjectType - FormfieldList</i> form element opens a context menu with the options <i>Copy data</i> and <i>Set data</i>. If you enter data into this form and select <i>Copy data</i>, the values are copied to the internal clipboard; selecting <i>Set data</i> writes the current clipboard data back into the form."
+    },
+    "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH3": {
+        "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH2",
+        "group": "infobox-text",
+        "value_de": "Um zu demonstrieren, dass sich Daten aus der Zwischenablage in unterschiedliche Typen von <b>x0-Objekten</b> einfügen lassen, stehen am unteren Rand dieses <b>x0-Screens</b> zwei Tabs mit verschiedenen Ziel-Objekttypen zur Auswahl: Tab 1 gehört zum Objekttyp <b>FormList</b>, Tab 2 zum Typ <b>List</b>. Dieses Beispiel veranschaulicht die Arbeit mit Datencontainern und Datenmanipulation – nach dem Ändern der Werte in der Ziel-FormList lassen sich diese erneut in die Zwischenablage kopieren und in die Quell-FormList zurückschreiben.",
+        "value_en": "To show that clipboard data can be inserted into different types of <b>x0-objects</b>, two tabs representing distinct target object types are available at the bottom of this <b>x0-screen</b>: Tab 1 is of object type <b>FormList</b>, and Tab 2 is of type <b>List</b>. This example emphasizes data containers and data manipulation—after modifying data in the target <b>FormList</b>, you can copy it back to the clipboard and paste it into the source <b>FormList</b>."
+    },
+    "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START": {
+        "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START",
+        "group": "infobox-text",
+        "value_de": "Overlay",
+        "value_en": "Overlay"
+    },
+    "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH1": {
+        "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START",
+        "group": "infobox-text",
+        "value_de": "Der Unterabschnitt für Overlay-Beispiele demonstriert das <b>globale Overlay</b>, das sich vollständig über jedem anderen <b>x0-screen</b> öffnet. Es existieren zwar noch weitere Overlay-Typen, diese sind jedoch nicht Gegenstand dieses Abschnitts.",
+        "value_en": "The overlay examples subsection demonstrates the <b>global overlay</b> that opens completely on top of any other <b>x0-screen</b>. While other overlay types exist, they are beyond the scope of this section."
+    },
+    "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH2": {
+        "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH1",
+        "group": "infobox-text",
+        "value_de": "Um schließlich das globale Overlay zu öffnen: 1. Daten in das Formular eingeben, 2. per Rechtsklick in die Zwischenablage kopieren, 3. Daten an die rechte Tabelle anhängen (Rechtsklick auf den Tabellenkopf und <i>Daten anhängen</i> auswählen), 4. Rechtsklick auf eine Tabellenzeile und <i>Im Overlay editieren</i> auswählen.",
+        "value_en": "To finally open the global overlay: 1. enter data into the form, 2. copy (right-click) to the clipboard, 3. append data to the right-hand table (right-click on the table header and select Append Data), 4. right-click on a data containing table row and select Edit in Overlay."
+    },
+    "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH3": {
+        "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH2",
+        "group": "infobox-text",
+        "value_de": "Neben dem <b>globalen Overlay</b> unterstützt das <b>x0-framework</b> auch kontextgesteuerte Overlay-Typen, die sich dynamisch an der aktuellen Position des Mauszeigers ausrichten. Diese kontextbezogenen Overlays sind unter dem Menüpunkt <b>Examples/Editable Templates</b> zu finden.",
+        "value_en": "In addition to the <b>global overlay</b>, the <b>x0-framework</b> also supports context-driven overlay types that dynamically align themselves with the current mouse cursor position. You can explore and test these contextual overlays in action under the <b>Examples/Editable Templates</b> menu item."
+    },
+    "TXT.EXAMPLES.EDITABLE_TEMPLATES.INFOPARAGRAPH.START": {
+        "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.INFOPARAGRAPH.START",
+        "group": "infobox-text",
+        "value_de": "Editierbare Templates",
+        "value_en": "Editable Templates"
+    },
+    "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1": {
+        "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1",
+        "group": "infobox-text",
+        "value_de": "Dieser Beispielabschnitt präsentiert zwei Komponenten, die das <b>x0-Framework</b> auf seinem höchsten architektonischen Niveau demonstrieren. Das linke Beispiel demonstriert <b>Multi-View-Objekte</b>, die zur Laufzeit dynamisch umgeschaltet / angepasst gerendert werden können, während die saubere, zugrunde liegende programmatische Abstraktionsebene erhalten bleibt. Das rechte Beispiel illustriert verschachtelte, abhängige Objekthierarchien mit mehr als zwei Ebenen (Card -> Tasklists -> Tasks).",
+        "value_en": "This examples subsection showcases two components that demonstrate the <b>x0-framework</b> at its most advanced architectural level. The left example highlights objects with multiple views that can be dynamically switched and re-rendered at runtime while maintaining their clean, underlying programmatic abstraction layer. The right example illustrates nested, dependent object hierarchies with more than two levels (Card->Tasklists->Tasks)."
+    },
+    "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2": {
+        "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2",
+        "group": "infobox-text",
+        "value_de": "Beachte bitte, dass Elemente, die dem linken Beispiel hinzugefügt werden, automatisch seitenweise durchblättert werden können (Paging). Icons lassen sich entweder vor dem Hinzufügen eines Elements zuweisen oder nachdem dieses über das Rechtsklick-Kontextmenü in den Bearbeitungsmodus versetzt wurde. Zudem können Sie alle Elemente gleichzeitig in den Bearbeitungsmodus schalten – selbst jene, die aktuell nicht sichtbar sind. Es lohnt sich, einen Blick in die Datei <b>userObjExampleEditableItemContainer.js</b> zu werfen, um die Funktionsweise im Detail nachzuvollziehen.",
+        "value_en": "Note that when adding items to the left example, they are automatically pageable. Icons can be assigned either before adding an item or after switching it into edit mode via the right-click context menu. Additionally, you can switch all items into edit mode at once—even those not currently visible. Take a look inside <b>userObjExampleEditableItemContainer.js</b> to see how this is implemented."
+    },
+    "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH3": {
+        "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH3",
+        "group": "infobox-text",
+        "value_de": "Das rechte Beispiel demonstriert im Detail, wie zuverlässige, abhängige Interaktionen über Callbacks, die Integration positionierbarer Overlays sowie die interne Datenverarbeitung zusammenspielen. Zudem dient es als Prototyp für den <b>x0-generic-data-abstraction-layer</b>, bis dieses Feature in <b>x0</b> Version 1.2 produktionsreif wird.",
+        "value_en": "The right example demonstrates in detail how reliable dependent interaction via callbacks, positionable overlay integration, and internal data handling work together. It also serves as a prototype for the <b>x0-generic-data-abstraction-layer</b> until this feature becomes production-ready in <b>x0</b> version 1.2."
     },
     "TXT.INTRODUCTION.CONTAINER_RIGHT.HEADER": {
         "id": "TXT.INTRODUCTION.CONTAINER_RIGHT.HEADER",
         "group": "text",
-        "value_de": "x0-Framework auf der rechten Seite",
-        "value_en": "x0-Framework on the right"
+        "value_de": "x0-framework auf der rechten Seite",
+        "value_en": "x0-framework on the right"
     },
     "TXT.INTRODUCTION.CONTAINER_LEFT.HEADER": {
         "id": "TXT.INTRODUCTION.CONTAINER_LEFT.HEADER",
         "group": "text",
-        "value_de": "x0-Framework auf der linken Seite",
-        "value_en": "x0-Framework on the left"
+        "value_de": "x0-framework auf der linken Seite",
+        "value_en": "x0-framework on the left"
     },
     "TXT.INTRODUCTION.CONTAINER_RIGHT.PARAGRAPH": {
         "id": "TXT.INTRODUCTION.CONTAINER_RIGHT.PARAGRAPH",
@@ -656,12 +836,6 @@
         "group": "table-header",
         "value_de": "Persönliches Gepäck",
         "value_en": "Personal Luggage"
-    },
-    "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1": {
-        "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1",
-        "group": "infobox-text",
-        "value_de": "Copy/Paste Beschreibung ...",
-        "value_en": "Copy/Paste description ..."
     },
     "TXT.EXAMPLES.COPYPASTE.LABEL.WORKER_NAME": {
         "id": "TXT.EXAMPLES.COPYPASTE.LABEL.WORKER_NAME",
@@ -729,6 +903,12 @@
         "value_de": "Anmerkung Beschreibung",
         "value_en": "Remark Description"
     },
+    "TXT.EXAMPLE.EDITABLE_ITEM.ERROR.MISSING_DATA": {
+        "id": "TXT.EXAMPLE.EDITABLE_ITEM.ERROR.MISSING_DATA",
+        "group": "error-container",
+        "value_de": "Überschrift und Beschreibungstext müssen angegeben werden.",
+        "value_en": "Header and description text must be provided."
+    },
     "TXT.BUTTON.EXAMPLE.TEMPLATE1.ADD_ITEM": {
         "id": "TXT.BUTTON.EXAMPLE.TEMPLATE1.ADD_ITEM",
         "group": "button",
@@ -774,14 +954,14 @@
     "TXT.TABLE.EXAMPLES_COPYPASTE.DSTLIST.HEADER.TEAM_PERCENTAGE_MIN": {
         "id": "TXT.TABLE.EXAMPLES_COPYPASTE.DSTLIST.HEADER.TEAM_PERCENTAGE_MIN",
         "group": "table-header",
-        "value_de": "Min",
-        "value_en": "Min"
+        "value_de": "Min%",
+        "value_en": "Min%"
     },
     "TXT.TABLE.EXAMPLES_COPYPASTE.DSTLIST.HEADER.TEAM_PERCENTAGE_MAX": {
         "id": "TXT.TABLE.EXAMPLES_COPYPASTE.DSTLIST.HEADER.TEAM_PERCENTAGE_MAX",
         "group": "table-header",
-        "value_de": "Max",
-        "value_en": "Max"
+        "value_de": "Max%",
+        "value_en": "Max%"
     },
     "TXT.TABLE.EXAMPLES_OVERLAY.HEADER.SEQUENCE_NUMBER": {
         "id": "TXT.TABLE.EXAMPLES_OVERLAY.HEADER.SEQUENCE_NUMBER",
@@ -792,8 +972,8 @@
     "TXT.HEADER.SETTINGS_GLOBAL": {
         "id": "TXT.HEADER.SETTINGS_GLOBAL",
         "group": "header",
-        "value_de": "x0-Framework - Einstellungen",
-        "value_en": "x0-Framework - Settings"
+        "value_de": "x0-framework - Einstellungen",
+        "value_en": "x0-framework - Settings"
     },
     "TXT.CARD.SETTINGS_GLOBAL": {
         "id": "TXT.CARD.SETTINGS_GLOBAL",
@@ -822,8 +1002,8 @@
     "TXT.HEADER.SETTINGS_LANGUAGE": {
         "id": "TXT.HEADER.SETTINGS_LANGUAGE",
         "group": "header",
-        "value_de": "x0-Framework - Sprache",
-        "value_en": "x0-Framework - Language"
+        "value_de": "x0-framework - Sprache",
+        "value_en": "x0-framework - Language"
     },
     "TXT.CARD.SETTINGS_LANGUAGE": {
         "id": "TXT.CARD.SETTINGS_LANGUAGE",
@@ -834,26 +1014,50 @@
     "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.START": {
         "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.START",
         "group": "infobox-text",
-        "value_de": "Beschreibung:",
-        "value_en": "Description:"
+        "value_de": "Mehrsprachigkeit",
+        "value_en": "Multilanguage"
     },
     "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "&nbsp;Mit ... kann die Sprache in real-time umgestellt werden ...",
-        "value_en": "&nbsp;Here you can switch between languages in real-time (current english and german)."
+        "value_de": "Eines der beeindruckendsten <b>x0-features</b> ist die Sprachumschaltung in Echtzeit (Mehrsprachigkeit). Beim Wechsel der Sprache werden alle Anwendungsobjekte, die lokalisierte Texte enthalten, automatisch mit den entsprechenden Übersetzungen aktualisiert. Derzeit werden Englisch und Deutsch unterstützt, das System lässt sich mit moderatem Aufwand um weitere Sprachen erweitern.",
+        "value_en": "One of the most impressive <b>x0-feature</b> is that language (multi-language) is switchable in real-time, when the language is getting switched, the whole applications objects holding multi-language texts will be updated with the corresponding language texts. Currently english and german languages are supported, but also with moderate effort, this is extendable to additional languages."
+    },
+    "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2": {
+        "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2",
+        "group": "infobox-text",
+        "value_de": "Teste die Sprachumschaltung, indem du im untenstehenden Dropdown-Menü eine Option auswählst und anschließend auf die Schaltfläche <b>Sprache festlegen</b> klickst.",
+        "value_en": "Try switching the language by selecting an option from the dropdown below and then clicking the <b>Set language</b> button."
     },
     "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START": {
         "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START",
         "group": "infobox-text",
-        "value_de": "Beschreibung:",
-        "value_en": "Description:"
+        "value_de": "System-Einstellungen",
+        "value_en": "System-Settings"
     },
     "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "&nbsp;Das ist die Beschreibung der Systemsettings ...",
-        "value_en": "&nbsp;This is the description of the systemsettings ..."
+        "value_de": "Der Bereich „System Settings“ dient lediglich als virtuelles Beispiel (hier werden keine echten Systemeinstellungen verwaltet), um zu demonstrieren, wie sich benutzerdefinierte <b>x0-classes</b> programmatisch erstellen lassen, die als Container fungieren. Wirf einen genaueren Blick in die Dateien <b>sysObjSystemSettingsContainer.js</b> und <b>sysObjSystemSettingsContainerGrid.js</b>, um nachzuvollziehen, wie diese Einstellungen implementiert sind, und sieh dir auch die Datei <b>object.json</b> für die deklarative Konfiguration an.",
+        "value_en": "The „System Settings“ section is a virtual example only (no actual system settings are managed here) designed to demonstrate how to programmatically build custom <b>x0-classes</b> that act as containers. Take a closer look at <b>sysObjSystemSettingsContainer.js</b> and <b>sysObjSystemSettingsContainerGrid.js</b> to see how these settings are implemented, and also check <b>object.json</b> for the declarative configuration."
+    },
+    "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH2": {
+        "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1",
+        "group": "infobox-text",
+        "value_de": "Um erweiterte <b>x0-rendering</b>-Funktionen zu demonstrieren, wirf einen genaueren Blick auf die Messaging Server Settings unter dem Tab <b>System Settings</b>: Diese werden automatisch rekursiv aktiviert oder deaktiviert, sobald das Kontrollkästchen <b>System Settings</b> unter der Messaging Server Component umgeschaltet wird. Beachte außerdem, dass der Tab <b>Default Settings</b> das Laufzeit-View-Switching-Feature von <b>x0-grid</b> demonstriert, mit dem du zwischen einem 3-spaltigen und einem 6-spaltigen Layout wechseln kannst, ohne Formulareingabedaten zu verlieren.",
+        "value_en": "To demonstrate advanced <b>x0-rendering</b> capabilities, take a closer look at the Messaging Server Settings under the <b>System Settings</b> tab, which are automatically enabled or disabled recursively when the <b>System Settings</b> checkbox under the Messaging Server Component is toggled. Also note that the <b>Default Settings</b> tab demonstrates the <b>x0-grid</b> runtime view-switching feature, allowing you to switch between a 3-column and a 6-column layout without losing form input data."
+    },
+    "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START": {
+        "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START",
+        "group": "infobox-text",
+        "value_de": "Drag&Drop",
+        "value_en": "Drag&Drop"
+    },
+    "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1": {
+        "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1",
+        "group": "infobox-text",
+        "value_de": "Das <b>x0-drag-and-drop</b> Feature wurde bereits vorbereitet, jedoch wurde die strategische Entscheidung getroffen, die Implementierung zurückzustellen, bis der <b>x0-generic-data-abstraction-layer</b> in <b>x0</b> Version 1.2 fertiggestellt ist.",
+        "value_en": "The <b>x0-drag-and-drop</b> feature has already been prepared, but a strategic decision was made to defer its implementation until the <b>x0-generic-data-abstraction-layer</b> has been completed in <b>x0</b> version 1.2."
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.THEME": {
         "id": "TXT.SYSTEMSETTINGS.SYSTEM.THEME",
@@ -1057,8 +1261,26 @@
     "TXT.SYSTEMSETTINGS.TIMEOUT.INDICATOR_BACKEND_SERVICE": {
         "id": "TXT.SYSTEMSETTINGS.TIMEOUT.INDICATOR_BACKEND_SERVICE",
         "group": "sys-setting",
-        "value_de": "Server Timeout",
-        "value_en": "Server Timeout"
+        "value_de": "Backend Service",
+        "value_en": "Backend Service"
+    },
+    "TXT.SYSTEMSETTINGS.TIMEOUT.INDICATOR_INTERNAL": {
+        "id": "TXT.SYSTEMSETTINGS.TIMEOUT.INDICATOR_INTERNAL",
+        "group": "sys-setting",
+        "value_de": "Interne Speicherung",
+        "value_en": "Internal Save"
+    },
+    "TXT.SYSTEMSETTINGS.TIMEOUT.DRAG_DROP": {
+        "id": "TXT.SYSTEMSETTINGS.TIMEOUT.DRAG_DROP",
+        "group": "sys-setting",
+        "value_de": "Drag&Drop",
+        "value_en": "Drag&Drop"
+    },
+    "TXT.SYSTEMSETTINGS.TIMEOUT.AI_TIPS": {
+        "id": "TXT.SYSTEMSETTINGS.TIMEOUT.AI_TIPS",
+        "group": "sys-setting",
+        "value_de": "KI Tips",
+        "value_en": "AI Tips"
     },
     "TXT.BUTTON.SYSTEMSETTINGS.SAVE_SETTINGS": {
         "id": "TXT.BUTTON.SYSTEMSETTINGS.SAVE_SETTINGS",
@@ -1099,8 +1321,14 @@
     "TXT.HEADER.EXAMPLE.OVERLAY": {
         "id": "TXT.HEADER.EXAMPLE.OVERLAY",
         "group": "header",
-        "value_de": "Beispiel Overlay - Mitarbeiter Daten bearbeiten",
-        "value_en": "Example Overlay - Edit Worker Data"
+        "value_de": "Beispiel Overlay - Personalfragebogen (Deutschland)",
+        "value_en": "Example Overlay - Personnel Questionnaire (Germany)"
+    },
+    "TXT.HEADER.EXAMPLE.DRAGDROP": {
+        "id": "TXT.HEADER.EXAMPLE.DRAGDROP",
+        "group": "header",
+        "value_de": "Drag&Drop Examples",
+        "value_en": "Drag&Drop Examples"
     },
     "TXT.FORMFIELD.EXAMPLE_WIZARD.PERSON.NAME": {
         "id": "TXT.FORMFIELD.EXAMPLE_WIZARD.PERSON.NAME",
@@ -1201,7 +1429,7 @@
     "TXT.VALIDATE.PERSON.GERMAN_NAME": {
         "id": "TXT.VALIDATE.PERSON.GERMAN_NAME",
         "group": "validate-display",
-        "value_de": "In deutscher Name darf lediglich die Zeichen 'a-z, A-Z, äöüÄÖÜ.-' enthalten.",
+        "value_de": "Ein deutscher Name darf lediglich die Zeichen 'a-z, A-Z, äöüÄÖÜ.-' enthalten.",
         "value_en": "A german name only should contain the following characters: 'a-z, A-Z, äöüÄÖÜ.-'."
     },
     "TXT.FORMFIELD.EXAMPLE_WIZARD.PERSON.ADDRESS.STREET": {
@@ -1389,5 +1617,965 @@
         "group": "header",
         "value_de": "Quelldaten - kopieren mit Rechtsklick",
         "value_en": "Source Data - copy by right-click"
+    },
+    "TXT.SETTINGS.GRID_COLUMN_VIEW.ONE_SETTING_PER_ROW": {
+        "id": "TXT.SETTINGS.GRID_COLUMN_VIEW.ONE_SETTING_PER_ROW",
+        "group": "pulldown-option",
+        "value_de": "Einzel-Zeilen Ansicht",
+        "value_en": "One Row View"
+    },
+    "TXT.SETTINGS.GRID_COLUMN_VIEW.TWO_SETTINGS_PER_ROW": {
+        "id": "TXT.SETTINGS.GRID_COLUMN_VIEW.TWO_SETTINGS_PER_ROW",
+        "group": "pulldown-option",
+        "value_de": "Zwei-Spalten Ansicht",
+        "value_en": "Two Column View"
+    },
+    "TXT.EXAMPLE.TIMED_PROGRESS.ERROR.MIN_MAX": {
+        "id": "TXT.EXAMPLE.TIMED_PROGRESS.ERROR.MIN_MAX",
+        "group": "error",
+        "value_de": "Das Interval Minimum muss zwischen 100 und 500 liegen, Erhöhung innerhalb 1 bis 10",
+        "value_en": "The interval minimum must be between 100 and 500, increase value between 1 and 10"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.PERSONAL_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.PERSONAL_DATA",
+        "group": "tab",
+        "value_de": "Persönliche Angaben",
+        "value_en": "Personal Data"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.BANK_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.BANK_DATA",
+        "group": "tab",
+        "value_de": "Bank Daten",
+        "value_en": "Bank Data"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONTRACT_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONTRACT_DATA",
+        "group": "tab",
+        "value_de": "Vertrags Daten",
+        "value_en": "Contract Data"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.SCHOOL_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.SCHOOL_DATA",
+        "group": "tab",
+        "value_de": "Schule",
+        "value_en": "School"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.WORKING_HOURS": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.WORKING_HOURS",
+        "group": "tab",
+        "value_de": "Arbeitszeit",
+        "value_en": "Working Hours"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.TAX_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.TAX_DATA",
+        "group": "tab",
+        "value_de": "Steuer/Versicherung",
+        "value_en": "Tax/Insurance"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ASSETS_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ASSETS_DATA",
+        "group": "tab",
+        "value_de": "Vermögenswerte",
+        "value_en": "Assets"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ADDITIONAL_DATA": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.ADDITIONAL_DATA",
+        "group": "tab",
+        "value_de": "Weitere Daten",
+        "value_en": "Additional Data"
+    },
+    "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONCLUSION": {
+        "id": "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.CONCLUSION",
+        "group": "tab",
+        "value_de": "Abschluss",
+        "value_en": "Conclusion"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PERSONAL_NR": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PERSONAL_NR",
+        "group": "form-label",
+        "value_de": "Personalnummer",
+        "value_en": "Employee Number"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_NAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_NAME",
+        "group": "form-label",
+        "value_de": "Familienname",
+        "value_en": "Family Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_FIRSTNAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_FIRSTNAME",
+        "group": "form-label",
+        "value_de": "Vorname",
+        "value_en": "First Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHNAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHNAME",
+        "group": "form-label",
+        "value_de": "Geburtsname",
+        "value_en": "Birth Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHDATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FAMILY_BIRTHDATE",
+        "group": "form-label",
+        "value_de": "Geburtsdatum",
+        "value_en": "Birth Date"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_CITY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_CITY",
+        "group": "form-label",
+        "value_de": "Geburtsstadt",
+        "value_en": "Birth City"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_COUNTRY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BIRTH_COUNTRY",
+        "group": "form-label",
+        "value_de": "Geburtsland",
+        "value_en": "Birth Country"
+    },
+    "TXT.EXAMPLES.OVERLAY.COUNTRY.GERMANY": {
+        "id": "TXT.EXAMPLES.OVERLAY.COUNTRY.GERMANY",
+        "group": "pulldown-option",
+        "value_de": "Deutschland",
+        "value_en": "Germany"
+    },
+    "TXT.EXAMPLES.OVERLAY.COUNTRY.ENGLAND": {
+        "id": "TXT.EXAMPLES.OVERLAY.COUNTRY.ENGLAND",
+        "group": "pulldown-option",
+        "value_de": "England",
+        "value_en": "Great Britain"
+    },
+    "TXT.EXAMPLES.OVERLAY.COUNTRY.USA": {
+        "id": "TXT.EXAMPLES.OVERLAY.COUNTRY.USA",
+        "group": "pulldown-option",
+        "value_de": "Amerika",
+        "value_en": "United States of America"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.NATIONALITY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.NATIONALITY",
+        "group": "form-label",
+        "value_de": "Staatsangehörigkeit",
+        "value_en": "Nationality"
+    },
+    "TXT.EXAMPLES.OVERLAY.NATIONALITY.GERMAN": {
+        "id": "TXT.EXAMPLES.OVERLAY.NATIONALITY.GERMAN",
+        "group": "pulldown-option",
+        "value_de": "Deutsch",
+        "value_en": "German"
+    },
+    "TXT.EXAMPLES.OVERLAY.NATIONALITY.TURKISH": {
+        "id": "TXT.EXAMPLES.OVERLAY.NATIONALITY.TURKISH",
+        "group": "pulldown-option",
+        "value_de": "Türkisch",
+        "value_en": "Turkish"
+    },
+    "TXT.EXAMPLES.OVERLAY.NATIONALITY.ITALIAN": {
+        "id": "TXT.EXAMPLES.OVERLAY.NATIONALITY.ITALIAN",
+        "group": "pulldown-option",
+        "value_de": "Italienisch",
+        "value_en": "Italian"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.MARITAL_STATUS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.MARITAL_STATUS",
+        "group": "form-label",
+        "value_de": "Familienstand",
+        "value_en": "Marital Status"
+    },
+    "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.SINGLE": {
+        "id": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.SINGLE",
+        "group": "pulldown-option",
+        "value_de": "Ledig",
+        "value_en": "Single"
+    },
+    "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.MARRIED": {
+        "id": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.MARRIED",
+        "group": "pulldown-option",
+        "value_de": "Verheiratet",
+        "value_en": "Married"
+    },
+    "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.WIDOWED": {
+        "id": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.WIDOWED",
+        "group": "pulldown-option",
+        "value_de": "Verwitwet",
+        "value_en": "Widowed"
+    },
+    "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.DIVORCED": {
+        "id": "TXT.EXAMPLES.OVERLAY.MARITAL_STATUS.DIVORCED",
+        "group": "pulldown-option",
+        "value_de": "Geschieden",
+        "value_en": "Divorced"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.GENDER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.GENDER",
+        "group": "form-label",
+        "value_de": "Geschlecht",
+        "value_en": "Gender"
+    },
+    "TXT.EXAMPLES.OVERLAY.GENDER.INDEFINITE": {
+        "id": "TXT.EXAMPLES.OVERLAY.GENDER.INDEFINITE",
+        "group": "pulldown-option",
+        "value_de": "Unbestimmt",
+        "value_en": "Indefinite"
+    },
+    "TXT.EXAMPLES.OVERLAY.GENDER.MALE": {
+        "id": "TXT.EXAMPLES.OVERLAY.GENDER.MALE",
+        "group": "pulldown-option",
+        "value_de": "Männlich",
+        "value_en": "Male"
+    },
+    "TXT.EXAMPLES.OVERLAY.GENDER.FEMALE": {
+        "id": "TXT.EXAMPLES.OVERLAY.GENDER.FEMALE",
+        "group": "pulldown-option",
+        "value_de": "Weiblich",
+        "value_en": "Female"
+    },
+    "TXT.EXAMPLES.OVERLAY.GENDER.DIVERSE": {
+        "id": "TXT.EXAMPLES.OVERLAY.GENDER.DIVERSE",
+        "group": "pulldown-option",
+        "value_de": "Divers",
+        "value_en": "Diverse"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.DISABLED": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.DISABLED",
+        "group": "form-label",
+        "value_de": "Schwerbehindert",
+        "value_en": "Severly Disabled"
+    },
+    "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE": {
+        "id": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
+        "group": "pulldown-option",
+        "value_de": "Nein",
+        "value_en": "No"
+    },
+    "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE": {
+        "id": "TXT.EXAMPLES.OVERLAY.DISABLED.TRUE",
+        "group": "pulldown-option",
+        "value_de": "Ja",
+        "value_en": "Yes"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NAME",
+        "group": "form-label",
+        "value_de": "Straßenname",
+        "value_en": "Street Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NR": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.STREET_NR",
+        "group": "form-label",
+        "value_de": "Nummer",
+        "value_en": "Number"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ZIPCODE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ZIPCODE",
+        "group": "form-label",
+        "value_de": "Postleitzahl",
+        "value_en": "Zipcode"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CITY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CITY",
+        "group": "form-label",
+        "value_de": "Stadt",
+        "value_en": "City"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.INSURANCE_ID": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.INSURANCE_ID",
+        "group": "form-label",
+        "value_de": "Versicherungsnummer gemäß SV-Ausweis",
+        "value_en": "Insurance Number (SV-ID)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BANK_IBAN": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BANK_IBAN",
+        "group": "form-label",
+        "value_de": "IBAN",
+        "value_en": "IBAN"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BANK_BIC": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BANK_BIC",
+        "group": "form-label",
+        "value_de": "BIC",
+        "value_en": "BIC"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.BANK_DIFFERENT_OWNER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.BANK_DIFFERENT_OWNER",
+        "group": "form-label",
+        "value_de": "Abweichender Kontoinhaber",
+        "value_en": "Different Account Owner"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_START_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_START_DATE",
+        "group": "form-label",
+        "value_de": "Eintrittsdatum",
+        "value_en": "Start Date"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_MAIN_OCCUPATION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_MAIN_OCCUPATION",
+        "group": "form-label",
+        "value_de": "Haupt/Nebenbeschäftigung",
+        "value_en": "Main Occupation/Secondary Employment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_INITIAL_ENTRY_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_INITIAL_ENTRY_DATE",
+        "group": "form-label",
+        "value_de": "Ersteintrittsdatum",
+        "value_en": "Date of Initial Entry"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXERCISED_ACTIVITY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXERCISED_ACTIVITY",
+        "group": "form-label",
+        "value_de": "Ausgeübte Tätigkeit",
+        "value_en": "Exercised Activity"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EMPLOYMENT_ENTERPRISE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EMPLOYMENT_ENTERPRISE",
+        "group": "form-label",
+        "value_de": "Beschäftigungsbetrieb",
+        "value_en": "Employment Enterprise"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_JOB_TITLE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_JOB_TITLE",
+        "group": "form-label",
+        "value_de": "Berufsbezeichnung",
+        "value_en": "Job Title"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD",
+        "group": "form-label",
+        "value_de": "Probezeit",
+        "value_en": "Probationary Period"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD_DURATION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_PROBATIONARY_PERIOD_DURATION",
+        "group": "form-label",
+        "value_de": "Dauer Probezeit",
+        "value_en": "Probationary Period Duration"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_CONTRACTS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_CONTRACTS",
+        "group": "form-label",
+        "value_de": "Weitere Beschäftigungen",
+        "value_en": "Existing Contracts"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_MINOR_EMPLOYMENT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_EXISTING_MINOR_EMPLOYMENT",
+        "group": "form-label",
+        "value_de": "Geringfügige Beschäftigung?",
+        "value_en": "Minor Employment?"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_COST_CENTER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_COST_CENTER",
+        "group": "form-label",
+        "value_de": "Kostenstelle",
+        "value_en": "Cost Center"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_DEPARTMENT_NUMBER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_DEPARTMENT_NUMBER",
+        "group": "form-label",
+        "value_de": "Abteilungsnummer",
+        "value_en": "Department Number"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_DEGREE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_DEGREE",
+        "group": "form-label",
+        "value_de": "Höchster Schulabschluss",
+        "value_en": "Highest School Degree"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_PROFESSIONAL_TRAINING": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_HIGHEST_PROFESSIONAL_TRAINING",
+        "group": "form-label",
+        "value_de": "Höchste Berufsausbildung",
+        "value_en": "Highest Professional Training"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING",
+        "group": "form-label",
+        "value_de": "Berufsausbildung",
+        "value_en": "Professional Training"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_START_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_START_DATE",
+        "group": "form-label",
+        "value_de": "Beginn der Ausbildung",
+        "value_en": "Professional Training Start"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_END_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SCHOOL_PROFESSIONAL_TRAINING_END_DATE",
+        "group": "form-label",
+        "value_de": "Voraussichtliches Ende der Ausbildung",
+        "value_en": "Professional Training Expected End"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS",
+        "group": "form-label",
+        "value_de": "Wöchentliche Arbeitszeit",
+        "value_en": "Weekly Working Hours"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_FULLTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_FULLTIME",
+        "group": "form-label",
+        "value_de": "Vollzeit/Teilzeit",
+        "value_en": "Fulltime/Part-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_DAYS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_DAYS",
+        "group": "form-label",
+        "value_de": "Urlaubsanspruch (Tage)",
+        "value_en": "Vacation (Days)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_DISTRIBUTION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_DISTRIBUTION",
+        "group": "form-label",
+        "value_de": "Verteilung",
+        "value_en": "Distribution"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_TYPE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_TYPE",
+        "group": "form-label",
+        "value_de": "Vertragsform",
+        "value_en": "Contract Type"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_FIXED_TERM_CONCLUSION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONTRACT_FIXED_TERM_CONCLUSION",
+        "group": "form-label",
+        "value_de": "Schriftlicher Abschluss befristeter Vertrag",
+        "value_en": "Fixed Term Conclusion"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_PURPOSE_TERM": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_PURPOSE_TERM",
+        "group": "form-label",
+        "value_de": "Zweckbefristung",
+        "value_en": "Fixed Purpose Term"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_TERM_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.FIXED_TERM_DATE",
+        "group": "form-label",
+        "value_de": "Befristung Arbeitsvertrag zum",
+        "value_en": "Fixed Term Date"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.EMPLOYMENT_CONCLUSION_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.EMPLOYMENT_CONCLUSION_DATE",
+        "group": "form-label",
+        "value_de": "Abschluss Arbeitsvertrag am",
+        "value_en": "Conclusion Date"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.TAX_ID": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_ID",
+        "group": "form-label",
+        "value_de": "Steuer-ID",
+        "value_en": "Tax-ID"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CLASS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CLASS",
+        "group": "form-label",
+        "value_de": "Steuerklasse/Faktor",
+        "value_en": "Tax Class"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CHILD_ALLOWANCE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_CHILD_ALLOWANCE",
+        "group": "form-label",
+        "value_de": "Kinderfreibeträge",
+        "value_en": "Child Tax Allowances"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.TAX_DENOMINATION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.TAX_DENOMINATION",
+        "group": "form-label",
+        "value_de": "Konfession",
+        "value_en": "Denomination"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_TYPE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_TYPE",
+        "group": "form-label",
+        "value_de": "Krankenversicherungs-Typ",
+        "value_en": "Healthinsurance Type"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_COMPANY": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_COMPANY",
+        "group": "form-label",
+        "value_de": "Name Krankenversicherung",
+        "value_en": "Healthinsurance Company"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_KV": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_KV",
+        "group": "form-label",
+        "value_de": "KV",
+        "value_en": "KV"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_RV": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_RV",
+        "group": "form-label",
+        "value_de": "RV",
+        "value_en": "RV"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_AV": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_AV",
+        "group": "form-label",
+        "value_de": "AV",
+        "value_en": "AV"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_PV": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_PV",
+        "group": "form-label",
+        "value_de": "PV",
+        "value_en": "PV"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_UV_RISK_TARIFF": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_UV_RISK_TARIFF",
+        "group": "form-label",
+        "value_de": "UV Gefahrentarif",
+        "value_en": "UV Risk Tariff"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_RECEIVER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_RECEIVER",
+        "group": "form-label",
+        "value_de": "Empfänger",
+        "value_en": "Receiver"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AMMOUNT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AMMOUNT",
+        "group": "form-label",
+        "value_de": "Betrag (€)",
+        "value_en": "Ammount (€)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_SINCE_DATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_SINCE_DATE",
+        "group": "form-label",
+        "value_de": "Empfang seit",
+        "value_en": "Assets received since"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_CONTRACT_ID": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_CONTRACT_ID",
+        "group": "form-label",
+        "value_de": "Vertragsnummer",
+        "value_en": "Contract ID"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_IBAN": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_IBAN",
+        "group": "form-label",
+        "value_de": "IBAN",
+        "value_en": "IBAN"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_BIC": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_BIC",
+        "group": "form-label",
+        "value_de": "BIC",
+        "value_en": "BIC"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AG_PORTION": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AG_PORTION",
+        "group": "form-label",
+        "value_de": "AG-Anteil (Höhe mtl/€)",
+        "value_en": "AG-Portion (monthly/€)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_MON": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_MON",
+        "group": "form-label",
+        "value_de": "Mo",
+        "value_en": "Mon"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_TUE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_TUE",
+        "group": "form-label",
+        "value_de": "Di",
+        "value_en": "Tue"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_WED": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_WED",
+        "group": "form-label",
+        "value_de": "Mi",
+        "value_en": "Wed"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_THU": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_THU",
+        "group": "form-label",
+        "value_de": "Do",
+        "value_en": "Thu"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_FRI": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_FRI",
+        "group": "form-label",
+        "value_de": "Fr",
+        "value_en": "Fri"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SAT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SAT",
+        "group": "form-label",
+        "value_de": "Sa",
+        "value_en": "Sat"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SUN": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.WORKING_HOURS_VACATION_SUN",
+        "group": "form-label",
+        "value_de": "So",
+        "value_en": "Sun"
+    },
+    "TXT.EXAMPLES.OVERLAY.OCCUPATION_MAIN": {
+        "id": "TXT.EXAMPLES.OVERLAY.OCCUPATION_MAIN",
+        "group": "pulldown-option",
+        "value_de": "Hauptbeschäftigung",
+        "value_en": "Main Occupation"
+    },
+    "TXT.EXAMPLES.OVERLAY.OCCUPATION_SECONDARY": {
+        "id": "TXT.EXAMPLES.OVERLAY.OCCUPATION_SECONDARY",
+        "group": "pulldown-option",
+        "value_de": "Nebenbeschäftigung",
+        "value_en": "Secondary Employment"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.NONE": {
+        "id": "TXT.EXAMPLES.OVERLAY.OCCUPATION_SECONDARY",
+        "group": "pulldown-option",
+        "value_de": "Kein Schulabschluss",
+        "value_en": "No School Leaving Qualification"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.LOWER_SECONDARY_SCHOOL": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.LOWER_SECONDARY_SCHOOL",
+        "group": "pulldown-option",
+        "value_de": "Haupt-/Volksschule",
+        "value_en": "Secondary School"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.INTERMEDIATE_SCHOOL": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.INTERMEDIATE_SCHOOL",
+        "group": "pulldown-option",
+        "value_de": "Mittlere Reife",
+        "value_en": "Intermediate School"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.HIGH_SCHOOL": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.HIGH_SCHOOL",
+        "group": "pulldown-option",
+        "value_de": "Abitur/Fachabitur",
+        "value_en": "High School"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.NONE": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.NONE",
+        "group": "pulldown-option",
+        "value_de": "Ohne Abschluss",
+        "value_en": "Without a degree"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.RECOGNIZED_TRAINING": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.RECOGNIZED_TRAINING",
+        "group": "pulldown-option",
+        "value_de": "Anerkannte Ausbildung",
+        "value_en": "Recognized Training"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.MASTER": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.MASTER",
+        "group": "pulldown-option",
+        "value_de": "Meister/Techniker",
+        "value_en": "Master"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.BACHELOR": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.BACHELOR",
+        "group": "pulldown-option",
+        "value_de": "Bachelor",
+        "value_en": "Bachelor"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.DIPLOMA": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.DIPLOMA",
+        "group": "pulldown-option",
+        "value_de": "Diploma",
+        "value_en": "Diploma"
+    },
+    "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.PROMOTION": {
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_PROFESSIONAL_TRAINING.PROMOTION",
+        "group": "pulldown-option",
+        "value_de": "Promotion",
+        "value_en": "Promotion"
+    },
+    "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.FULLTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.FULLTIME",
+        "group": "pulldown-option",
+        "value_de": "Vollzeit",
+        "value_en": "Full-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.PARTTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.WORKING_HOURS.PARTTIME",
+        "group": "pulldown-option",
+        "value_de": "Teilzeit",
+        "value_en": "Part-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_FULLTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_FULLTIME",
+        "group": "pulldown-option",
+        "value_de": "Unbefristet, Vollzeit",
+        "value_en": "Indefinite, Full-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_PARTTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.INDEFINITE_PARTTIME",
+        "group": "pulldown-option",
+        "value_de": "Unbefristet, Teilzeit",
+        "value_en": "Indefinite, Part-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_FULLTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_FULLTIME",
+        "group": "pulldown-option",
+        "value_de": "Befristet, Vollzeit",
+        "value_en": "Fixed Term, Full-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_PARTTIME": {
+        "id": "TXT.EXAMPLES.OVERLAY.CONTRACT_TYPE.FIXED_TERM_PARTTIME",
+        "group": "pulldown-option",
+        "value_de": "Befristet, Teilzeit",
+        "value_en": "Fixed Term, Part-time"
+    },
+    "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PUBLIC_HEALTH_INSURANCE": {
+        "id": "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PUBLIC_HEALTH_INSURANCE",
+        "group": "pulldown-option",
+        "value_de": "Gesetzlich",
+        "value_en": "Public"
+    },
+    "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PRIVATE_HEALTH_INSURANCE": {
+        "id": "TXT.EXAMPLES.OVERLAY.INSURANCE_TYPE.PRIVATE_HEALTH_INSURANCE",
+        "group": "pulldown-option",
+        "value_de": "Privat",
+        "value_en": "Private"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.SEQUENCE_NR": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.SEQUENCE_NR",
+        "group": "table-header",
+        "value_de": "Nr.",
+        "value_en": "Nr."
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_DETAIL": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_DETAIL",
+        "group": "table-header",
+        "value_de": "Bezeichnung/Ausbildungsjahr",
+        "value_en": "Designation/Year"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_AMMOUNT": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_AMMOUNT",
+        "group": "table-header",
+        "value_de": "Betrag (€)",
+        "value_en": "Ammount (€)"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.HOURLY_WAGE": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.HOURLY_WAGE",
+        "group": "table-header",
+        "value_de": "Stundenlohn",
+        "value_en": "Hourly Wage"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_VALID_FROM": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_VALID_FROM",
+        "group": "table-header",
+        "value_de": "Gültig ab",
+        "value_en": "Valid from"
+    },
+    "TXT.BUTTON.EXAMPLE.OVERLAY.PAYMENT_ADD": {
+        "id": "TXT.BUTTON.EXAMPLE.OVERLAY.PAYMENT_ADD",
+        "group": "button",
+        "value_de": "Beschäftigung hinzufügen",
+        "value_en": "Add Payment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_DETAIL": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_DETAIL",
+        "group": "form-label",
+        "value_de": "Bezeichnung/Ausbildungsjahr",
+        "value_en": "Designation/Year"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_AMMOUNT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_AMMOUNT",
+        "group": "form-label",
+        "value_de": "Betrag (€)",
+        "value_en": "Ammount (€)"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_HOURLY_WAGE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_HOURLY_WAGE",
+        "group": "form-label",
+        "value_de": "Stundenlohn",
+        "value_en": "Hourly Wage"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_VALID_FROM": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_VALID_FROM",
+        "group": "form-label",
+        "value_de": "Gültig ab",
+        "value_en": "Valid from"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_REMOVE": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_REMOVE",
+        "group": "table-header",
+        "value_de": "Entfernen",
+        "value_en": "Remove"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_NAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_NAME",
+        "group": "table-header",
+        "value_de": "Kind Name",
+        "value_en": "Child Name"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_FIRSTNAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_FIRSTNAME",
+        "group": "table-header",
+        "value_de": "Kind Vorname",
+        "value_en": "Child Firstname"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_BIRTHDATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_BIRTHDATE",
+        "group": "table-header",
+        "value_de": "Geburtsdatum",
+        "value_en": "Date of Birth"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_NAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_NAME",
+        "group": "form-label",
+        "value_de": "Kind Nachname",
+        "value_en": "Child Surename"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_FIRSTNAME": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_FIRSTNAME",
+        "group": "form-label",
+        "value_de": "Kind Vorname",
+        "value_en": "Child Firstname"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_BIRTHDATE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_BIRTHDATE",
+        "group": "form-label",
+        "value_de": "Kind Geburtsdatum",
+        "value_en": "Child Birthdate"
+    },
+    "TXT.BUTTON.EXAMPLE.OVERLAY.CHILD_ADD": {
+        "id": "TXT.BUTTON.EXAMPLE.OVERLAY.CHILD_ADD",
+        "group": "button",
+        "value_de": "Kind hinzufügen",
+        "value_en": "Add Child"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_FROM": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_FROM",
+        "group": "table-header",
+        "value_de": "Vorbeschäftigung von",
+        "value_en": "Prior Employment Start"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_UNTIL": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_UNTIL",
+        "group": "table-header",
+        "value_de": "Vorbeschäftigung bis",
+        "value_en": "Prior Employment End"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_TYPE": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_TYPE",
+        "group": "table-header",
+        "value_de": "Art der Beschäftigung",
+        "value_en": "Employment Type"
+    },
+    "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_DAYS": {
+        "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PRIOREMPLOYMENT_DAYS",
+        "group": "table-header",
+        "value_de": "Anzahl Beschäftigungstage",
+        "value_en": "Employment Days"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_FROM": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_FROM",
+        "group": "form-label",
+        "value_de": "Zeitraum von",
+        "value_en": "Employment from"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_UNTIL": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_UNTIL",
+        "group": "form-label",
+        "value_de": "Zeitraum bis",
+        "value_en": "Employment until"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_TYPE": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_TYPE",
+        "group": "form-label",
+        "value_de": "Art der Beschäftigung",
+        "value_en": "Employment Type"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_DAYS": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.PRIOREMPLOYMENT_DAYS",
+        "group": "form-label",
+        "value_de": "Anzahl Beschäftigungstage",
+        "value_en": "Employment Days"
+    },
+    "TXT.BUTTON.EXAMPLE.OVERLAY.PRIOREMPLOYMENT_ADD": {
+        "id": "TXT.BUTTON.EXAMPLE.OVERLAY.PRIOREMPLOYMENT_ADD",
+        "group": "button",
+        "value_de": "Vorbeschäftigungszeit hinzufügen",
+        "value_en": "Add Prior Employment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_HEADER",
+        "group": "header",
+        "value_de": "Erklärung und Unterschriften",
+        "value_en": "Conclusion and Signatures"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT",
+        "group": "paragraph-text",
+        "value_de": "<b>Erklärung der beschäftigten Person:</b> ich versichere, dass die vorstehende Angaben der Wahrheit entsprechen. Ich verpflichte mich, meinem Arbeitgeber alle Änderungen, insbesondere in Bezug auf weitere Beschäftigungen (in Bezug auf Art, Dauer und Entgelt) unverzüglich mitzuteilen.",
+        "value_en": "<b>Declaration of the employee:</b> I assure that ..."
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_PAYMENT_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_PAYMENT_HEADER",
+        "group": "header",
+        "value_de": "Entlohnung",
+        "value_en": "Payment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_ACCUMULATION_BENEFITS_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_ACCUMULATION_BENEFITS_HEADER",
+        "group": "header",
+        "value_de": "Vermögenswirksame Leistungen",
+        "value_en": "Capital Accumulation Benefits"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CHILDREN_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CHILDREN_HEADER",
+        "group": "header",
+        "value_de": "Kinder",
+        "value_en": "Children"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CARS_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.ADDITIONAL_DATA_CARS_HEADER",
+        "group": "header",
+        "value_de": "Genutzte Kraftfahrzeuge",
+        "value_en": "Used Motor Vehicles"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_PRIOR_EMPLOYMENT_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_PRIOR_EMPLOYMENT_HEADER",
+        "group": "header",
+        "value_de": "Steuerpflichtige Vorbeschäftigungszeiten",
+        "value_en": "Taxable Periods of Prior Employment"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGN": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGN",
+        "group": "label",
+        "value_de": "Signatur",
+        "value_en": "Signature"
+    },
+    "TXT.BUTTON.EXAMPLE.OVERLAY.CONCLUSION_PKCS_SIGN": {
+        "id": "TXT.BUTTON.EXAMPLE.OVERLAY.CONCLUSION_PKCS_SIGN",
+        "group": "label",
+        "value_de": "PKCS signieren",
+        "value_en": "PKCS sign"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNATURE_UPLOAD": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNATURE_UPLOAD",
+        "group": "label",
+        "value_de": "Signatur Upload",
+        "value_en": "Upload Signature"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNED_AT": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_SIGNED_AT",
+        "group": "label",
+        "value_de": "Unterzeichnungs-Datum",
+        "value_en": "Date of Signing"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_WORKER_SIGNATURE_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_WORKER_SIGNATURE_HEADER",
+        "group": "header",
+        "value_de": "Unterschrift Arbeitnehmer",
+        "value_en": "Employee Signature"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_EMPLOYERS_SIGNATURE_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_EMPLOYERS_SIGNATURE_HEADER",
+        "group": "header",
+        "value_de": "Unterschrift Arbeitgeber",
+        "value_en": "Employer's Signature"
+    },
+    "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_MINORS_SIGNATURE_HEADER": {
+        "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_MINORS_SIGNATURE_HEADER",
+        "group": "header",
+        "value_de": "Unterschrift gesetzlicher Vertreter",
+        "value_en": "Legal Representative Signature"
+    },
+    "TXT.NOTIFYMSG.SAVE_WORKER_DATA": {
+        "id": "TXT.NOTIFYMSG.SAVE_WORKER_DATA",
+        "group": "notify-indicator",
+        "value_de": "Personalfragebogen speichern",
+        "value_en": "Save Personnel Questionnaire"
     }
 }
