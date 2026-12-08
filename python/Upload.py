@@ -15,7 +15,7 @@ def application(environ, start_response):
 
     if environ['REQUEST_METHOD'].upper() == 'POST':
 
-        upload_path = '/var/www/upload'
+        upload_path = '/tmp'
 
         try:
             Result = {}
@@ -95,14 +95,6 @@ def application(environ, start_response):
                 meta_data['name'] = name
                 meta_data['filename'] = filename
 
-                if meta_data['type'] == 'variable' and meta_data['name'] == 'SessionID':
-                    session_id = splitted[meta_data['position'][0]].decode('utf-8')
-                    Result['session_id'] = str(session_id)
-
-                if meta_data['type'] == 'variable' and meta_data['name'] == 'UserID':
-                    for_user_id = splitted[meta_data['position'][0]]
-                    Result['for_user_id'] = str(for_user_id)
-
                 separator_data.append(meta_data)
                 processing_metadata.append(meta_data)
                 processing_index_end.append(index_end)
@@ -115,34 +107,9 @@ def application(environ, start_response):
             #Result['processing_metadata'] = str(processing_metadata)
             #Result['processed'] = 'ok'
 
-            user_id = 0
-
-            with pool.Handler('x0') as db:
-                sql = 'SELECT id, usertype FROM public.wpuser WHERE session_id = %(SessionID)s'
-                sql_params = { 'SessionID': session_id }
-                for record in db.query(sql, sql_params):
-                    user_id = record['id']
-                    user_type = record['usertype']
-
-            if user_id == 0:
-                start_response('401 Unauthorized', [('Content-Type', 'application/json; charset=UTF-8')])
-                Result['auth_code'] = '401';
-                Result['auth_status'] = 'unauthorized';
-                yield bytes(json.dumps(Result), 'utf-8')
-                return
-
-            if user_type == 20:
-                user_id = for_user_id
-
             for element in separator_data:
-                if element['type'] == 'file' and element['content_type'] == b'Content-Type: application/pdf':
-                    Result['file_format_pdf'] = True
-                    user_dir = upload_path + '/' + str(user_id)
-                    try:
-                        os.mkdir(user_dir)
-                    except Exception as e:
-                        pass
-                    write_file = user_dir + '/' + element['filename']
+                if element['type'] == 'file':
+                    write_file = upload_path + '/' + element['filename']
                     with open(write_file, 'wb') as fh:
                         for i in range(element['position'][0], element['position'][1]):
                             if i == element['position'][1]-1:
@@ -151,10 +118,13 @@ def application(environ, start_response):
                                 write_bytes = splitted[i] + b'\r\n'
                             fh.write(write_bytes)
 
+            start_response('200 OK', [('Content-Type', 'application/json; charset=UTF-8')])
+
         except Exception as e:
             Result['error'] = True
             Result['exception_id'] = type(e).__name__
             Result['exception'] = "{0}".format(e)
 
-        start_response('200 OK', [('Content-Type', 'application/json; charset=UTF-8')])
+            start_response('500 Internal Server Error', [('Content-Type', 'application/json; charset=UTF-8')])
+
         yield bytes(json.dumps(Result), 'utf-8')
