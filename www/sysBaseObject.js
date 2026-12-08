@@ -341,7 +341,7 @@ var getObjectDataRecursiveParentDataObject = null;
 sysBaseObject.prototype.getObjectData = function()
 {
     if (this.GetDataMechanism == 'Plain') {
-        this.RuntimeGetDataFunc(Data);
+        this.RuntimeGetDataFunc();
     }
     else {
         getObjectDataRecursiveResultData = {};
@@ -374,32 +374,6 @@ sysBaseObject.prototype.getObjectDataRecursive = function()
         }
     }
 }
-
-
-//------------------------------------------------------------------------------
-//- METHOD "getObjectDataRecursive"
-//------------------------------------------------------------------------------
-
-/*
-sysBaseObject.prototype.getObjectDataRecursive = function()
-{
-    let Result = new Object();
-    if (typeof this.RuntimeGetDataFunc === 'function') {
-        Result[this.ObjectID] = this.RuntimeGetDataFunc();
-    }
-    else {
-        let RecursiveResult = new Object();
-        for (const ChildItem of this.ChildObjects) {
-            let ChildResult = ChildItem.getObjectDataRecursive();
-            for (const Key in ChildResult) {
-                RecursiveResult[Key] = ChildResult[Key];
-            }
-        }
-        Result[this.ObjectID] = RecursiveResult;
-    }
-    return Result;
-}
-*/
 
 
 //------------------------------------------------------------------------------

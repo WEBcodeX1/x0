@@ -32,7 +32,12 @@ sysObjLanguageSwitch.prototype.init = function()
     const Attributes = this.JSONConfig.Attributes;
 
     const PulldownStyle = (Attributes.PulldownStyle !== undefined) ? Attributes.PulldownStyle : 'form-select w-100';
-    const ButtonStyle = (Attributes.ButtonStyle !== undefined) ? Attributes.ButtonStyle : 'btn btn-outline-primary w-100'
+    const ButtonStyle = (Attributes.ButtonStyle !== undefined) ? Attributes.ButtonStyle : 'btn btn-outline-primary w-100';
+
+    const CtrLeftStyle = (Attributes.CtrLeftStyle !== undefined) ? Attributes.CtrLeftStyle : 'col col-md-10';
+    const CtrRightStyle = (Attributes.CtrRightStyle !== undefined) ? Attributes.CtrRightStyle : 'col col-md-2';
+
+    const TextID = (Attributes.TextID !== undefined) ? Attributes.TextID : 'TXT.SYS.BUTTON.LANGUAGE_SWITCH';
 
     this.DOMStyle = (Attributes.Style !== undefined) ? Attributes.Style : 'row';
 
@@ -49,7 +54,7 @@ sysObjLanguageSwitch.prototype.init = function()
             "id": "CtrPulldown",
             "SysObject": new sysObjDiv(),
             "JSONAttributes": {
-                "Style": "col col-10"
+                "Style": CtrLeftStyle
             },
             "ObjectDefs": [
                 {
@@ -66,7 +71,7 @@ sysObjLanguageSwitch.prototype.init = function()
             "id": "CtrButton",
             "SysObject": new sysObjDiv(),
             "JSONAttributes": {
-                "Style": "col col-2"
+                "Style": CtrRightStyle
             },
             "ObjectDefs": [
                 {
@@ -76,7 +81,7 @@ sysObjLanguageSwitch.prototype.init = function()
                         "DOMType": "button",
                         "Style": ButtonStyle,
                         "IconStyle": "fa-solid fa-play",
-                        "TextID": "TXT.SYS.LANGUAGE-SWITCH-BUTTON"
+                        "TextID": TextID
                     }
                 }
             ]

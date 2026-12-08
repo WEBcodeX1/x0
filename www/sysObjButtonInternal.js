@@ -60,7 +60,7 @@ sysObjButtonInternal.prototype.addEventListenerClick = function()
 
 sysObjButtonInternal.prototype.EventListenerClick = function(Event)
 {
-    console.debug('ButtonInternal click');
+    console.debug('::sysObjButtonInternal EventListenerClick()');
 
     this.ValidateResultError = true;
 

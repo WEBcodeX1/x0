@@ -1,10 +1,21 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
 	"Link1":
 	{
 		"Type": "Link",
 		"Attributes": {
-			"Style": "btn btn-primary d-none",
-			"TextID": "TXT.MENU.OVERLAYEXAMPLE.SCREEN1",
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-layer-group",
+			"TextID": "TXT.MENU.EXAMPLE_OVERLAY.SCREEN1",
+			"Action": "switchscreen",
 			"ScreenID": "Screen1"
 		}
 	},
@@ -14,7 +25,7 @@
 		"Type": "SQLText",
 		"Attributes": {
 			"Style": "fs-2 fw-bold",
-			"TextID": "TXT.OVERLAYEXAMPLE.TEXT1"
+			"TextID": "TXT.EXAMPLE_OVERLAY.TEXT1"
 		}
 	},
 
@@ -23,8 +34,80 @@
 		"Type": "Link",
 		"Attributes": {
 			"Style": "btn btn-primary",
-			"TextID": "TXT.LINK.OVERLAYEXAMPLE",
-			"OverlayID": "Screen2"
+			"TextID": "TXT.LINK.EXAMPLE_OVERLAY",
+			"Action": "openoverlay",
+			"ScreenID": "Screen2"
+		}
+	},
+
+	"ScreenOverlayCloseButton":
+	{
+		"Type": "ButtonInternal",
+		"Attributes": {
+			"Style": "btn float-start p-0 pe-2 h2 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-close",
+			"TextID": "TXT.BUTTON.EXAMPLE_OVERLAY.CLOSE",
+			"Action": "closeoverlay",
+			"ScreenID": "Screen2"
+		}
+	},
+
+	"ScreenOverlayCardContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "card"
+		}
+	},
+
+	"ScreenOverlayHeaderContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "card-header ps-0"
+		}
+	},
+
+	"ScreenOverlayHeaderContainerRow":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row p-0 m-0"
+		}
+	},
+
+	"ScreenOverlayHeaderContainerColHeader":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-9"
+		}
+	},
+
+	"ScreenOverlayHeaderContainerColIcon":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-3 p-0 pe-1 h1 fw-bold text-end text-primary-emphasis",
+			"Value": "<i class=\"fa-solid fa-layer-group\">"
+		}
+	},
+
+	"ScreenOverlayHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"DOMType": "h1",
+			"Style": "text-primary-emphasis",
+			"TextID": "TXT.EXAMPLE_SCREEN_OVERLAY.OVERLAY_CARD_HEADER"
+		}
+	},
+
+	"ScreenOverlayBodyContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "card-body"
 		}
 	},
 
@@ -39,7 +122,7 @@
 					"Attributes":
 						{
 							"Default": true,
-							"TextID": "TXT.BASIC-TABCONTAINER.TAB1",
+							"TextID": "TXT.EXAMPLE_OVERLAY.TAB1",
 							"Style": "col-md-4"
 						}
 				},
@@ -47,7 +130,7 @@
 					"ID": "Tab2",
 					"Attributes":
 						{
-							"TextID": "TXT.BASIC-TABCONTAINER.TAB2",
+							"TextID": "TXT.EXAMPLE_OVERLAY.TAB2",
 							"Style": "col-md-8"
 						}
 				}
@@ -59,8 +142,8 @@
 	{
 		"Type": "SQLText",
 		"Attributes": {
-			"Style": "fs-2 fw-bold",
-			"TextID": "TXT.OVERLAYEXAMPLE.TEXT2"
+			"Style": "p-3 fs-3 fw-bold",
+			"TextID": "TXT.EXAMPLE_OVERLAY.TEXT2"
 		}
 	},
 
@@ -68,14 +151,8 @@
 	{
 		"Type": "FileUpload",
 		"Attributes": {
-			"TextID": "TXT.OVERLAYEXAMPLE.FILEUPLOAD",
-			"Style": "md-3",
-			"StyleDescription": "fst-italic",
-			"StyleSelectButton": "",
-			"StyleProgressContainer": "progress",
-			"StyleUploadButton": "btn btn-primary",
-			"StyleProgressBar": "progress-bar progress-bar-striped progress-bar-animated",
-			"StyleProgressBarPercentage": "",
+			"TextID": "TXT.EXAMPLE_OVERLAY.FILEUPLOAD",
+			"Style": "p-3 ps-0 md-3",
 			"UploadScript": "/python/Upload.py"
 		}
 	}

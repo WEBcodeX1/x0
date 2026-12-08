@@ -2,24 +2,61 @@
 	"Screen1":
 	[
 		{
-			"Formlist2":
+			"Formlist1":
 			{
 				"RefID": "Screen1"
 			}
 		},
-
 		{
-			"ServiceConnector":
+			"ServiceConnectorList1":
 			{
 				"RefID": "Screen1"
 			}
 		},
-
 		{
 			"TestList1":
 			{
-				"RefID": "ServiceConnector"
+				"RefID": "ServiceConnectorList1"
+			}
+		}
+	],
+
+	"Screen2":
+	[
+		{
+			"ServiceConnectorList2":
+			{
+				"RefID": "Screen2"
+			}
+		},
+		{
+			"TestList2":
+			{
+				"RefID": "ServiceConnectorList2"
+			}
+		}
+	],
+
+	"Screen3":
+	[
+		{
+			"Formlist2":
+			{
+				"RefID": "Screen3"
+			}
+		},
+		{
+			"ServiceConnectorList3":
+			{
+				"RefID": "Screen3"
+			}
+		},
+		{
+			"TestList3":
+			{
+				"RefID": "ServiceConnectorList3"
 			}
 		}
 	]
+
 }

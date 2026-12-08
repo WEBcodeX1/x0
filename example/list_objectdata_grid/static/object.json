@@ -1,10 +1,21 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes":
+		{
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
 	"Link1":
 	{
 		"Type": "Link",
 		"Attributes": {
-			"Style": "btn btn-primary d-none",
-			"TextID": "TXT.TABLE.EXAMPLE-TABLEGRID.LINK1",
+			"Style": "btn btn-secondary w-100",
+			"TextID": "TXT.MENU.EXAMPLE_TABLEGRID.LINK1",
+			"Action": "switchscreen",
 			"ScreenID": "Screen1"
 		}
 	},
@@ -27,8 +38,8 @@
 		"Type": "List",
 		"Attributes":
 		{
-			"Style": "border rounded-top rounded-bottom",
-			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom",
+			"Style": "p-3",
+			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom border-dark-subtle",
 			"RowCount": 4,
 			"Navigation": true,
 			"SrcDataObjects":
@@ -44,70 +55,61 @@
 			"Columns": [
 				{
 					"ID": "col1",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE-TABLEGRID.HEADER.COL1",
-					"HeaderStyle": "col-md-4 p-3 border-end",
-					"Attributes": {
-						"ObjectID": "FormCol1",
-						"ObjectType": "FormfieldCheckbox",
-						"Type": "checkbox",
-						"Style": "form-check-input",
-						"SetObjectData": true
+					"HeaderTextID": "TXT.TABLE.EXAMPLE_TABLEGRID.HEADER.COL1",
+					"HeaderStyle": "col-md-4 p-3 m-0 border-dark-subtle border-end text-primary-emphasis h3",
+					"HeaderIconStyle": "fa-solid fa-square-check",
+					"ObjectType": "FormfieldCheckbox",
+					"ObjectAttributes": {
+						"Style": "form-check-input"
 					}
 				},
 				{
 					"ID": "col2",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE-TABLEGRID.HEADER.COL2",
-					"HeaderStyle": "col-md-4 p-3 border-end",
-					"Attributes": {
-						"ObjectID": "FormCol2",
-						"ObjectType": "FormfieldText",
-						"Type": "text",
-						"Style": "form-control w-100",
-						"SetObjectData": true
+					"HeaderTextID": "TXT.TABLE.EXAMPLE_TABLEGRID.HEADER.COL2",
+					"HeaderStyle": "col-md-4 p-3 m-0 border-dark-subtle border-end text-primary-emphasis h3",
+					"HeaderIconStyle": "fa-solid fa-barcode",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control w-100"
 					}
 				},
 				{
 					"ID": "col3",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE-TABLEGRID.HEADER.COL3",
-					"HeaderStyle": "col-md-4 p-3",
-					"Attributes": {
-						"ObjectID": "FormCol3",
-						"ObjectType": "FormfieldPulldown",
-						"Type": "pulldown",
+					"HeaderTextID": "TXT.TABLE.EXAMPLE_TABLEGRID.HEADER.COL3",
+					"HeaderStyle": "col-md-4 p-3 m-0 text-primary-emphasis h3",
+					"HeaderIconStyle": "fa-solid fa-table-cells",
+					"ObjectType": "FormfieldPulldown",
+					"ObjectAttributes": {
 						"Style": "form-select w-100",
 						"Options": [
 							{
-								"TextID": "TXT.ID.TABLE.EXAMPLE-TABLEGRID.PDOPTION1",
+								"TextID": "TXT.PULLDOWN.EXAMPLE_TABLEGRID.PD_OPTION1",
 								"Value": "10"
 							},
 							{
-								"TextID": "TXT.ID.TABLE.EXAMPLE-TABLEGRID.PDOPTION2",
+								"TextID": "TXT.PULLDOWN.EXAMPLE_TABLEGRID.PD_OPTION2",
 								"Value": "20"
 							},
 							{
-								"TextID": "TXT.ID.TABLE.EXAMPLE-TABLEGRID.PDOPTION3",
+								"TextID": "TXT.PULLDOWN.EXAMPLE_TABLEGRID.PD_OPTION3",
 								"Value": "30"
 							}
-						],
-						"SetObjectData": true
+						]
 					}
 				},
 				{
 					"ID": "col4",
-					"Attributes": {
-						"ObjectID": "FormCol4",
-						"ObjectType": "FormfieldText",
-						"Type": "text",
-						"Style": "form-control w-100",
-						"SetObjectData": true
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control w-100"
 					}
 				}
 			],
-			"RowStyle": "row m-0 border-bottom border-right",
+			"RowStyle": "row m-0 border-bottom border-dark-subtle",
 			"RowAfterElements": [ 3, 1 ],
 			"ColStyle": [
-				"col-md-4 p-3 border-end",
-				"col-md-4 p-3 border-end",
+				"col-md-4 p-3 border-dark-subtle border-end",
+				"col-md-4 p-3 border-dark-subtle border-end",
 				"col-md-4 p-3",
 				"col-md-12 p-3"
 			]

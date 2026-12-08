@@ -31,7 +31,7 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
     if (Attributes === undefined) { return; }
 
     const SrcObjects = Attributes.SrcDataObjects;
-    console.debug('::processSourceObjects SrcObjects:%o', SrcObjects);
+    console.debug('::sysSourceObjectHandler processSourceObjects() SrcObjects:%o', SrcObjects);
 
     var ObjectResultData = new Object();
 
@@ -40,11 +40,11 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
         for (const ObjectID of SrcObjects)
         {
             const ObjectRef = sysFactory.getObjectByID(ObjectID);
-            const ObjectRuntimeData = ObjectRef.getObjectData();
+            let ObjectRuntimeData = sysConvertSysData2KeyValue(ObjectRef.getObjectData());
+            console.debug('::sysSourceObjectHandler processSourceObjects() ObjectRuntimeData:%o', ObjectRuntimeData);
             ObjectResultData[ObjectID] = ObjectRuntimeData;
         }
     }
-
     else {
         for (SrcObjectID in SrcObjects)
         {
@@ -53,7 +53,7 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
             const ScreenObj = (ScreenID != null && ScreenID !== undefined) ? sysFactory.getScreenByID(ScreenID): this.ScreenObject;
             const SrcObjectType = SourceObject.Type;
 
-            //console.debug('::processSourceObjects SrcObjectID:%s ScreenID:%s Type:%s ScreenObject:%o', SrcObjectID, ScreenID, SrcObjectType, ScreenObj);
+            console.debug('::sysSourceObjectHandler processSourceObjects() SrcObjectID:%s ScreenID:%s Type:%s ScreenObject:%o', SrcObjectID, ScreenID, SrcObjectType, ScreenObj);
 
             try {
                 switch (SrcObjectType) {
@@ -85,10 +85,10 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
                 }
             }
             catch(err) {
-                console.log('::processSourceObjects SrcObjectID:%s err:%s', SrcObjectID, err);
+                console.log('::sysSourceObjectHandler processSourceObjects() SrcObjectID:%s err:%s', SrcObjectID, err);
             }
         }
     }
-    //console.debug('::processSourceObjects ObjectResultData:%o', ObjectResultData);
+    console.debug('::sysSourceObjectHandler processSourceObjects() ObjectResultData:%o', ObjectResultData);
     this.PostRequestData.merge(ObjectResultData);
 }

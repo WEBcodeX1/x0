@@ -10,13 +10,15 @@
 		{
 			"SQLText1":
 			{
-				"RefID": "OpenCloseElement1"
+				"RefID": "OpenCloseElement1",
+				"ElementID": "OpenCloseElement1Content"
 			}
 		},
 		{
 			"SQLText2":
 			{
-				"RefID": "OpenCloseElement1"
+				"RefID": "OpenCloseElement1",
+				"ElementID": "OpenCloseElement1Content"
 			}
 		},
 		{
@@ -28,31 +30,36 @@
 		{
 			"SQLText3":
 			{
-				"RefID": "OpenCloseElement2"
+				"RefID": "OpenCloseElement2",
+				"ElementID": "OpenCloseElement2Content"
 			}
 		},
 		{
 			"SQLText4":
 			{
-				"RefID": "OpenCloseElement2"
+				"RefID": "OpenCloseElement2",
+				"ElementID": "OpenCloseElement2Content"
 			}
 		},
 		{
 			"OpenCloseElement3":
 			{
-				"RefID": "OpenCloseElement2"
+				"RefID": "OpenCloseElement2",
+				"ElementID": "OpenCloseElement2Content"
 			}
 		},
 		{
 			"SQLText5":
 			{
-				"RefID": "OpenCloseElement3"
+				"RefID": "OpenCloseElement3",
+				"ElementID": "OpenCloseElement3Content"
 			}
 		},
 		{
 			"SQLText6":
 			{
-				"RefID": "OpenCloseElement3"
+				"RefID": "OpenCloseElement3",
+				"ElementID": "OpenCloseElement3Content"
 			}
 		}
 	]

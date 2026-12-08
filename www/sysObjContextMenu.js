@@ -195,7 +195,7 @@ sysContextMenu.prototype.setupHeader = function()
     this.HeaderItemObj.overrideDOMObjectID = true;
     this.HeaderItemObj.ObjectID = this.ID + 'CMHeader';
     this.HeaderItemObj.DOMType = 'li';
-    this.HeaderItemObj.TextID = 'TXT.SYS.CONTEXTMENU.DISPLAY';
+    this.HeaderItemObj.TextID = 'TXT.CONTEXTMENU.HEADER';
 
     this.HeaderItemObj.JSONConfig = {
         "Attributes": {

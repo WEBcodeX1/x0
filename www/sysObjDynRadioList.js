@@ -48,7 +48,7 @@ sysObjDynRadioListRow.prototype.EventListenerRightClick = function(Event)
     var ContextMenuItems = [
         {
             "ID": "Remove",
-            "TextID": "TXT.SYS.CONTEXTMENU.MENUENTRY.REMOVE",
+            "TextID": "TXT.CONTEXTMENU.METHOD.REMOVE",
             "IconStyle": "fa-solid fa-trash-can",
             "InternalFunction": "remove"
         }
@@ -198,7 +198,7 @@ sysObjDynRadioList.prototype.init = function()
     let AddButton = new sysObjButtonCallback();
     AddButton.setCallback(this, 'add');
 
-    const AddButtonTextID = (Attributes.ButtonTextDisabled === true) ? 'TXT.SYS.BUTTON.NO_TEXT' : 'TXT.SYS.BUTTON.ADD';
+    const AddButtonTextID = (Attributes.ButtonTextDisabled === true) ? 'TXT.SYS.BUTTON.EMPTY_TEXT' : 'TXT.SYS.BUTTON.DYNRADIO_ADD';
 
     AddButtonJSONAttributes = {
         "DOMType": "a",
@@ -256,7 +256,7 @@ sysObjDynRadioList.prototype.add = function()
 
         let RemoveButton = new sysObjButtonCallback();
 
-        const RemoveButtonTextID = (Attributes.ButtonTextDisabled === true) ? 'TXT.SYS.BUTTON.NO_TEXT' : 'TXT.SYS.BUTTON.REMOVE';
+        const RemoveButtonTextID = (Attributes.ButtonTextDisabled === true) ? 'TXT.SYS.BUTTON.EMPTY_TEXT' : 'TXT.SYS.BUTTON.DYNRADIO_REMOVE';
 
         RemoveButtonJSONAttributes = {
             "DOMType": "a",

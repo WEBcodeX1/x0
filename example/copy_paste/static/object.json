@@ -1,10 +1,22 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes":
+		{
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
 	"Link1":
 	{
 		"Type": "Link",
 		"Attributes": {
-			"Style": "btn btn-primary d-none",
-			"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.LINK1",
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-clipboard",
+			"TextID": "TXT.MENU.EXAMPLE_COPYPASTE.LINK1",
+			"Action": "switchscreen",
 			"ScreenID": "Screen1"
 		}
 	},
@@ -20,19 +32,29 @@
 					"Attributes":
 						{
 							"Default": true,
-							"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.TAB1",
-							"Style": "col-md-4"
+							"TextID": "TXT.EXAMPLE_COPYPASTE.TAB1",
+							"Style": "col-md-4",
+							"IconStyle": "fa-solid fa-table-columns"
 						}
 				},
 				{
 					"ID": "Tab2",
 					"Attributes":
 						{
-							"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.TAB2",
-							"Style": "col-md-8"
+							"TextID": "TXT.EXAMPLE_COPYPASTE.TAB2",
+							"Style": "col-md-8",
+							"IconStyle": "fa-solid fa-clipboard"
 						}
 				}
 			]
+		}
+	},
+
+	"CSSContainerSource":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "p-2 bg-dark-subtle border border-4 border-white"
 		}
 	},
 
@@ -54,9 +76,10 @@
 		"Type": "List",
 		"Attributes":
 		{
-			"Style": "border rounded-top rounded-bottom",
-			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom",
+			"Style": "p-2",
+			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom border-dark-subtle",
 			"RowCount": 10,
+			"RowsSelectable": false,
 			"Navigation": true,
 			"SrcDataObjects":
 			{
@@ -71,78 +94,92 @@
 			"Columns": [
 				{
 					"ID": "col1",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE-COPYPASTE.HEADER.COL1",
-					"HeaderStyle": "col-md-3 p-3 border-end"
+					"HeaderTextID": "TXT.TABLEHEADER.EXAMPLE_COPYPASTE.COL1",
+					"HeaderStyle": "col-md-3 p-3 m-0 border-end border-dark-subtle text-primary-emphasis h4",
+					"HeaderIconStyle": "fa-solid fa-square-check",
+					"ObjectType": "FormfieldCheckbox",
+					"ObjectAttributes": {
+						"Style": "form-check"
+					}
 				},
 				{
 					"ID": "col2",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE-COPYPASTE.HEADER.COL2",
-					"HeaderStyle": "col-md-3 p-3 border-end"
+					"HeaderTextID": "TXT.TABLEHEADER.EXAMPLE_COPYPASTE.COL2",
+					"HeaderStyle": "col-md-3 p-3 m-0 border-end border-dark-subtle text-primary-emphasis h4",
+					"HeaderIconStyle": "fa-solid fa-barcode"
 				},
 				{
 					"ID": "col3",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE-COPYPASTE.HEADER.COL3",
-					"HeaderStyle": "col-md-3 p-3 border-end"
+					"HeaderTextID": "TXT.TABLEHEADER.EXAMPLE_COPYPASTE.COL3",
+					"HeaderStyle": "col-md-3 p-3 m-0 border-end border-dark-subtle text-primary-emphasis h4",
+					"ObjectInstanceOf": "col3",
+					"HeaderIconStyle": "fa-solid fa-database"
 				},
 				{
 					"ID": "col4",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE-COPYPASTE.HEADER.COL4",
-					"HeaderStyle": "col-md-3 p-3"
+					"HeaderTextID": "TXT.TABLEHEADER.EXAMPLE_COPYPASTE.COL4",
+					"HeaderStyle": "col-md-3 p-3 m-0 text-primary-emphasis h4",
+					"HeaderIconStyle": "fa-solid fa-server",
+					"ObjectType": "FormfieldText",
+					"ObjectAttributes": {
+						"Style": "form-control mb-1 p-1 w-100"
+					}
 				}
 			],
 			"ContextMenuItems": [
 				{
 					"ID": "GetData",
-					"TextID": "TXT.CONTEXTMENU.EXAMPLE-COPYPASTE.GETDATA",
+					"TextID": "TXT.CONTEXTMENU.EXAMPLE_COPYPASTE.GETDATA",
 					"IconStyle": "fa-solid fa-copy",
 					"InternalFunction": "get-data"
+				},
+				{
+					"ID": "GetData",
+					"TextID": "TXT.CONTEXTMENU.EXAMPLE_COPYPASTE.SETDATA",
+					"IconStyle": "fa-solid fa-paste",
+					"InternalFunction": "set-data"
 				}
 			],
-			"RowStyle": "row m-0 border-bottom border-right",
+			"RowStyle": "row m-0 border-bottom border-right border-dark-subtle",
 			"RowAfterElements": 4,
 			"ColStyle": [
-				"col-md-3 p-3 border-end",
-				"col-md-3 p-3 border-end",
-				"col-md-3 p-3 border-end",
+				"col-md-3 p-3 border-end border-dark-subtle",
+				"col-md-3 p-3 border-end border-dark-subtle",
+				"col-md-3 p-3 border-end border-dark-subtle",
 				"col-md-3 p-3"
 			]
 		}
 	},
 
-	"FormlistSetData": {
+	"FormlistSetData":
+	{
 		"Type": "FormfieldList",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "Section1",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n6",
-						"HeaderIcon": "fa-solid fa-recycle",
-						"HeaderTextID": "TXT.TABLE.EXAMPLE-COPYPASTE.FORMLIST1.HEADER",
-						"SubHeaderTextID": "TXT.TABLE.EXAMPLE-COPYPASTE.FORMLIST1.SUBHEADER"
-					},
-					"Formfields": [
-						"col1Descr",
-						"col1",
-						"col2Descr",
-						"col2",
-						"col3Descr",
-						"col3",
-						"col4Descr",
-						"col4"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 4,
-					"ColStyle": "col-md-6",
-					"ColAfterElements": 2
-				}
+			"Style": "card bg-dark-subtle border border-4 border-white rounded-top-0 p-3 mb-3",
+			"ObjectIDs": [
+				"col1Label",
+				"col1",
+				"col2Label",
+				"col2",
+				"col3Label",
+				"col3",
+				"col4Label",
+				"col4"
 			],
+			"RowStyle": "row",
+			"RowAfterElements": 4,
+			"ColStyle": "col-md-6",
+			"ColAfterElements": 2,
 			"ContextMenuItems": [
 				{
+					"ID": "GetData",
+					"TextID": "TXT.CONTEXTMENU.EXAMPLE_COPYPASTE.GETDATA",
+					"IconStyle": "fa-solid fa-copy",
+					"InternalFunction": "get-data"
+				},
+				{
 					"ID": "SetData",
-					"TextID": "TXT.CONTEXTMENU.EXAMPLE-COPYPASTE.SETDATA",
+					"TextID": "TXT.CONTEXTMENU.EXAMPLE_COPYPASTE.SETDATA",
 					"IconStyle": "fa-solid fa-paste",
 					"InternalFunction": "set-data"
 				}
@@ -150,83 +187,91 @@
 		}
 	},
 
-	"col1Descr": {
-		"Type": "Formfield",
+	"col1Label":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.FORM1-LABEL"
+			"Style": "p-3 ps-1 h3 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-square-check",
+			"TextID": "TXT.FORMLABEL.EXAMPLE_COPYPASTE.FORM1"
 		}
 	},
 
-	"col1": {
-		"Type": "Formfield",
+	"col1":
+	{
+		"Type": "FormfieldCheckbox",
 		"Attributes": {
-			"Type": "checkbox",
 			"Value": true,
-			"Style": "form-check"
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100"
 		}
 	},
 
-	"col2Descr": {
-		"Type": "Formfield",
+	"col2Label":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.FORM2-LABEL"
+			"Style": "p-3 ps-1 h3 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-barcode",
+			"TextID": "TXT.FORMLABEL.EXAMPLE_COPYPASTE.FORM2"
 		}
 	},
 
-	"col2": {
-		"Type": "Formfield",
+	"col2":
+	{
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Disabled": true,
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
-	"col3Descr": {
-		"Type": "Formfield",
+	"col3Label":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.FORM3-LABEL"
+			"Style": "p-3 ps-1 h3 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-database",
+			"TextID": "TXT.FORMLABEL.EXAMPLE_COPYPASTE.FORM3"
 		}
 	},
 
-	"col3": {
-		"Type": "Formfield",
+	"col3":
+	{
+		"Type": "FormfieldPulldown",
 		"Attributes": {
-			"Type": "pulldown",
-			"Style": "form-control mb-1 p-1 w-100",
+			"Style": "form-select mb-1 p-1 w-100",
 			"Options": [
 				{
-					"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.PULLDOWN.OPT1",
+					"TextID": "TXT.EXAMPLE_COPYPASTE.PULLDOWN.OPT1",
 					"Value": "10"
 				},
 				{
-					"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.PULLDOWN.OPT2",
+					"TextID": "TXT.EXAMPLE_COPYPASTE.PULLDOWN.OPT2",
 					"Value": "20",
 					"Default": true
 				},
 				{
-					"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.PULLDOWN.OPT3",
+					"TextID": "TXT.EXAMPLE_COPYPASTE.PULLDOWN.OPT3",
 					"Value": "30"
 				}
 			]
 		}
 	},
 
-	"col4Descr": {
-		"Type": "Formfield",
+	"col4Label":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.TABLE.EXAMPLE-COPYPASTE.FORM4-LABEL"
+			"Style": "p-3 ps-1 h3 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-server",
+			"TextID": "TXT.FORMLABEL.EXAMPLE_COPYPASTE.FORM4"
 		}
 	},
 
-	"col4": {
-		"Type": "Formfield",
+	"col4":
+	{
+		"Type": "FormfieldTextarea",
 		"Attributes": {
-			"Type": "textarea",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	}

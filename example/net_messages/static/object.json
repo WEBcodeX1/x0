@@ -1,10 +1,21 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
 	"Link1":
 	{
 		"Type": "Link",
 		"Attributes": {
-			"Style": "btn btn-primary d-none",
-			"TextID": "TXT.EXAMPLE.NET-MESSAGES.LINK.SCREEN1",
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-network-wired",
+			"TextID": "TXT.MENU.EXAMPLE_NET_MESSAGES.LINK.SCREEN1",
+			"Action": "switchscreen",
 			"ScreenID": "Screen1"
 		}
 	},
@@ -12,75 +23,63 @@
 	"FormlistSelectDstUser": {
 		"Type": "FormfieldList",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "Form1-Section1",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n6",
-						"HeaderIcon": "fa-solid fa-user",
-						"HeaderTextID": "TXT.EXAMPLE.NET-MESSAGES.FORMLIST1.HEADER",
-						"SubHeaderTextID": "TXT.EXAMPLE.NET-MESSAGES.FORMLIST1.SUBHEADER"
-					},
-					"Formfields": [
-						"UserIDDescr",
-						"UserID",
-						"DstUserSessionDescr",
-						"DstUserSession"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 4,
-					"ColStyle": "col-md-6",
-					"ColAfterElements": 2
-				}
-			]
+			"Style": "card border border-dark-subtle border-4 p-3 mb-3",
+			"ObjectIDs": [
+				"UserIDLabel",
+				"UserID",
+				"DstUserSessionLabel",
+				"DstUserSession"
+			],
+			"RowStyle": "row",
+			"RowAfterElements": 4,
+			"ColStyle": "col-md-6",
+			"ColAfterElements": 2
 		}
 	},
 
-	"UserIDDescr": {
-		"Type": "Formfield",
+	"UserIDLabel": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.NET-MESSAGES.USERID-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.NET_MESSAGES.USERID_LABEL"
 		}
 	},
 
 	"UserID": {
-		"Type": "Formfield",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Disabled": true,
 			"GlobalVar": "UserID",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
-	"DstUserSessionDescr": {
-		"Type": "Formfield",
+	"DstUserSessionLabel": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.NET-MESSAGES.DSTUSERSESSION-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.NET_MESSAGES.USERSESSION_DST_LABEL"
 		}
 	},
 
 	"DstUserSession": {
-		"Type": "Formfield",
+		"Type": "FormfieldPulldown",
 		"Attributes": {
-			"Type": "pulldown",
-			"Style": "form-control mb-1 p-1 w-100",
+			"Style": "form-select mb-1 p-1 w-100",
 			"Options": [
 				{
-					"TextID": "TXT.EXAMPLE.NET-MESSAGES.PULLDOWN.DSTSESSION1",
+					"TextID": "TXT.EXAMPLE.NET_MESSAGES.PULLDOWN_OPTION.DSTSESSION1",
 					"Value": "0a34cb25-7fa23e34",
 					"Default": true
 				},
 				{
-					"TextID": "TXT.EXAMPLE.NET-MESSAGES.PULLDOWN.DSTSESSION2",
+					"TextID": "TXT.EXAMPLE.NET_MESSAGES.PULLDOWN_OPTION.DSTSESSION2",
 					"Value": "0a34cb22-7fa23e34"
 				},
 				{
-					"TextID": "TXT.EXAMPLE.NET-MESSAGES.PULLDOWN.DSTSESSION3",
+					"TextID": "TXT.EXAMPLE.NET_MESSAGES.PULLDOWN_OPTION.DSTSESSION3",
 					"Value": "0a34cb20-7fa23e34"
 				}
 			]
@@ -91,112 +90,100 @@
 	"FormlistExchangeData": {
 		"Type": "FormfieldList",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "Form2-Section1",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n6",
-						"HeaderIcon": "fa-solid fa-arrow-right-arrow-left",
-						"HeaderTextID": "TXT.EXAMPLE.NET-MESSAGES.FORMLIST2.HEADER",
-						"SubHeaderTextID": "TXT.EXAMPLE.NET-MESSAGES.FORMLIST2.SUBHEADER"
-					},
-					"Formfields": [
-						"Form1Descr",
-						"Form1",
-						"Form2Descr",
-						"Form2",
-						"Form3Descr",
-						"Form3",
-						"Form4Descr",
-						"Form4"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 4,
-					"ColStyle": "col-md-6",
-					"ColAfterElements": 2
-				}
-			]
+			"Style": "card border border-dark-subtle border-4 p-3 mb-3",
+			"ObjectIDs": [
+				"Form1Label",
+				"Form1",
+				"Form2Label",
+				"Form2",
+				"Form3Label",
+				"Form3",
+				"Form4Label",
+				"Form4"
+			],
+			"RowStyle": "row",
+			"RowAfterElements": 4,
+			"ColStyle": "col-md-6",
+			"ColAfterElements": 2
 		}
 	},
 
-	"Form1Descr": {
-		"Type": "Formfield",
+	"Form1Label": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.NET-MESSAGES.FORM1-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.NET_MESSAGES.FORM1_LABEL"
 		}
 	},
 
 	"Form1": {
-		"Type": "Formfield",
+		"Type": "FormfieldCheckbox",
 		"Attributes": {
-			"Type": "checkbox",
 			"Value": true,
 			"Style": "form-check"
 		}
 	},
 
-	"Form2Descr": {
-		"Type": "Formfield",
+	"Form2Label": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.NET-MESSAGES.FORM2-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.NET_MESSAGES.FORM2_LABEL"
 		}
 	},
 
 	"Form2": {
-		"Type": "Formfield",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
-	"Form3Descr": {
-		"Type": "Formfield",
+	"Form3Label": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.NET-MESSAGES.FORM3-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.NET_MESSAGES.FORM3_LABEL"
 		}
 	},
 
 	"Form3": {
-		"Type": "Formfield",
+		"Type": "FormfieldPulldown",
 		"Attributes": {
-			"Type": "pulldown",
-			"Style": "form-control mb-1 p-1 w-100",
+			"Style": "form-select mb-1 p-1 w-100",
 			"Options": [
 				{
-					"TextID": "TXT.EXAMPLE.NET-MESSAGES.PULLDOWN2.OPT1",
+					"TextID": "TXT.EXAMPLE.NET_MESSAGES.PULLDOWN_OPTION.OPT1",
 					"Value": "Value1"
 				},
 				{
-					"TextID": "TXT.EXAMPLE.NET-MESSAGES.PULLDOWN2.OPT2",
+					"TextID": "TXT.EXAMPLE.NET_MESSAGES.PULLDOWN_OPTION.OPT2",
 					"Value": "Value2",
 					"Default": true
 				},
 				{
-					"TextID": "TXT.EXAMPLE.NET-MESSAGES.PULLDOWN2.OPT3",
+					"TextID": "TXT.EXAMPLE.NET_MESSAGES.PULLDOWN_OPTION.OPT3",
 					"Value": "Value3"
 				}
 			]
 		}
 	},
 
-	"Form4Descr": {
-		"Type": "Formfield",
+	"Form4Label": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.NET-MESSAGES.FORM4-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.NET_MESSAGES.FORM4_LABEL"
 		}
 	},
 
 	"Form4": {
-		"Type": "Formfield",
+		"Type": "FormfieldTextarea",
 		"Attributes": {
-			"Type": "textarea",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
@@ -204,7 +191,7 @@
 	"SendDataButton": {
 		"Type": "Button",
 		"Attributes": {
-			"TextID": "TXT.EXAMPLE.OBJECT-INSTANCES.SEND-DATA-BUTTON",
+			"TextID": "TXT.BUTTON.EXAMPLE.NET_MESSAGES.SEND_DATA",
 			"Style": "btn btn-primary w-100 mt-3",
 			"IconStyle": "fa-solid fa-arrow-right-arrow-left",
 			"OnClick": "http://x0-msg-server.x0.localnet:8080/python/MsgHandler.py",
@@ -214,7 +201,7 @@
 			],
 			"Notify": {
 				"ID": "SendDataRequest",
-				"DisplayHeaderID": "TXT.EXAMPLE.OBJECT-INSTANCES.SEND-DATA-NOTIFY"
+				"DisplayHeaderID": "TXT.NOTIFY_INDICATOR.EXAMPLE.NET_MESSAGES.SEND_DATA_NOTIFY"
 			}
 		}
 	}

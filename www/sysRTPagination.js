@@ -73,7 +73,7 @@ sysPagination.prototype.render = function()
                     "DOMType": "a",
                     "Style": "page-link",
                     "IconStyle": "fa-solid fa-angle-left",
-                    "TextID": "TXT.BUTTON.LEFT"
+                    "TextID": "TXT.SYS.PAGINATION.BUTTON_LEFT"
                 }
             }
         ]
@@ -94,7 +94,7 @@ sysPagination.prototype.render = function()
                     "DOMType": "a",
                     "Style": "page-link",
                     "IconStylePost": "fa-solid fa-angle-right",
-                    "TextID": "TXT.BUTTON.RIGHT"
+                    "TextID": "TXT.SYS.PAGINATION.BUTTON_RIGHT"
                 }
             }
         ]

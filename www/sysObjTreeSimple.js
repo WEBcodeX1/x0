@@ -17,10 +17,10 @@
 
 function sysObjTreeSimple()
 {
-    this.ObjectType             = 'TreeSimple';                     //- System Object Type
-    this.overrideDOMObjectID    = true;                             //- Override recursive ID
-    this.ChildObjects           = new Array();                      //- Child Objects
-    this.LastSelectedItem       = null;                             //- Last Selected Objet Reference
+    this.ObjectType             = 'TreeSimple';         //- System Object Type
+    this.overrideDOMObjectID    = true;                 //- Override recursive ID
+    this.ChildObjects           = new Array();          //- Child Objects
+    this.LastSelectedItem       = null;                 //- Last Selected Objet Reference
 }
 
 //- inherit sysBaseObject
@@ -143,15 +143,16 @@ sysObjTreeSimpleNode.prototype.init = function()
     this.ObjectID = Attributes.ObjectID;
 
     //- children container
-    this.TreeItemContainerObj = new sysBaseObject();
+    this.TreeItemContainerObj = new sysObjDivUnique();
     this.TreeItemContainerObj.DOMStyle = 'list-group list-group-flush';
-    this.TreeItemContainerObj.ObjectID = 'Children_' + this.ObjectID;
+    this.TreeItemContainerObj.ObjectID = 'Children' + this.ObjectID;
     this.TreeItemContainerObj.ChildObjects = new Array();
 
     //- define open/close folder icon
-    this.OpenCloseIcon = new sysBaseObject();
+    this.OpenCloseIcon = new sysObjDivUnique();
+    this.OpenCloseIcon.ObjectID = 'openCloseIcon' + this.ObjectID;
     this.OpenCloseIcon.EventListeners = new Object();
-    this.OpenCloseIcon.DOMStyle = 'col-1';
+    this.OpenCloseIcon.DOMStyle = 'col col-md-1 m-0 p-0 ps-2';
     this.OpenCloseIcon.DOMValue = '<i class="fa-solid fa-folder-open"></i>';
     this.OpenCloseIcon.StateOpen = true;
     this.OpenCloseIcon.RootObject = this.TreeItemContainerObj;
@@ -182,7 +183,7 @@ sysObjTreeSimpleNode.prototype.init = function()
                     "id": NodeTextID,
                     "SysObject": new sysObjSQLText(),
                     "JSONAttributes": {
-                        "Style": "col-xl-11",
+                        "Style": "col col-md-11 m-0 p-0 ps-2",
                         "TextID": Attributes.TextID
                     }
                 }
@@ -273,8 +274,14 @@ sysObjTreeSimpleItem.prototype.init = function()
     this.LinkObj.EventListeners["MouseOut"] = EventMouseOut;
 
     //- set unique item IDs
-    const ItemSelectedID = this.TreeRootObj.ObjectID + "ItemSelected" + this.ItemIndex;
-    const ItemDisplayID = this.TreeRootObj.ObjectID + "ItemDisplay" + this.ItemIndex;
+    const ItemSelectedID = this.TreeRootObj.ObjectID + "ItemSelected";
+    const ItemDisplayID = this.TreeRootObj.ObjectID + "ItemDisplay";
+
+    let TreeItemSelectedStyle = 'treeitem-selected';
+    if (Attributes.Selected !== undefined && Attributes.Selected === true) {
+        TreeItemSelectedStyle += ' treeitem-selected-hilite';
+        this.TreeRootObj.LastSelectedItem = this.SelectedIndicator;
+    }
 
     //- setup recursive object structure
     const ObjDefs =  [
@@ -282,7 +289,7 @@ sysObjTreeSimpleItem.prototype.init = function()
             "id": ItemSelectedID,
             "SysObject": this.SelectedIndicator,
             "JSONAttributes": {
-                "Style": "treeitem-selected"
+                "Style": TreeItemSelectedStyle
             }
         },
         {
@@ -328,10 +335,14 @@ sysObjTreeSimpleItem.prototype.clickItem = function()
     const Attributes = this.ParentObject.JSONConfig.Attributes;
     const TreeHiliteStyle = 'treeitem-selected-hilite';
 
-    console.debug('TreeSimpleItem Attributes:{}', Attributes);
+    console.debug('::sysObjTreeSimpleItem clickItem() Attributes:%o LastSelected:%o', Attributes, this.ParentObject.TreeRootObj.LastSelectedItem);
 
-    if (Attributes !== undefined && Attributes.DstScreenID !== undefined) {
-        sysFactory.switchScreen(Attributes.DstScreenID);
+    if (Attributes !== undefined && Attributes.ScreenID !== undefined) {
+        sysFactory.switchScreen(Attributes.ScreenID);
+    }
+
+    if (Attributes !== undefined && Attributes.FireEvents !== undefined) {
+        sysFactory.Reactor.fireEvents(Attributes.FireEvents);
     }
 
     this.addDOMElementStyle(TreeHiliteStyle);

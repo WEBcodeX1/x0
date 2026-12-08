@@ -1,10 +1,21 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
 	"Link1":
 	{
 		"Type": "Link",
 		"Attributes": {
-			"Style": "btn btn-secondary d-none",
-			"TextID": "TXT.MENU.LINK1",
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-angle-down",
+			"TextID": "TXT.MENU.EXAMPLE.OPEN_CLOSE_CONTAINER.LINK1",
+			"Action": "switchscreen",
 			"ScreenID": "Screen1"
 		}
 	},
@@ -13,7 +24,7 @@
 	{
 		"Type": "OpenCloseContainer",
 		"Attributes": {
-			"TextID": "TXT.OPENCLOSE1-HEADER"
+			"TextID": "TXT.EXAMPLE.OPEN_CLOSE_CONTAINER.HEADER.CONTAINER1"
 		}
 	},
 
@@ -22,7 +33,7 @@
 		"Type": "SQLText",
 		"Attributes": {
 			"Style": "md-3 mb-3",
-			"TextID": "TXT.TEXT1"
+			"TextID": "TXT.EXAMPLE.OPEN_CLOSE_CONTAINER.CONTENT_TEXT.TEXT1"
 		}
 	},
 
@@ -31,7 +42,7 @@
 		"Type": "SQLText",
 		"Attributes": {
 			"Style": "md-3 mb-3",
-			"TextID": "TXT.TEXT2"
+			"TextID": "TXT.EXAMPLE.OPEN_CLOSE_CONTAINER.CONTENT_TEXT.TEXT2"
 		}
 	},
 
@@ -39,7 +50,7 @@
 	{
 		"Type": "OpenCloseContainer",
 		"Attributes": {
-			"TextID": "TXT.OPENCLOSE2-HEADER"
+			"TextID": "TXT.EXAMPLE.OPEN_CLOSE_CONTAINER.HEADER.CONTAINER2"
 		}
 	},
 
@@ -48,7 +59,7 @@
 		"Type": "SQLText",
 		"Attributes": {
 			"Style": "md-3 mb-3",
-			"TextID": "TXT.TEXT3"
+			"TextID": "TXT.EXAMPLE.OPEN_CLOSE_CONTAINER.CONTENT_TEXT.TEXT3"
 		}
 	},
 
@@ -57,7 +68,7 @@
 		"Type": "SQLText",
 		"Attributes": {
 			"Style": "md-3 mb-3",
-			"TextID": "TXT.TEXT4"
+			"TextID": "TXT.EXAMPLE.OPEN_CLOSE_CONTAINER.CONTENT_TEXT.TEXT4"
 		}
 	},
 
@@ -65,7 +76,7 @@
 	{
 		"Type": "OpenCloseContainer",
 		"Attributes": {
-			"TextID": "TXT.OPENCLOSE3-HEADER"
+			"TextID": "TXT.EXAMPLE.OPEN_CLOSE_CONTAINER.HEADER.CONTAINER3"
 		}
 	},
 
@@ -74,7 +85,7 @@
 		"Type": "SQLText",
 		"Attributes": {
 			"Style": "md-3 mb-3",
-			"TextID": "TXT.TEXT5"
+			"TextID": "TXT.EXAMPLE.OPEN_CLOSE_CONTAINER.CONTENT_TEXT.TEXT5"
 		}
 	},
 
@@ -83,7 +94,7 @@
 		"Type": "SQLText",
 		"Attributes": {
 			"Style": "md-3 mb-3",
-			"TextID": "TXT.TEXT6"
+			"TextID": "TXT.EXAMPLE.OPEN_CLOSE_CONTAINER.CONTENT_TEXT.TEXT6"
 		}
 	}
 

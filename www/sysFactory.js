@@ -28,8 +28,10 @@ function sysFactory()
         "ImageSelector": sysObjImageSelector,
         "BadgeSelector": sysObjBadgeSelector,
         "SQLText": sysObjSQLText,
+        "Text": sysObjSQLText,
         "Button": sysObjButton,
         "ButtonInternal": sysObjButtonInternal,
+        "Link": sysObjButtonInternal,
         "List": sysList,
         "FormfieldList": sysFormfieldList,
         "ServiceConnector": sysServiceConnector,
@@ -142,7 +144,7 @@ sysFactory.prototype.init = function()
 
 sysFactory.prototype.addScreen = function(ScreenID, SkeletonData) {
 
-    //console.debug('::addScreen ScreenID:%s SkeletonData:%o', ScreenID, SkeletonData);
+    console.debug('::addScreen ScreenID:%s SkeletonData:%o', ScreenID, SkeletonData);
 
     var ScreenObj = new sysScreen();
 
@@ -154,8 +156,6 @@ sysFactory.prototype.addScreen = function(ScreenID, SkeletonData) {
     }
     catch(err) {
     }
-
-    //console.debug('::addScreen add LinkObject:%o to ScreenObj:%o', LinkObj, ScreenObj);
 
     this.Screens[ScreenID] = ScreenObj;
     ScreenObj.setup();

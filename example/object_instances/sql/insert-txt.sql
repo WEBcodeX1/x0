@@ -1,16 +1,21 @@
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.LINK.EXAMPLE.OBJECT-INSTANCES.SCREEN1', 'menu', 'Link1');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.MENU.EXAMPLE_OBJECT_INSTANCES.SCREEN1', 'menu', 'Declarative Object Instancing');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.MENU.EXAMPLE_OBJECT_INSTANCES.SCREEN2', 'menu', 'Cloned Objects1');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.MENU.EXAMPLE_OBJECT_INSTANCES.SCREEN3', 'menu', 'Cloned Objects2');
 
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT-INSTANCES.FORMLIST1.HEADER', 'formlist-section', 'Formlist1 Header');
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT-INSTANCES.FORMLIST1.SUBHEADER', 'formlist-section', 'Formlist1 SubHeader');
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT-INSTANCES.FORMLIST2.HEADER', 'formlist-section', 'Formlist2 Header');
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT-INSTANCES.FORMLIST2.SUBHEADER', 'formlist-section', 'Formlist2 SubHeader');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.FORM1_LABEL', 'formfield-label', 'Formfield1');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.FORM2_LABEL', 'formfield-label', 'Formfield2');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.FORM3_LABEL', 'formfield-label', 'Formfield3');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.FORM4_LABEL', 'formfield-label', 'Formfield4');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.FORM5_LABEL', 'formfield-label', 'Formfield5');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.FORM6_LABEL', 'formfield-label', 'Formfield6');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.FORM7_LABEL', 'formfield-label', 'Formfield7');
 
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT-INSTANCES.FORM1-LABEL', 'formfield-label', 'Form1');
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT-INSTANCES.FORM2-LABEL', 'formfield-label', 'Form2');
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT-INSTANCES.FORM3-LABEL', 'formfield-label', 'Form3');
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT-INSTANCES.FORM4-LABEL', 'formfield-label', 'Form4');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL1', 'table-header', 'Col1');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL2', 'table-header', 'Col2');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL3', 'table-header', 'Col3');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL4', 'table-header', 'Col4');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL5', 'table-header', 'Col5');
 
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.TABLE.EXAMPLE.OBJECT-INSTANCES.TABLE-HEADER.COL1', 'table-header', 'Col1');
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.TABLE.EXAMPLE.OBJECT-INSTANCES.TABLE-HEADER.COL2', 'table-header', 'Col2');
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.TABLE.EXAMPLE.OBJECT-INSTANCES.TABLE-HEADER.COL3', 'table-header', 'Col3');
-INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.TABLE.EXAMPLE.OBJECT-INSTANCES.TABLE-HEADER.COL4', 'table-header', 'Col4');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.PD_OPTION.1', 'pulldown-option', 'Group Value 10');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.PD_OPTION.2', 'pulldown-option', 'Group Value 20');
+INSERT INTO webui.text (id, "group", value_en) VALUES ('TXT.EXAMPLE.OBJECT_INSTANCES.PD_OPTION.3', 'pulldown-option', 'Group Value 30');

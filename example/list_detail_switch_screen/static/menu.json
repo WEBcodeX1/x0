@@ -1,5 +1,11 @@
 [
 	{
+		"x0Logo":
+		{
+			"RefID": "sysMenu"
+		}
+	},
+	{
 		"Link1":
 		{
 			"RefID": "sysMenu"

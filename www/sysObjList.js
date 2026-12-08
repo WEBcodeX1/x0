@@ -321,6 +321,7 @@ sysList.prototype.getServiceData = function()
     this.removeParent();
 
     RPC = new sysCallXMLRPC(this.DataURL, this.DataURLParams);
+    RPC.setRequestType('POST');
     RPC.Request(this);
 }
 
@@ -331,7 +332,21 @@ sysList.prototype.getServiceData = function()
 
 sysList.prototype.callbackXMLRPCAsync = function()
 {
+    const ProgressBarObj = this.ParentObject.ProgressBarObj;
+    ProgressBarObj.RuntimeSetDataFunc(100);
+    setTimeout(this.callbackXMLRPCAsyncHideProgress, 2000, ProgressBarObj);
     this.update();
+}
+
+
+//------------------------------------------------------------------------------
+//- METHOD "callbackXMLRPCAsyncHideProgress"
+//------------------------------------------------------------------------------
+
+sysList.prototype.callbackXMLRPCAsyncHideProgress = function(ProgressBarObj)
+{
+    ProgressBarObj.VisibleState = 'hidden';
+    ProgressBarObj.setDOMVisibleState();
 }
 
 
@@ -353,8 +368,8 @@ sysList.prototype.update = function()
 
 sysList.prototype.init = function()
 {
-    //console.debug('::List init ObjectID:%s', this.ObjectID);
     const Attributes = this.JSONConfig.Attributes;
+    console.debug('::sysList init ObjectID:%s Attributes:%o', this.ObjectID, Attributes);
 
     if (Attributes === undefined) {
         Attributes = new Object();
@@ -382,7 +397,8 @@ sysList.prototype.init = function()
 
 sysList.prototype.setupHeader = function()
 {
-    const Columns = this.JSONConfig.Attributes.Columns;
+    const Attributes = this.JSONConfig.Attributes;
+    const Columns = Attributes.Columns;
 
     let HeaderRowObj = new sysBaseObject();
     HeaderRowObj.ObjectID = this.ObjectID + 'HdrRow';
@@ -407,9 +423,7 @@ sysList.prototype.setupHeader = function()
         ColObj.ObjectID = this.ObjectID + ColumnID + 'HeaderCtr';
         ColObj.overrideDOMObjectID = true;
 
-        if (ColItem.HeaderStyle !== undefined) {
-            ColObj.DOMStyle = ColItem.HeaderStyle;
-        }
+        ColObj.DOMStyle = (ColItem.HeaderStyle !== undefined) ? ColItem.HeaderStyle : Attributes.HeaderStyle[ColumnID];
 
         if (ColItem.HeaderTextID !== undefined)
         {
@@ -614,7 +628,7 @@ sysList.prototype.getRowByIndex = function(Index)
 
 sysList.prototype.updateRow = function(Index, Data)
 {
-    console.debug('::updateRow Index:%s Data:%o', Index, Data);
+    console.debug('::sysList updateRow() Index:%s Data:%o', Index, Data);
     this.renderPage();
 }
 
@@ -625,27 +639,8 @@ sysList.prototype.updateRow = function(Index, Data)
 
 sysList.prototype.getRuntimeData = function()
 {
+    console.debug('::sysList getRuntimeData() this.RuntimeData:%o', this.RuntimeData);
     return this.RuntimeData;
-}
-
-
-//------------------------------------------------------------------------------
-//- METHOD "convertObjectDataKeyValue"
-//------------------------------------------------------------------------------
-
-sysList.prototype.convertObjectDataKeyValue = function(Data)
-{
-    let AppendRowData = new Object();
-
-    //- only set data where data key exists in columnIDs
-    for (const DataKey in Data)
-    {
-        const DataItem = Data[DataKey];
-        if (this.Columns.includes(DataItem.KeyID)) {
-            AppendRowData[DataItem.KeyID] = DataItem.ObjectValue;
-        }
-    }
-    return AppendRowData;
 }
 
 
@@ -733,7 +728,7 @@ sysList.prototype.checkEmptyValues = function(AppendRowData, ErrorObj)
     const CheckEmptyColumns = Attributes.CheckEmptyColumns;
     if (CheckEmptyColumns !== undefined) {
         for (const ColumnKey of CheckEmptyColumns) {
-            let DisplayText = sysFactory.getText('TXT.SYS.ERROR.TABLE.COLUMN_EMPTY_VALUE') + ColumnKey + '.';
+            let DisplayText = sysFactory.getText('TXT.SYS.ERROR.TABLE.EMPTY_COLUMN_VALUE') + ColumnKey + '.';
             if (AppendRowData[ColumnKey].length == 0) {
                 if (ErrorObj !== undefined) {
                     ErrorObj.displayError(DisplayText);
@@ -753,7 +748,9 @@ sysList.prototype.checkColumnRegex = function(AppendRowData, ErrorObj)
 {
     const Attributes = this.JSONConfig.Attributes;
     const ValidateRegex = Attributes.ValidateColumnRegEx;
-    if (ValidateRegex !== undefined) {
+
+    if (ValidateRegex !== undefined)
+    {
         for (const ColumnKey in ValidateRegex) {
             const ConfigObj = ValidateRegex[ColKey];
             const Regex = new RegExp(RegexTemplate[ConfigObj.RegexTemplate], 'g');
@@ -765,6 +762,26 @@ sysList.prototype.checkColumnRegex = function(AppendRowData, ErrorObj)
             }
         }
     }
+}
+
+
+//------------------------------------------------------------------------------
+//- METHOD "convertObjectDataKeyValue"
+//------------------------------------------------------------------------------
+
+sysList.prototype.convertObjectDataKeyValue = function(Data)
+{
+    let AppendRowData = new Object();
+
+    //- only set data where data key exists in columnIDs
+    for (const DataKey in Data)
+    {
+        const DataItem = Data[DataKey];
+        if (this.Columns.includes(DataItem.KeyID)) {
+            AppendRowData[DataItem.KeyID] = DataItem.ObjectValue;
+        }
+    }
+    return AppendRowData;
 }
 
 

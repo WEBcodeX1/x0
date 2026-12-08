@@ -275,7 +275,7 @@ sysObjButton.prototype.validateForm = function()
         for (const FormlistObj of ValidateFormlistObjects) {
             const Result = FormlistObj.validate();
             if (Result == false) {
-                this.PostRequestData.merge(FormlistObj.RuntimeGetDataFunc());
+                this.PostRequestData.merge(FormlistObj.getObjectData());
             }
             else {
                 this.ValidateResultError = false;
@@ -332,10 +332,6 @@ sysObjButton.prototype.validateForm = function()
 
             if (Attributes.Validate.POSTRequestDataTransform !== undefined) {
                 this.PostRequestData.transform(Attributes.POSTRequestDataTransform);
-            }
-
-            if (Attributes.Validate.POSTRequestDataRemovePrefix !== undefined) {
-                this.PostRequestData.removePrefix(Attributes.POSTRequestDataRemovePrefix);
             }
 
             if (Attributes.Validate.ResetValidateOnSuccess == true) {
