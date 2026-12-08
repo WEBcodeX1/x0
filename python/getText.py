@@ -13,7 +13,7 @@ def application(environ, start_response):
 
     start_response('200 OK', [('Content-Type', 'application/json; charset=UTF-8')])
 
-    if environ['REQUEST_METHOD'].upper() == 'POST':
+    if environ['REQUEST_METHOD'].upper() == 'GET':
 
         Result = { 0: { "SysName": "ObjectLoaderRequestID", "SysID": "Text" } }
 
