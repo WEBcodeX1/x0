@@ -17,7 +17,7 @@ COPY ./x0/static/system/sysInitOnLoad.js /var/www/vhosts/x0-static/sysInitOnLoad
 COPY ./x0/static/meta/* /var/www/vhosts/x0-static/static/
 
 # copy x0 logo
-COPY ./x0/image/x0-logo-small.png /var/www/vhosts/x0-static/image/x0-logo.png
+COPY ./x0/image/x0-logo-small.png /var/www/vhosts/x0-static/image/x0-logo-small.png
 
 # configure apache virtual host
 COPY ./x0/config/vhost-x0-static.conf /etc/apache2/sites-available/x0-static.conf
