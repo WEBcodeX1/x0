@@ -1,4 +1,13 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
 	"MenuTree":
 	{
 		"Type": "TreeSimple",
@@ -17,7 +26,7 @@
 							"Type": "Item",
 							"TextID": "TXT.TREE.ITEM.INTRO",
 							"Icon": "fa-solid fa-book",
-							"DstScreenID": "Introduction"
+							"ScreenID": "Introduction"
 						}
 					]
 				},
@@ -31,31 +40,31 @@
 							"Type": "Item",
 							"TextID": "TXT.TREE.ITEM.EXAMPLES_BASIC",
 							"Icon": "fa-solid fa-file",
-							"DstScreenID": "ExamplesBasic"
+							"ScreenID": "ExamplesBasic"
 						},
 						{
 							"Type": "Item",
 							"TextID": "TXT.TREE.ITEM.EXAMPLES_COPY_PASTE",
 							"Icon": "fa-solid fa-clipboard",
-							"DstScreenID": "ExamplesCopyPaste"
+							"ScreenID": "ExamplesCopyPaste"
 						},
 						{
 							"Type": "Item",
 							"TextID": "TXT.TREE.ITEM.EXAMPLES_EDITABLE_TEMPLATES",
 							"Icon": "fa-solid fa-edit",
-							"DstScreenID": "ExamplesEditableTemplates"
+							"ScreenID": "ExamplesEditableTemplates"
 						},
 						{
 							"Type": "Item",
 							"TextID": "TXT.TREE.ITEM.EXAMPLES_DRAG_AND_DROP",
 							"Icon": "fa-solid fa-grip-vertical",
-							"DstScreenID": "ExamplesDragDrop"
+							"ScreenID": "ExamplesDragDrop"
 						},
 						{
 							"Type": "Item",
 							"TextID": "TXT.TREE.ITEM.EXAMPLES_OVERLAY",
 							"Icon": "fa-solid fa-layer-group",
-							"DstScreenID": "ExamplesOverlay"
+							"ScreenID": "ExamplesOverlay"
 						}
 					]
 				},
@@ -69,26 +78,17 @@
 							"Type": "Item",
 							"TextID": "TXT.TREE.ITEM.SETTINGS_GLOBAL",
 							"Icon": "fa-solid fa-gear",
-							"DstScreenID": "SettingsGlobal"
+							"ScreenID": "SettingsGlobal"
 						},
 						{
 							"Type": "Item",
 							"TextID": "TXT.TREE.ITEM.SETTINGS_LANGUAGE",
 							"Icon": "fa-solid fa-language",
-							"DstScreenID": "SettingsLanguage"
+							"ScreenID": "SettingsLanguage"
 						}
 					]
 				}
 			]
-		}
-	},
-
-	"x0Logo":
-	{
-		"Type": "Image",
-		"Attributes": {
-			"Value": "/image/x0-logo.png",
-			"Style": "border rounded"
 		}
 	},
 
@@ -2199,7 +2199,8 @@
 		"Attributes": {
 			"Text": [
 				{ "ID": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-globe" },
-				{ "ID": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
+				{ "ID": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
 			]
 		}
 	},

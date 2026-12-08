@@ -5,37 +5,37 @@
     },
     "TXT.SYS.NOTIFYINDICATOR.PROCESS_DATA": {
         "id": "TXT.SYS.NOTIFYINDICATOR.PROCESS_DATA",
-        "group": "loading-indicator",
+        "group": "notify-indicator",
         "value_de": "Daten werden verarbeitet.",
         "value_en": "Data is currently processed."
     },
     "TXT.SYS.NOTIFYINDICATOR.TITLE_CLOSE": {
         "id": "TXT.SYS.NOTIFYINDICATOR.TITLE_CLOSE",
-        "group": "loading-indicator",
+        "group": "notify-indicator",
         "value_de": "Mitteilung schliessen.",
         "value_en": "Close."
     },
     "TXT.SYS.NOTIFYINDICATOR.SUCCESS": {
         "id": "TXT.SYS.NOTIFYINDICATOR.SUCCESS",
-        "group": "loading-indicator",
+        "group": "notify-indicator",
         "value_de": "Daten wurden erfolgreich prozessiert.",
         "value_en": "Data has been processed successfuly."
     },
     "TXT.SYS.NOTIFYINDICATOR.ERROR": {
         "id": "TXT.SYS.NOTIFYINDICATOR.ERROR",
-        "group": "loading-indicator",
+        "group": "notify-indicator",
         "value_de": "Fehler bei der Datenprozessierung.",
         "value_en": "An error occured while processing the data."
     },
     "TXT.SYS.NOTIFYINDICATOR.SYSTEMERROR": {
         "id": "TXT.SYS.NOTIFYINDICATOR.SYSTEMERROR",
-        "group": "loading-indicator",
+        "group": "notify-indicator",
         "value_de": "Ein Systemfehler ist aufgetreten.",
         "value_en": "A system error has occured."
     },
     "TXT.SYS.NOTIFYINDICATOR.SYSSETTING_SAVE_SUCCESS": {
         "id": "TXT.SYS.NOTIFYINDICATOR.SYSSETTING_SAVE_SUCCESS",
-        "group": "loading-indicator",
+        "group": "notify-indicator",
         "value_de": "Systemeinstellung erfolgreich gespeichert.",
         "value_en": "System setting successfully saved."
     },
@@ -105,7 +105,7 @@
         "value_de": "Eintrag speichern",
         "value_en": "Save entry"
     },
-    "TXT.SYS.LANGUAGE-SWITCH-BUTTON": {
+    "TXT.SYS.BUTTON.LANGUAGE_SWITCH": {
         "id": "TXT.SYS.LANGUAGE-SWITCH-BUTTON",
         "group": "button",
         "value_de": "Sprache umstellen",
@@ -123,8 +123,20 @@
         "value_de": "Entfernen",
         "value_en": "Remove"
     },
-    "TXT.SYS.BUTTON.NO_TEXT": {
-        "id": "TXT.SYS.BUTTON.ADD_NONE",
+    "TXT.SYS.BUTTON.DYNRADIO_ADD": {
+        "id": "TXT.SYS.BUTTON.DYNRADIO_ADD",
+        "group": "button",
+        "value_de": "Hinzufügen",
+        "value_en": "Add"
+    },
+    "TXT.SYS.BUTTON.DYNRADIO_REMOVE": {
+        "id": "TXT.SYS.BUTTON.DYNRADIO_REMOVE",
+        "group": "button",
+        "value_de": "Entfernen",
+        "value_en": "Remove"
+    },
+    "TXT.SYS.BUTTON.EMPTY_TEXT": {
+        "id": "TXT.SYS.BUTTON.EMPTY_TEXT",
         "group": "button",
         "value_de": "",
         "value_en": ""
@@ -1042,7 +1054,7 @@
         "value_en": "The „System Settings“ section is a virtual example only (no actual system settings are managed here) designed to demonstrate how to programmatically build custom <b>x0-classes</b> that act as containers. Take a closer look at <b>sysObjSystemSettingsContainer.js</b> and <b>sysObjSystemSettingsContainerGrid.js</b> to see how these settings are implemented, and also check <b>object.json</b> for the declarative configuration."
     },
     "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH2": {
-        "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1",
+        "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
         "value_de": "Um erweiterte <b>x0-rendering</b>-Funktionen zu demonstrieren, wirf einen genaueren Blick auf die Messaging Server Settings unter dem Tab <b>System Settings</b>: Diese werden automatisch rekursiv aktiviert oder deaktiviert, sobald das Kontrollkästchen <b>System Settings</b> unter der Messaging Server Component umgeschaltet wird. Beachte außerdem, dass der Tab <b>Default Settings</b> das Laufzeit-View-Switching-Feature von <b>x0-grid</b> demonstriert, mit dem du zwischen einem 3-spaltigen und einem 6-spaltigen Layout wechseln kannst, ohne Formulareingabedaten zu verlieren.",
         "value_en": "To demonstrate advanced <b>x0-rendering</b> capabilities, take a closer look at the Messaging Server Settings under the <b>System Settings</b> tab, which are automatically enabled or disabled recursively when the <b>System Settings</b> checkbox under the Messaging Server Component is toggled. Also note that the <b>Default Settings</b> tab demonstrates the <b>x0-grid</b> runtime view-switching feature, allowing you to switch between a 3-column and a 6-column layout without losing form input data."
@@ -2572,10 +2584,16 @@
         "value_de": "Unterschrift gesetzlicher Vertreter",
         "value_en": "Legal Representative Signature"
     },
+    "TXT.BUTTON.EXAMPLE.OVERLAY.SAVE_DATA": {
+        "id": "TXT.BUTTON.EXAMPLE.OVERLAY.SAVE_DATA",
+        "group": "button",
+        "value_de": "Personalfragebogen speichern",
+        "value_en": "Save Personnel Questionnaire"
+    },
     "TXT.NOTIFYMSG.SAVE_WORKER_DATA": {
         "id": "TXT.NOTIFYMSG.SAVE_WORKER_DATA",
         "group": "notify-indicator",
-        "value_de": "Personalfragebogen speichern",
-        "value_en": "Save Personnel Questionnaire"
+        "value_de": "Personalfragebogen wird gespeichert ...",
+        "value_en": "Personnel Questionnaire is going to be saved ..."
     }
 }
