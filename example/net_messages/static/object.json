@@ -195,13 +195,14 @@
 			"Style": "btn btn-primary w-100 mt-3",
 			"IconStyle": "fa-solid fa-arrow-right-arrow-left",
 			"OnClick": "http://x0-msg-server.x0.localnet:8080/python/MsgHandler.py",
+			"RequestMethod": "POST",
 			"SrcDataObjects": [
 				"FormlistSelectDstUser",
 				"FormlistExchangeData"
 			],
 			"Notify": {
 				"ID": "SendDataRequest",
-				"DisplayHeaderID": "TXT.NOTIFY_INDICATOR.EXAMPLE.NET_MESSAGES.SEND_DATA_NOTIFY"
+				"DisplaySuccess": "TXT.NOTIFY_INDICATOR.EXAMPLE.NET_MESSAGES.SEND_DATA_NOTIFY"
 			}
 		}
 	}
