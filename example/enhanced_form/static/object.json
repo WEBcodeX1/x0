@@ -550,7 +550,7 @@
 			],
 			"Notify": {
 				"ID": "DNSZoneCreate",
-				"DisplayHeaderID": "TXT.EXAMPLE_ENHANCED_FORM.SUBMITDATA"
+				"DisplaySuccess": "TXT.EXAMPLE_ENHANCED_FORM.SUBMITDATA"
 			}
 		}
 	}

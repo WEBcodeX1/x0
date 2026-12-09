@@ -23,7 +23,7 @@ INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.EXAMPLE_EN
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.EXAMPLE_ENHANCED_FORM.BUTTON.SWITCH_LANGUAGE', 'button', 'set', 'set');
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.EXAMPLE_ENHANCED_FORM.BUTTON.SUBMIT', 'button', 'DNS Zonen-Daten anlegen', 'Generate DNS Zone Data');
 
-INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.EXAMPLE_ENHANCED_FORM.SUBMITDATA', 'notify-indicator', 'DNS Hosteinträge werden angelegt.', 'DNS Records are being added.');
+INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.EXAMPLE_ENHANCED_FORM.SUBMITDATA', 'notify-indicator', 'DNS Zonen-Daten wurden angelegt.', 'DNS Zone Data created');
 
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.EXAMPLE_ENHANCED_FORM.LIST.COL.RECNAME', 'list-header', 'Name', 'Name');
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.EXAMPLE_ENHANCED_FORM.LIST.COL.RECTYPE', 'list-header', 'Typ', 'Type');
