@@ -14,6 +14,7 @@ python/getText.py var/www/vhosts/x0/python
 python/SQLMapper.py var/www/vhosts/x0/python
 python/Index.py var/www/vhosts/x0/python
 python/Upload.py var/www/vhosts/x0/python
+python/SaveDNSZoneData.py var/www/vhosts/x0/python
 database/* var/lib/x0/database
 test/* var/lib/x0/test
 config/* var/lib/x0/config
