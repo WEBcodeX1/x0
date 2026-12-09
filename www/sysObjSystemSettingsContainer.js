@@ -147,7 +147,7 @@ sysObjSystemSettingsContainerItem.prototype.ButtonCallback = function(FunctionID
         NotifyIndicator.addMsgItem(
             {
                 "ID": NotifyID,
-                "DisplaySuccess": sysFactory.getText('TXT.SYS.NOTIFYINDICATOR.SYSSETTING_SAVE_SUCCESS'),
+                "DisplaySuccess": 'TXT.SYS.NOTIFYINDICATOR.SYSSETTING_SAVE_SUCCESS',
                 "ResultTimeout": 2
             }
         );
