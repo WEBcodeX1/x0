@@ -278,7 +278,8 @@ sysObjTreeSimpleItem.prototype.init = function()
     const ItemDisplayID = this.TreeRootObj.ObjectID + "ItemDisplay";
 
     let TreeItemSelectedStyle = 'treeitem-selected';
-    if (Attributes.Selected !== undefined && Attributes.Selected === true) {
+    if (Attributes.Selected !== undefined && Attributes.Selected === true)
+    {
         TreeItemSelectedStyle += ' treeitem-selected-hilite';
         this.TreeRootObj.LastSelectedItem = this.SelectedIndicator;
     }
