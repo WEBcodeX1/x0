@@ -396,9 +396,9 @@ sysObjButton.prototype.callbackXMLRPCAsync = function()
         const IndicatorID = this.JSONConfig.Attributes.Notify.ID;
         if (IndicatorID !== undefined) {
             var Message = {
-                'msg-type': 'sys-indicator',
-                'notify-id': IndicatorID,
-                'notify-status': NotifyStatus
+                "msg-type": 'sys-indicator',
+                "notify-id": IndicatorID,
+                "notify-status": NotifyStatus
             };
             MsgHandler.processMsg(Message);
         }
