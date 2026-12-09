@@ -1,5 +1,4 @@
 FROM ubuntu:26.04
-MAINTAINER Claus Prüfer
 
 ARG DEBIAN_FRONTEND=noninteractive
 
@@ -30,6 +29,7 @@ CMD ["apache2ctl", "-D", "FOREGROUND"]
 
 EXPOSE 80
 
-LABEL org.opencontainers.image.source=https://github.com/WEBcodeX1/x0
-LABEL org.opencontainers.image.description="x0 docker container image - static variant"
+LABEL org.opencontainers.image.source=https://ghcr.io/webcodex1/x0-static:latest
+LABEL org.opencontainers.image.description="x0 Docker Container Image - Static Component"
+LABEL org.opencontainers.image.maintainer="Claus Prüfer"
 LABEL org.opencontainers.image.licenses=AGPL-3.0-or-later
