@@ -369,7 +369,7 @@ sysList.prototype.update = function()
 sysList.prototype.init = function()
 {
     const Attributes = this.JSONConfig.Attributes;
-    console.debug('::sysList init ObjectID:%s Attributes:%o', this.ObjectID, Attributes);
+    console.debug('::sysList init() ObjectID:%s Attributes:%o', this.ObjectID, Attributes);
 
     if (Attributes === undefined) {
         Attributes = new Object();
@@ -423,7 +423,13 @@ sysList.prototype.setupHeader = function()
         ColObj.ObjectID = this.ObjectID + ColumnID + 'HeaderCtr';
         ColObj.overrideDOMObjectID = true;
 
-        ColObj.DOMStyle = (ColItem.HeaderStyle !== undefined) ? ColItem.HeaderStyle : Attributes.HeaderStyle[ColumnID];
+        try {
+            ColObj.DOMStyle = (ColItem.HeaderStyle !== undefined) ? ColItem.HeaderStyle : Attributes.HeaderStyle[ColumnID];
+        }
+        catch(err)
+        {
+            console.warn('::sysList setupHeader() no header CSS for ColumnID:%s', ColumnID);
+        }
 
         if (ColItem.HeaderTextID !== undefined)
         {
