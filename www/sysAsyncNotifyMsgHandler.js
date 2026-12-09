@@ -89,25 +89,6 @@ sysAsyncNotifyMsgHandler.prototype.processMsg = function(Message)
 {
     console.debug('::processMsg Message:%o', Message);
 
-    //- incoming phone call
-    if (Message['msg-type'] == 'net-phone' && Message['phonenr-src'] !== undefined)
-    {
-        sysID = 'SYS__GLOBAL_MSG';
-
-        ActionNotifyDef = {
-            "ID": sysID,
-            "DisplayHeader": sysFactory.getText('TXT.SYS.INDICATOR.INCOMINGPHONECALL')
-        }
-
-        sysFactory.GlobalAsyncNotifyIndicator.addMsgItem(ActionNotifyDef);
-
-        const NotifyItem = sysFactory.GlobalAsyncNotifyIndicator.getMsgItemByName(sysID);
-
-        NotifyItem.setProcessStatus(0);
-        NotifyItem.setDisplayText(Message['phonenr-src']);
-        NotifyItem.updateDisplay();
-    }
-
     //- check for net messages
     if (Message['msg-type'] == 'net-message' && Message['txt-id'] !== undefined)
     {
@@ -115,14 +96,13 @@ sysAsyncNotifyMsgHandler.prototype.processMsg = function(Message)
 
         ActionNotifyDef = {
             "ID": sysID,
-            "DisplayHeader": sysFactory.getText('TXT.SYS.INDICATOR.NETEVENT')
+            "DisplaySuccess": "TXT.SYS.INDICATOR.NETEVENT"
         }
 
         sysFactory.GlobalAsyncNotifyIndicator.addMsgItem(ActionNotifyDef);
 
         const NotifyItem = sysFactory.GlobalAsyncNotifyIndicator.getMsgItemByName(sysID);
         NotifyItem.setProcessStatus(1);
-        NotifyItem.setDisplayText(sysFactory.getText(Message['txt-id']));
         NotifyItem.updateDisplay();
     }
 
@@ -141,17 +121,18 @@ sysAsyncNotifyMsgHandler.prototype.processMsg = function(Message)
         {
             const DstObject = sysFactory.getObjectByID(DstObjectID);
             console.debug('::processMsg DstObj:%o', DstObject);
-            DstObject.RuntimeSetDataFunc(Payload);
+            DstObject.setObjectData(Payload);
         }
 
         ActionNotifyDef = {
             "ID": sysID,
-            "DisplayHeader": sysFactory.getText('TXT.SYS.INDICATOR.NETEVENT')
+            "DisplaySuccess": "TXT.SYS.INDICATOR.NETEVENT"
         }
 
         sysFactory.GlobalAsyncNotifyIndicator.addMsgItem(ActionNotifyDef);
         const NotifyItem = sysFactory.GlobalAsyncNotifyIndicator.getMsgItemByName(sysID);
-        NotifyItem.setProcessStatus(1);
+        NotifyItem.setProcessStatus(0);
+        NotifyItem.updateDisplay();
     }
 
     if (Message['msg-type'] == 'sys-indicator')
