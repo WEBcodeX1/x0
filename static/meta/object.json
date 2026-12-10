@@ -559,8 +559,7 @@
 			"Text": [
 				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-edit" },
 				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" },
-				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" },
-				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH3", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" }
+				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" }
 			]
 		}
 	},
