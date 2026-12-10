@@ -705,12 +705,6 @@
         "value_de": "Während der zweite Tab die Darstellung verschachtelter <i>Combined Objects</i> anhand von Flugdaten in einem <b>List</b>-Systemobjekt demonstriert, zeigt der dritte Tab ein <b>editierbares</b> <b>List</b>-Objekt für die Datenbearbeitung in Echtzeit.",
         "value_en": "The second tab demonstrates how nested <i>combined objects</i> can be rendered inside a <b>List</b> system object using flight data, while the third tab showcases a fully <b>editable</b> <b>List</b> for dynamic data manipulation."
     },
-    "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH3": {
-        "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH3",
-        "group": "infobox-text",
-        "value_de": "Ein Blick in die Datei <b>userObjExampleWizard.js</b> (passend zum Beispiel <i>Step-Controlled Progress</i>) zeigt, wie sauber sich die programmatische Umsetzung des Wizards inklusive Schrittsteuerung, Formularvalidierung und dynamischer Button-Aktivierung gestaltet. Die übrigen <b>List</b>-Beispiele sind rein deklarativ aufgebaut – hier lohnt sich ein Blick auf deren Konfiguration in der <b>object.json</b>-Datei.",
-        "value_en": "You should take a look inside <b>userObjExampleWizard.js</b>, reflecting the <i>Step-Controlled Progress</i> example, to see how simple a programmatic wizard implementation—including step control, form validation, and dynamic button activation—is. The other <b>List</b> examples are declarative only; it is worth a look at how they are configured inside <b>object.json</b>."
-    },
     "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START",
         "group": "infobox-text",
@@ -1038,8 +1032,8 @@
     "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Teste die Sprachumschaltung, indem du im untenstehenden Dropdown-Menü eine Option auswählst und anschließend auf die Schaltfläche <b>Sprache festlegen</b> klickst.",
-        "value_en": "Try switching the language by selecting an option from the dropdown below and then clicking the <b>Set language</b> button."
+        "value_de": "Um die Sprache zu wechseln, im untenstehenden Dropdown-Menü eine Option auswählen und anschließend auf die Schaltfläche <b>Sprache umstellen</b> klicken.",
+        "value_en": "To switch the language, select an option from the dropdown menu below and click the <b>Set language</b> button."
     },
     "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START": {
         "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START",
