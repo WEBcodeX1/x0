@@ -1044,8 +1044,8 @@
     "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Das <b>x0-drag-and-drop</b> Feature wurde bereits vorbereitet, jedoch wurde die strategische Entscheidung getroffen, die Implementierung zurückzustellen, bis der <b>x0-generic-data-abstraction-layer</b> in <b>x0</b> Version 1.2 fertiggestellt ist.",
-        "value_en": "The <b>x0-drag-and-drop</b> feature has already been prepared, but a strategic decision was made to defer its implementation until the <b>x0-generic-data-abstraction-layer</b> has been completed in <b>x0</b> version 1.2."
+        "value_de": "Das <b>x0-feature</b> <b>drag-and-drop</b> wurde bereits vorbereitet; aus strategischen Gründen wurde dessen Implementierung jedoch zurückgestellt, voraussichtluch wird das feature in <b>x0-version 1.2</b> zur Verfügung stehen.",
+        "value_en": "The <b>x0-feature</b> <b>drag-and-drop</b> has already been prepared, but a strategic decision was made to defer its implementation until the <b>x0-generic-data-abstraction-layer</b> is completed in <b>x0-version 1.2</b>."
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.THEME": {
         "id": "TXT.SYSTEMSETTINGS.SYSTEM.THEME",
