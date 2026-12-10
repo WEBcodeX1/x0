@@ -442,8 +442,7 @@
 			"Text": [
 				{ "ID": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-star" },
 				{ "ID": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
-				{ "ID": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
-				{ "ID": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH3", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
+				{ "ID": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
 			]
 		}
 	},
