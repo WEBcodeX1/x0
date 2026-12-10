@@ -696,14 +696,14 @@
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Diese interaktiven Beispiele (Menüpunkt Basic/Examples) zeigen ausschließlich <b>Basisbeispiele</b> von UI-Komponenten in Aktion; <b>erweiterte Beispiele</b> folgen in den weiteren Unterkapiteln des Menüs. Der erste Tab <b>Progress/Sliders</b> veranschaulicht sowohl <i>zeitgesteuerte</i> als auch <i>schrittgesteuerte</i> <b>Fortschrittsbalken</b>.",
-        "value_en": "These interactive examples inside the Basic/Examples menu-point showcase only <b>basic examples</b> of ready-to-use UI components in action—more <b>enhanced examples</b> are covered in the following menu sub-chapters. In the first <b>Progress/Sliders</b> tab, you'll find both <i>timer-based</i> and <i>step-controlled</i> <b>progress bars</b>."
+        "value_de": "Dieser Bereich (Menüpunkt „Basic/Examples“) zeigt die visuelle Darstellung grundlegender UI-Komponenten – erweiterte Anwendungsbeispiele folgen in den weiteren Menüabschnitten. Der erste Tab „Progress/Sliders“ repräsentiert eine sowohl zeitgesteuerte als auch schrittgesteuerte Fortschrittsvisualisierung.",
+        "value_en": "These interactive demonstrations under the “Basic/Examples” menu item showcase basic examples of ready-to-use UI components in action—more advanced examples are covered in the subsequent menu sections. The first “Progress/Sliders“ tab features both timer-based and step-controlled progress bars."
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Während der zweite Tab die Darstellung verschachtelter <i>Combined Objects</i> anhand von Flugdaten in einem <b>List</b>-Systemobjekt demonstriert, zeigt der dritte Tab ein <b>editierbares</b> <b>List</b>-Objekt für die Datenbearbeitung in Echtzeit.",
-        "value_en": "The second tab demonstrates how nested <i>combined objects</i> can be rendered inside a <b>List</b> system object using flight data, while the third tab showcases a fully <b>editable</b> <b>List</b> for dynamic data manipulation."
+        "value_de": "Während der zweite Tab, „Kombinierte Objekte“, anhand von Beispielflugdaten zeigt, wie verschachtelte, kombinierte Objekte in einem <b>x0-object</b> vom Typ <b>List</b> dargestellt werden, stellt der dritte Tab, „Editierbare Liste“, ein vollständig zur Laufzeit editierbares <b>x0-object</b> vom Typ <b>List</b> dar.",
+        "value_en": "The second tab, “Combined Objects”, illustrates how combined, nested objects are rendered inside a <b>List</b> <b>x0-object</b> type using sample flight data, while the third tab, “Editable List”, presents a fully editable List for runtime data manipulation."
     },
     "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START",
