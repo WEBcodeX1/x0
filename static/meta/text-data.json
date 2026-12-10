@@ -666,26 +666,26 @@
     "TXT.INTRODUCTION.INFOPARAGRAPH.START": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.START",
         "group": "infobox-text",
-        "value_de": "Willkommen Freunde",
-        "value_en": "Welcome friends"
+        "value_de": "Willkommen",
+        "value_en": "Welcome"
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Die folgende Demonstration zeigt, wozu das <b>x0-framework</b> in der Lage ist. Auf diesem einführenden <b>x0-screen</b> siehst du, wie einfach es ist, grundlegende <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b> und <b>Div</b>) in Kombination mit dem <b>x0-skeleton</b>-Positionierungssystem zu verwenden, um zwei einfache <i>Bootstrap 5.3</i>-Container und <i>Font Awesome</i>-Icons nebeneinander darzustellen.",
-        "value_en": "The following demonstration will show what the <b>x0-framework</b> is capable of. On this introductory <b>x0-screen</b>, you'll see how easy it is to use basic <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b>, and <b>Div</b>) in combination with the <b>x0-skeleton</b> positioning system to set up two simple <i>Bootstrap 5.3</i> containers and combine <i>Font Awesome</i> icons side-by-side."
+        "value_de": "Willkommen in der offiziellen Referenzanwendung des <b>x0-frameworks</b>, die dessen zentrale Leistungsmerkmale detailliert veranschaulicht. Dieser einführende <b>x0-screen</b> zeigt, wie grundlegende <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b> und <b>DivUnique</b>) durch das zugrunde liegende <b>x0-skeleton</b>-Layoutsystem visuell dargestellt werden – veranschaulicht durch zwei schlichte, nebeneinander platzierte <i>Bootstrap 5.3</i>-Container und <i>Font Awesome</i>-Icons.",
+        "value_en": "Welcome to the official demonstration application for the <b>x0-framework</b>, designed to showcase its core capabilities. This introductory <b>x0-screen</b> presents the rendered output of fundamental <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b>, and <b>DivUnique</b>) powered by the underlying <b>x0-skeleton</b> layout system, displaying two simple <i>Bootstrap 5.3</i> CSS-styled containers featuring <i>Font Awesome</i> icons side-by-side."
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Die Nutzung deiner eigenen, programmatischen <b>x0-system-objects</b> (JavaScript-Klassen) entfaltet erst das <b>volle Potenzial</b> des <b>x0-systems</b>. Aufbauend auf einem sauberen, strikten OOP-Modell (System-Basisklassen und Vererbung) eröffnet das <b>x0-system</b> eine neue Dimension der dynamischen Echtzeit-Objekterstellung, -Kombination und -Interaktion – ganz ohne Kontakt zum Backend.",
-        "value_en": "Using your own custom, programmatic <b>x0-system-objects</b> (JavaScript classes) is what truly unlocks the <b>full potential</b> of the <b>x0-system</b>. Built on a clean, strict OOP model (system base classes and inheritance), the <b>x0-system</b> opens up a new dimension of dynamic, real-time object creation, combination, and interaction—without contacting the backend at all."
+        "value_de": "Durch die Implementierung eigener, programmatischer <b>x0-system-objects</b> (JavaScript-Klassen) kann das volle Potenzial des x0-systems erst ausgeschöpft werden. Dank der konsequent objektorientierten Architektur auf Basis hochoptimierter Vererbung (System-Basisklassen) ermöglicht das x0-system die dynamische Erstellung, Verknüpfung und Interaktion von Objekten zur Laufzeit – ganz ohne Serverkommunikation.",
+        "value_en": "Implementing custom programmatic <b>x0-system-objects</b> (JavaScript classes) unlocks the full potential of the <b>x0-system</b>. Built on a strict object-oriented architecture utilizing system base classes and inheritance, the <b>x0-system<b> enables dynamic, real-time object instantiation, composition, and interaction entirely on the client side—with zero backend overhead."
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH3": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Dank des <b>100 % generischen OOP-Modells</b> spart dir die systeminterne, rekursive Datenabstraktion – sowohl beim Auslesen von Objekt-Metadaten als auch beim Erstellen komplexer, verschachtelter Objektinstanzen – <b>enorm viel</b> Zeit bei der übergreifenden Service-Modellierung (SOA). Jedes deiner klassenbasierten Objekte lässt sich zur Laufzeit instanziieren, was Echtzeit-Object-Cloning inklusive aller rekursiven Objektdaten ermöglicht.",
-        "value_en": "Thanks to its <b>100% generic OOP model</b>, recursive data abstraction for retrieving data from objects—or setting complex, dependent, multi-dimensional data in JSON format—will save you <b>a lot</b> of time in application service modeling (SOA). Even better, any of your class-based objects can be instantiated at runtime, and their runtime data can be recursively copied for object cloning or targeted data mix-ins."
+        "value_de": "Dank des <b>100 % generischen OOP-Modells</b> abstrahiert die zugrunde liegende rekursive Datenarchitektur sowohl das Auslesen von Metadaten der UI-Komponenten als auch die Instanziierung komplexer, mehrdimensionaler Objektstrukturen. Darüber hinaus lässt sich jede UI-Komponente zur Laufzeit dynamisch instanziieren, wobei ihre aktuellen Metadaten rekursiv dupliziert (Object-Cloning) oder selektiv auf Ebene einzelner Teilbaumdaten modifiziert werden können.",
+        "value_en": "Enabled by its <b>100% generic OOP model</b>, the underlying recursive data architecture abstracts both the extraction of UI component metadata and the instantiation of complex, multi-dimensional object structures. Furthermore, any UI component can be dynamically instantiated at runtime, allowing its current metadata to be recursively duplicated (object cloning) or selectively modified at the level of individual subtree data."
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START",
@@ -1050,14 +1050,8 @@
     "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Der Bereich „System Settings“ dient lediglich als virtuelles Beispiel (hier werden keine echten Systemeinstellungen verwaltet), um zu demonstrieren, wie sich benutzerdefinierte <b>x0-classes</b> programmatisch erstellen lassen, die als Container fungieren. Wirf einen genaueren Blick in die Dateien <b>sysObjSystemSettingsContainer.js</b> und <b>sysObjSystemSettingsContainerGrid.js</b>, um nachzuvollziehen, wie diese Einstellungen implementiert sind, und sieh dir auch die Datei <b>object.json</b> für die deklarative Konfiguration an.",
-        "value_en": "The „System Settings“ section is a virtual example only (no actual system settings are managed here) designed to demonstrate how to programmatically build custom <b>x0-classes</b> that act as containers. Take a closer look at <b>sysObjSystemSettingsContainer.js</b> and <b>sysObjSystemSettingsContainerGrid.js</b> to see how these settings are implemented, and also check <b>object.json</b> for the declarative configuration."
-    },
-    "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH2": {
-        "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH2",
-        "group": "infobox-text",
-        "value_de": "Um erweiterte <b>x0-rendering</b>-Funktionen zu demonstrieren, wirf einen genaueren Blick auf die Messaging Server Settings unter dem Tab <b>System Settings</b>: Diese werden automatisch rekursiv aktiviert oder deaktiviert, sobald das Kontrollkästchen <b>System Settings</b> unter der Messaging Server Component umgeschaltet wird. Beachte außerdem, dass der Tab <b>Default Settings</b> das Laufzeit-View-Switching-Feature von <b>x0-grid</b> demonstriert, mit dem du zwischen einem 3-spaltigen und einem 6-spaltigen Layout wechseln kannst, ohne Formulareingabedaten zu verlieren.",
-        "value_en": "To demonstrate advanced <b>x0-rendering</b> capabilities, take a closer look at the Messaging Server Settings under the <b>System Settings</b> tab, which are automatically enabled or disabled recursively when the <b>System Settings</b> checkbox under the Messaging Server Component is toggled. Also note that the <b>Default Settings</b> tab demonstrates the <b>x0-grid</b> runtime view-switching feature, allowing you to switch between a 3-column and a 6-column layout without losing form input data."
+        "value_de": "Der Bereich „System Settings“ simuliert eine Konfigurationsoberfläche, um zu demonstrieren, wie eigene, programmatisch umgesetzte <b>x0-classes</b> dynamische (zur Laufzeit anpassbare) Objekte darstellen. Es handelt sich hierbei nur um eine virtuelle Demonstration – es werden keine echten Systemeinstellungen verwaltet oder gespeichert.",
+        "value_en": "The “System Settings” section simulates an application configuration interface to demonstrate how custom, programmatically built <b>x0-classes</b> can produce dynamic (runtime-modifiable) user interfaces. Because this is a virtual demonstration only, no actual system settings are managed or persisted here."
     },
     "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START",
