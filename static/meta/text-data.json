@@ -696,8 +696,8 @@
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Dieser Bereich (Menüpunkt „Basic/Examples“) zeigt die visuelle Darstellung grundlegender UI-Komponenten – erweiterte Anwendungsbeispiele folgen in den weiteren Menüabschnitten. Der erste Tab „Progress/Sliders“ repräsentiert eine sowohl zeitgesteuerte als auch schrittgesteuerte Fortschrittsvisualisierung.",
-        "value_en": "These interactive demonstrations under the “Basic/Examples” menu item showcase basic examples of ready-to-use UI components in action—more advanced examples are covered in the subsequent menu sections. The first “Progress/Sliders“ tab features both timer-based and step-controlled progress bars."
+        "value_de": "Dieser Bereich (Menüpunkt „Basic/Examples“) repräsentiert die visuelle Darstellung grundlegender UI-Komponenten – erweiterte Anwendungsbeispiele folgen in den weiteren Menüabschnitten. Der erste Tab „Progress/Sliders“ repräsentiert eine sowohl zeitgesteuerte als auch schrittgesteuerte Fortschrittsvisualisierung.",
+        "value_en": "This “Basic/Examples” section demonstrates basic examples of ready-to-use UI components in action—more advanced examples are covered in the subsequent menu sections. The first “Progress/Sliders“ tab features both timer-based and step-controlled progress bars."
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2",
