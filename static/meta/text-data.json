@@ -7,7 +7,7 @@
         "id": "TXT.SYS.NOTIFYINDICATOR.PROCESS_DATA",
         "group": "notify-indicator",
         "value_de": "Daten werden verarbeitet.",
-        "value_en": "Data is currently processed."
+        "value_en": "Processing data."
     },
     "TXT.SYS.NOTIFYINDICATOR.TITLE_CLOSE": {
         "id": "TXT.SYS.NOTIFYINDICATOR.TITLE_CLOSE",
@@ -19,19 +19,19 @@
         "id": "TXT.SYS.NOTIFYINDICATOR.SUCCESS",
         "group": "notify-indicator",
         "value_de": "Daten wurden erfolgreich prozessiert.",
-        "value_en": "Data has been processed successfuly."
+        "value_en": "Data has been processed successfully."
     },
     "TXT.SYS.NOTIFYINDICATOR.ERROR": {
         "id": "TXT.SYS.NOTIFYINDICATOR.ERROR",
         "group": "notify-indicator",
         "value_de": "Fehler bei der Datenprozessierung.",
-        "value_en": "An error occured while processing the data."
+        "value_en": "An error occurred while processing the data."
     },
     "TXT.SYS.NOTIFYINDICATOR.SYSTEMERROR": {
         "id": "TXT.SYS.NOTIFYINDICATOR.SYSTEMERROR",
         "group": "notify-indicator",
         "value_de": "Ein Systemfehler ist aufgetreten.",
-        "value_en": "A system error has occured."
+        "value_en": "A system error has occurred."
     },
     "TXT.SYS.NOTIFYINDICATOR.SYSSETTING_SAVE_SUCCESS": {
         "id": "TXT.SYS.NOTIFYINDICATOR.SYSSETTING_SAVE_SUCCESS",
@@ -892,7 +892,7 @@
         "value_en": "Human Resources"
     },
     "TXT.EXAMPLES.COPYPASTE.PULLDOWN_OPT.TEAM_ACCOUNTING": {
-        "id": "TXT.EXAMPLES.COPYPASTE.PULLDOWN_OPT.TEAM_HUMAN_RESSOURCES",
+        "id": "TXT.EXAMPLES.COPYPASTE.PULLDOWN_OPT.TEAM_ACCOUNTING",
         "group": "pulldown-option",
         "value_de": "Buchhaltung",
         "value_en": "Accounting"
@@ -1292,7 +1292,7 @@
         "id": "TXT.SYSTEMSETTINGS.TIMEOUT.AI_TIPS",
         "group": "sys-setting",
         "value_de": "KI Tipps",
-        "value_en": "AI Tipps"
+        "value_en": "AI Tips"
     },
     "TXT.BUTTON.SYSTEMSETTINGS.SAVE_SETTINGS": {
         "id": "TXT.BUTTON.SYSTEMSETTINGS.SAVE_SETTINGS",
@@ -1850,7 +1850,7 @@
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.DISABLED",
         "group": "form-label",
         "value_de": "Schwerbehindert",
-        "value_en": "Severly Disabled"
+        "value_en": "Severely Disabled"
     },
     "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE": {
         "id": "TXT.EXAMPLES.OVERLAY.DISABLED.FALSE",
@@ -2231,7 +2231,7 @@
         "value_en": "Secondary Employment"
     },
     "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.NONE": {
-        "id": "TXT.EXAMPLES.OVERLAY.OCCUPATION_SECONDARY",
+        "id": "TXT.EXAMPLES.OVERLAY.SCHOOL_DEGREE.NONE",
         "group": "pulldown-option",
         "value_de": "Kein Schulabschluss",
         "value_en": "No School Leaving Qualification"
@@ -2509,7 +2509,7 @@
     "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT",
         "group": "paragraph-text",
-        "value_de": "<b>Erklärung der beschäftigten Person:</b> ich versichere, dass die vorstehende Angaben der Wahrheit entsprechen. Ich verpflichte mich, meinem Arbeitgeber alle Änderungen, insbesondere in Bezug auf weitere Beschäftigungen (in Bezug auf Art, Dauer und Entgelt) unverzüglich mitzuteilen.",
+        "value_de": "<b>Erklärung der beschäftigten Person:</b> ich versichere, dass die vorstehenden Angaben der Wahrheit entsprechen. Ich verpflichte mich, meinem Arbeitgeber alle Änderungen, insbesondere in Bezug auf weitere Beschäftigungen (in Bezug auf Art, Dauer und Entgelt) unverzüglich mitzuteilen.",
         "value_en": "<b>Declaration of the Employee:</b> I confirm that the information provided above is true and accurate. I agree to notify my employer immediately of any changes, particularly regarding additional employment (including type, duration, and compensation)."
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_PAYMENT_HEADER": {
