@@ -61,7 +61,7 @@
         "id": "TXT.SYS.CONTEXTMENU.MENUENTRY.SET_DATA",
         "group": "context-menu-entry",
         "value_de": "Daten einfügen",
-        "value_en": "Set data"
+        "value_en": "Paste data"
     },
     "TXT.SYS.CONTEXTMENU.MENUENTRY.APPEND_DATA": {
         "id": "TXT.SYS.CONTEXTMENU.MENUENTRY.APPEND_DATA",
@@ -1032,8 +1032,8 @@
     "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Eines der beeindruckendsten <b>x0-features</b> ist die Sprachumschaltung in Echtzeit (Mehrsprachigkeit). Beim Wechsel der Sprache werden alle Anwendungsobjekte, die lokalisierte Texte enthalten, automatisch mit den entsprechenden Übersetzungen aktualisiert. Derzeit werden Englisch und Deutsch unterstützt, das System lässt sich mit moderatem Aufwand um weitere Sprachen erweitern.",
-        "value_en": "One of the most impressive <b>x0-feature</b> is that language (multi-language) is switchable in real-time, when the language is getting switched, the whole applications objects holding multi-language texts will be updated with the corresponding language texts. Currently english and german languages are supported, but also with moderate effort, this is extendable to additional languages."
+        "value_de": "Ein besonders bemerkenswertes <b>x0-feature</b> ist die Sprachumschaltung in Echtzeit, mit der sich die gesamte Anzeigesprache der Anwendung im laufenden Betrieb und ohne Neuladen der Seite wechseln lässt. Sobald eine neue Sprache ausgewählt wird, aktualisieren sich alle Anwendungsobjekte, die lokalisierte Texte enthalten, automatisch mit den entsprechenden Übersetzungen. Derzeit werden Englisch und Deutsch unterstützt, während das Hinzufügen weiterer Sprachen kleinere programmatische Anpassungen an der Core-Implementierung erfordert.",
+        "value_en": "A particularly notable <b>x0-feature</b> is real-time language switching, which lets users change the entire application's display language on the fly without reloading the page. As soon as a new language is selected, all application objects containing localized text automatically re-render with the corresponding translations. English and German are currently supported, while adding additional languages requires minor programmatic adjustments to the core implementation."
     },
     "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2",
