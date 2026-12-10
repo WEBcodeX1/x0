@@ -12,7 +12,7 @@
     "TXT.SYS.NOTIFYINDICATOR.TITLE_CLOSE": {
         "id": "TXT.SYS.NOTIFYINDICATOR.TITLE_CLOSE",
         "group": "notify-indicator",
-        "value_de": "Mitteilung schliessen.",
+        "value_de": "Mitteilung schließen.",
         "value_en": "Close."
     },
     "TXT.SYS.NOTIFYINDICATOR.SUCCESS": {
@@ -60,7 +60,7 @@
     "TXT.SYS.CONTEXTMENU.MENUENTRY.SET_DATA": {
         "id": "TXT.SYS.CONTEXTMENU.MENUENTRY.SET_DATA",
         "group": "context-menu-entry",
-        "value_de": "Daten setzen",
+        "value_de": "Daten einfügen",
         "value_en": "Set data"
     },
     "TXT.SYS.CONTEXTMENU.MENUENTRY.APPEND_DATA": {
@@ -106,10 +106,10 @@
         "value_en": "Save entry"
     },
     "TXT.SYS.BUTTON.LANGUAGE_SWITCH": {
-        "id": "TXT.SYS.LANGUAGE-SWITCH-BUTTON",
+        "id": "TXT.SYS.BUTTON.LANGUAGE_SWITCH",
         "group": "button",
         "value_de": "Sprache umstellen",
-        "value_en": "Set language"
+        "value_en": "Apply language"
     },
     "TXT.SYS.BUTTON.ADD": {
         "id": "TXT.SYS.BUTTON.ADD",
@@ -186,7 +186,7 @@
     "TXT.SYS.IMAGESELECTOR.HEADER": {
         "id": "TXT.SYS.IMAGESELECTOR.HEADER",
         "group": "sys-header",
-        "value_de": "Bild Selektor",
+        "value_de": "Bild-Selektor",
         "value_en": "Image Selector"
     },
     "TXT.SYS.IMAGESELECTOR.IMAGE.ID": {
@@ -859,7 +859,7 @@
         "id": "TXT.EXAMPLES.COPYPASTE.LABEL.WORKER_SURENAME",
         "group": "form-label",
         "value_de": "Mitarbeiter Nachname",
-        "value_en": "Worker Surename"
+        "value_en": "Worker Surname"
     },
     "TXT.EXAMPLES.COPYPASTE.LABEL.WORKER_TEAM_GROUP": {
         "id": "TXT.EXAMPLES.COPYPASTE.LABEL.WORKER_TEAM_GROUP",
@@ -889,7 +889,7 @@
         "id": "TXT.EXAMPLES.COPYPASTE.PULLDOWN_OPT.TEAM_HUMAN_RESSOURCES",
         "group": "pulldown-option",
         "value_de": "Personalwesen",
-        "value_en": "Human Ressources"
+        "value_en": "Human Resources"
     },
     "TXT.EXAMPLES.COPYPASTE.PULLDOWN_OPT.TEAM_ACCOUNTING": {
         "id": "TXT.EXAMPLES.COPYPASTE.PULLDOWN_OPT.TEAM_HUMAN_RESSOURCES",
@@ -949,7 +949,7 @@
         "id": "TXT.TABLE.EXAMPLES_COPYPASTE.DSTLIST.HEADER.WORKER_SURENAME",
         "group": "table-header",
         "value_de": "Vorname",
-        "value_en": "Surename"
+        "value_en": "Surname"
     },
     "TXT.TABLE.EXAMPLES_COPYPASTE.DSTLIST.HEADER.TEAM_GROUP": {
         "id": "TXT.TABLE.EXAMPLES_COPYPASTE.DSTLIST.HEADER.TEAM_GROUP",
@@ -1002,13 +1002,13 @@
     "TXT.TABCONTAINER.SETTINGS.VIDEO": {
         "id": "TXT.TABCONTAINER.SETTINGS.VIDEO",
         "group": "tab",
-        "value_de": "Video Einstellungen",
+        "value_de": "Video-Einstellungen",
         "value_en": "Video Settings"
     },
     "TXT.TABCONTAINER.SETTINGS.DEFAULT": {
         "id": "TXT.TABCONTAINER.SETTINGS.DEFAULT",
         "group": "tab",
-        "value_de": "Default Einstellungen",
+        "value_de": "Default-Einstellungen",
         "value_en": "Default Settings"
     },
     "TXT.HEADER.SETTINGS_LANGUAGE": {
@@ -1104,13 +1104,13 @@
     "TXT.SYSTEMSETTINGS.SYSTEM.PULLDOWN_OPT.THEME.DARK": {
         "id": "TXT.SYSTEMSETTINGS.SYSTEM.PULLDOWN_OPT.THEME.DARK",
         "group": "pulldown-option",
-        "value_de": "Dunkle Theme",
+        "value_de": "Dunkles Layout",
         "value_en": "Dark Theme"
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.PULLDOWN_OPT.THEME.LIGHT": {
         "id": "TXT.SYSTEMSETTINGS.SYSTEM.PULLDOWN_OPT.THEME.LIGHT",
         "group": "pulldown-option",
-        "value_de": "Helle Theme",
+        "value_de": "Helles Layout",
         "value_en": "Light Theme"
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.MESSAGE_SERVER_COMPONENT": {
@@ -1164,7 +1164,7 @@
     "TXT.SYSTEMSETTINGS.VIDEOSETTINGS.BASIC.SUBSECTION_HEADER": {
         "id": "TXT.SYSTEMSETTINGS.VIDEOSETTINGS.BASIC.SUBSECTION_HEADER",
         "group": "card-header",
-        "value_de": "Basis Video Einstellungen",
+        "value_de": "Basis Video-Einstellungen",
         "value_en": "Basic Video Settings"
     },
     "TXT.SYSTEMSETTINGS.VIDEO.BRIGHTNESS": {
@@ -1291,8 +1291,8 @@
     "TXT.SYSTEMSETTINGS.TIMEOUT.AI_TIPS": {
         "id": "TXT.SYSTEMSETTINGS.TIMEOUT.AI_TIPS",
         "group": "sys-setting",
-        "value_de": "KI Tips",
-        "value_en": "AI Tips"
+        "value_de": "KI Tipps",
+        "value_en": "AI Tipps"
     },
     "TXT.BUTTON.SYSTEMSETTINGS.SAVE_SETTINGS": {
         "id": "TXT.BUTTON.SYSTEMSETTINGS.SAVE_SETTINGS",
@@ -1352,7 +1352,7 @@
         "id": "TXT.FORMFIELD.EXAMPLE_WIZARD.PERSON.SURENAME",
         "group": "form-label",
         "value_de": "Nachname",
-        "value_en": "Surename"
+        "value_en": "Surname"
     },
     "TXT.FORMFIELD.EXAMPLE_WIZARD.PERSON.EMAIL": {
         "id": "TXT.FORMFIELD.EXAMPLE_WIZARD.PERSON.EMAIL",
@@ -2144,7 +2144,7 @@
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_AMMOUNT",
         "group": "form-label",
         "value_de": "Betrag (€)",
-        "value_en": "Ammount (€)"
+        "value_en": "Amount (€)"
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_SINCE_DATE": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_SINCE_DATE",
@@ -2354,7 +2354,7 @@
         "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.PAYMENT_AMMOUNT",
         "group": "table-header",
         "value_de": "Betrag (€)",
-        "value_en": "Ammount (€)"
+        "value_en": "Amount (€)"
     },
     "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.HOURLY_WAGE": {
         "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.HOURLY_WAGE",
@@ -2384,7 +2384,7 @@
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_AMMOUNT",
         "group": "form-label",
         "value_de": "Betrag (€)",
-        "value_en": "Ammount (€)"
+        "value_en": "Amount (€)"
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_HOURLY_WAGE": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.PAYMENT_HOURLY_WAGE",
@@ -2407,13 +2407,13 @@
     "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_NAME": {
         "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_NAME",
         "group": "table-header",
-        "value_de": "Kind Name",
+        "value_de": "Name des Kindes",
         "value_en": "Child Name"
     },
     "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_FIRSTNAME": {
         "id": "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_FIRSTNAME",
         "group": "table-header",
-        "value_de": "Kind Vorname",
+        "value_de": "Vorname des Kindes",
         "value_en": "Child Firstname"
     },
     "TXT.EXAMPLES.OVERLAY.PAYMENT_TABLE.HEADER.CHILD_BIRTHDATE": {
@@ -2425,19 +2425,19 @@
     "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_NAME": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_NAME",
         "group": "form-label",
-        "value_de": "Kind Nachname",
-        "value_en": "Child Surename"
+        "value_de": "Nachname des Kindes",
+        "value_en": "Child Surname"
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_FIRSTNAME": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_FIRSTNAME",
         "group": "form-label",
-        "value_de": "Kind Vorname",
+        "value_de": "Vorname des Kindes",
         "value_en": "Child Firstname"
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_BIRTHDATE": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.CHILD_BIRTHDATE",
         "group": "form-label",
-        "value_de": "Kind Geburtsdatum",
+        "value_de": "Geburtsdatum des Kindes",
         "value_en": "Child Birthdate"
     },
     "TXT.BUTTON.EXAMPLE.OVERLAY.CHILD_ADD": {
@@ -2510,7 +2510,7 @@
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT",
         "group": "paragraph-text",
         "value_de": "<b>Erklärung der beschäftigten Person:</b> ich versichere, dass die vorstehende Angaben der Wahrheit entsprechen. Ich verpflichte mich, meinem Arbeitgeber alle Änderungen, insbesondere in Bezug auf weitere Beschäftigungen (in Bezug auf Art, Dauer und Entgelt) unverzüglich mitzuteilen.",
-        "value_en": "<b>Declaration of the employee:</b> I assure that ..."
+        "value_en": "<b>Declaration of the Employee:</b> I confirm that the information provided above is true and accurate. I agree to notify my employer immediately of any changes, particularly regarding additional employment (including type, duration, and compensation)."
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_PAYMENT_HEADER": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_PAYMENT_HEADER",
@@ -2593,7 +2593,7 @@
     "TXT.NOTIFYMSG.SAVE_WORKER_DATA": {
         "id": "TXT.NOTIFYMSG.SAVE_WORKER_DATA",
         "group": "notify-indicator",
-        "value_de": "Personalfragebogen wird gespeichert ...",
-        "value_en": "Personnel Questionnaire is going to be saved ..."
+        "value_de": "Personalfragebogen wird gespeichert",
+        "value_en": "Saving personnel questionnaire"
     }
 }
