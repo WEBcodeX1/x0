@@ -33,16 +33,20 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
     const SrcObjects = Attributes.SrcDataObjects;
     console.debug('::sysSourceObjectHandler processSourceObjects() SrcObjects:%o', SrcObjects);
 
-    var ObjectResultData = new Object();
+    let ObjectResultData = new Object();
 
     if (Array.isArray(SrcObjects) == true)
     {
         for (const ObjectID of SrcObjects)
         {
             const ObjectRef = sysFactory.getObjectByID(ObjectID);
-            let ObjectRuntimeData = sysConvertSysData2KeyValue(ObjectRef.getObjectData());
-            console.debug('::sysSourceObjectHandler processSourceObjects() ObjectRuntimeData:%o', ObjectRuntimeData);
-            ObjectResultData[ObjectID] = ObjectRuntimeData;
+            const ObjectAttributes = ObjectRef.JSONConfig.Attributes;
+            const ObjectSrcDataFormat = ObjectAttributes.SrcDataFormat;
+
+            const RawObjectData = ObjectRef.getObjectData();
+            const KeyValueObjectData = sysConvertSysData2KeyValue(RawObjectData);
+            console.debug('::sysSourceObjectHandler ObjAttributes:%o RawData:%o KeyValueData RuntimeData:%o', ObjectAttributes, RawObjectData, KeyValueObjectData);
+            ObjectResultData[ObjectID] = (ObjectSrcDataFormat !== undefined) ? KeyValueObjectData : RawObjectData;
         }
     }
     else {
@@ -71,7 +75,7 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
                         break;
 
                     case "GlobalObject":
-                        var SrcObject = ScreenObj.HierarchyRootObject.getObjectByID(SrcObjectID);
+                        const SrcObject = ScreenObj.HierarchyRootObject.getObjectByID(SrcObjectID);
                         ObjectResultData[SrcObjectID] = SrcObject.getObjectData();
                         break;
 
@@ -81,6 +85,11 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
 
                     case "GlobalVar":
                         ObjectResultData[SrcObjectID] = sysFactory.getGlobalVar(SrcObjectID)
+                        break;
+
+                    case "HierarchyRootObject":
+                        const HierarchyRootObject = ScreenObj.HierarchyRootObject;
+                        ObjectResultData[SrcObjectID] = sysConvertSysData2KeyValue(RawObjectData);
                         break;
                 }
             }
