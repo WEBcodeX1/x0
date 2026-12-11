@@ -281,9 +281,19 @@ userObjExampleWizard.prototype.init = function()
             "SysObject": new sysObjButton(),
             "JSONAttributes": {
                 "Disabled": true,
-                "TextID": "TXT.BUTTON.EXAMPLE.WIZARD.SUBMIT_FINALLY",
+                "TextID": "TXT.BUTTON.EXAMPLE.WIZARD.SUBMIT_DATA",
                 "Style": "btn btn-primary btn-lg w-100 mt-2 mb-2",
-                "IconStylePost": "fa-solid fa-check"
+                "IconStylePost": "fa-solid fa-check",
+                "OnClick": "/python/SaveWizardData.py",
+                "RequestMethod": "POST",
+                "SrcDataObjects": [
+                    "ExamplesBasicWizardTab1Formlist",
+                    "ExamplesBasicWizardTab2Formlist"
+                ],
+                "Notify": {
+                    "ID": "SaveExampleWizardData",
+                    "DisplaySuccess": "TXT.NOTIFYMSG.SAVE_WIZARD_DATA"
+                }
             }
         }
     ];
