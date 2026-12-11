@@ -33,7 +33,8 @@
 			"RowStyle": "row",
 			"RowAfterElements": 4,
 			"ColStyle": "col-md-6",
-			"ColAfterElements": 2
+			"ColAfterElements": 2,
+			"SrcDataFormat": "Plain"
 		}
 	},
 
