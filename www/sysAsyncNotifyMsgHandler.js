@@ -96,7 +96,7 @@ sysAsyncNotifyMsgHandler.prototype.processMsg = function(Message)
 
         ActionNotifyDef = {
             "ID": sysID,
-            "DisplaySuccess": "TXT.SYS.INDICATOR.NETEVENT"
+            "DisplaySuccess": "TXT.SYS.NOTIFYINDICATOR.NETEVENT"
         }
 
         sysFactory.GlobalAsyncNotifyIndicator.addMsgItem(ActionNotifyDef);
@@ -126,7 +126,7 @@ sysAsyncNotifyMsgHandler.prototype.processMsg = function(Message)
 
         ActionNotifyDef = {
             "ID": sysID,
-            "DisplaySuccess": "TXT.SYS.INDICATOR.NETEVENT"
+            "DisplaySuccess": "TXT.SYS.NOTIFYINDICATOR.NETEVENT"
         }
 
         sysFactory.GlobalAsyncNotifyIndicator.addMsgItem(ActionNotifyDef);
