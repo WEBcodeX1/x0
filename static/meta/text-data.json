@@ -780,26 +780,26 @@
     "TXT.INTRODUCTION.CONTAINER_RIGHT.PARAGRAPH": {
         "id": "TXT.INTRODUCTION.CONTAINER_RIGHT.PARAGRAPH",
         "group": "text",
-        "value_de": "Das ist ein Dummy Paragraph Text um zu demonstrieren, wie dieser ...",
-        "value_en": "This is a dummy paragraph to show you how a paragraph text can look like in real world scenario."
+        "value_de": "Franz jagt im komplett verwahrlosten Taxi quer durch Bayern. Franz jagt im komplett verwahrlosten Taxi quer durch Bayern. Franz jagt im komplett verwahrlosten Taxi quer durch Bayern. Franz jagt im komplett verwahrlosten Taxi quer durch Bayern. Franz jagt im komplett verwahrlosten Taxi quer durch Bayern. Franz jagt im komplett verwahrlosten Taxi quer durch Bayern.",
+        "value_en": "The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog."
     },
     "TXT.INTRODUCTION.CONTAINER_RIGHT.LIST_ELEMENT1": {
         "id": "TXT.INTRODUCTION.CONTAINER_RIGHT.LIST_ELEMENT1",
         "group": "text",
-        "value_de": "Das wichtigste zuerst: Element Nummer 1",
-        "value_en": "The important first: element number 1"
+        "value_de": "Das Wichtigste zuerst: Element Nummer 1",
+        "value_en": "First things first: element number 1"
     },
     "TXT.INTRODUCTION.CONTAINER_RIGHT.LIST_ELEMENT2": {
         "id": "TXT.INTRODUCTION.CONTAINER_RIGHT.LIST_ELEMENT2",
         "group": "text",
-        "value_de": "Wir fügen Eintrag Nummer 2 zu der Liste hinzu",
+        "value_de": "Wir fügen Eintrag Nummer 2 zur Liste hinzu",
         "value_en": "We add entry number 2 to the list"
     },
     "TXT.INTRODUCTION.CONTAINER_RIGHT.LIST_ELEMENT3": {
         "id": "TXT.INTRODUCTION.CONTAINER_RIGHT.LIST_ELEMENT3",
         "group": "text",
-        "value_de": "Und zu allerletzt: Element Nummer 3",
-        "value_en": "And at last: we add element number 3"
+        "value_de": "Und zuallerletzt: Element Nummer 3",
+        "value_en": "And finally: we add element number 3"
     },
     "TXT.TABLE.EXAMPLES_BASIC.COMBINED_OBJECTS_LIST.HEADER.SEQUENCE_NUMBER": {
         "id": "TXT.TABLE.EXAMPLES_BASIC.COMBINED_OBJECTS_LIST.HEADER.SEQUENCE_NUMBER",
