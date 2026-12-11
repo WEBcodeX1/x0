@@ -37,13 +37,13 @@ INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.ERROR.
 
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.PROCESS_DATA', 'notify-indicator', 'Daten werden verarbeitet.', 'Data is currently processed.');
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.SEND_SERVER', 'notify-indicator', 'Die Daten werden zum Server gesendet und verarbeitet.', 'The data is currently sent to the server.');
-INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.TITLE_CLOSE', 'notify-indicator', 'Notifikation schließen', 'Close notification');
+INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.TITLE_CLOSE', 'notify-indicator', 'Notify-Indikator schließen.', 'Close Notify-Indicator.');
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.SUCCESS', 'notify-indicator', 'Die durchgeführte Aktion war erfolgreich:', 'The server action was successful:');
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.ERROR', 'notify-indicator', 'Bei der Aktion ist ein Fehler aufgetreten:', 'The server action was unsuccessful:');
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.SYSTEMERROR', 'notify-indicator', 'Es is ein Systemfehler aufgetreten.', 'A system error has occured.');
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.SYSTEMMSG', 'notify-indicator', 'Systemnachricht.', 'System Message event received.');
-INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.ACTIONPENDING', 'notify-indicator', 'Vorgang in Bearbeitung.', 'System Message event received.');
-INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.NETEVENT', 'notify-indicator', 'Netzwerk Event empfangen.', 'Network event received.');
+INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.ACTIONPENDING', 'notify-indicator', 'Vorgang in Bearbeitung.', 'Process in progress.');
+INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.NOTIFYINDICATOR.NETEVENT', 'notify-indicator', 'Netzwerk Event empfangen', 'Network event received');
 
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.FILEUPLOAD.BUTTON', 'button', 'Upload Prozess starten', 'Start Upload');
 INSERT INTO webui.text (id, "group", value_de, value_en) VALUES ('TXT.SYS.FILEUPLOAD.STATUS.WAITING', 'text', 'Warten', 'Waiting');
