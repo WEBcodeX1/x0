@@ -1044,7 +1044,7 @@
     "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Das <b>x0-feature</b> <b>drag-and-drop</b> ist nahezu fertiggestellt, aus strategischen Gründen wurde dessen finale Implementierung jedoch zurückgestellt. Voraussichtlich wird das feature in <b>x0-version 1.2</b> zur Verfügung stehen.",
+        "value_de": "Das <b>x0-feature</b> <b>drag-and-drop</b> ist nahezu fertiggestellt, aus strategischen Gründen wurde dessen finale Implementierung jedoch zurückgestellt. Voraussichtlich wird das Feature in <b>x0-version 1.2</b> zur Verfügung stehen.",
         "value_en": "The <b>x0-feature</b> <b>drag-and-drop</b> is nearly finished, but a strategic decision was made to defer its final implementation. The feature is expected to be included in <b>x0-version 1.2</b>."
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.THEME": {
@@ -1418,7 +1418,7 @@
         "id": "TXT.VALIDATE.PERSON.GERMAN_NAME",
         "group": "validate-display",
         "value_de": "Ein deutscher Name darf lediglich die Zeichen 'a-z, A-Z, äöüÄÖÜ.-' enthalten.",
-        "value_en": "A german name only should contain the following characters: 'a-z, A-Z, äöüÄÖÜ.-'."
+        "value_en": "A German name should only contain the following characters: 'a-z, A-Z, äöüÄÖÜ.-'."
     },
     "TXT.FORMFIELD.EXAMPLE_WIZARD.PERSON.ADDRESS.STREET": {
         "id": "TXT.FORMFIELD.EXAMPLE_WIZARD.PERSON.ADDRESS.STREET",
@@ -2485,7 +2485,7 @@
     "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.CONCLUSION_DESCRIPTION_TEXT",
         "group": "paragraph-text",
-        "value_de": "<b>Erklärung der beschäftigten Person:</b> ich versichere, dass die vorstehenden Angaben der Wahrheit entsprechen. Ich verpflichte mich, meinem Arbeitgeber alle Änderungen, insbesondere in Bezug auf weitere Beschäftigungen (in Bezug auf Art, Dauer und Entgelt) unverzüglich mitzuteilen.",
+        "value_de": "<b>Erklärung der beschäftigten Person:</b> Ich versichere, dass die vorstehenden Angaben der Wahrheit entsprechen. Ich verpflichte mich, meinem Arbeitgeber alle Änderungen, insbesondere in Bezug auf weitere Beschäftigungen (in Bezug auf Art, Dauer und Entgelt) unverzüglich mitzuteilen.",
         "value_en": "<b>Declaration of the Employee:</b> I confirm that the information provided above is true and accurate. I agree to notify my employer immediately of any changes, particularly regarding additional employment (including type, duration, and compensation)."
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_PAYMENT_HEADER": {
