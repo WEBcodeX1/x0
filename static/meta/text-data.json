@@ -690,7 +690,7 @@
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH4": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH4",
         "group": "infobox-text",
-        "value_de": "<b>Performance:</b> Die Ladezeit dieser kompletten Referenzanwendung (einschließlich des Personalfragebogens im <b>Overlay Abschnitt</b>) liegt durchschnittlich (einschließlich rendering, bis die Applikation einsatzbereit ist) liegt bei <b>300 bis 400 Millisekunden</b>.",
+        "value_de": "<b>Performance:</b> Die Ladezeit dieser kompletten Referenzanwendung (einschließlich des Personalfragebogens im <b>Overlay Abschnitt</b>) liegt durchschnittlich (einschließlich rendering, bis die Applikation einsatzbereit ist) bei <b>300 bis 400 Millisekunden</b>.",
         "value_en": "<b>Performance:</b> This whole demo single page application (including the Personnel Questionnaire in the <b>Overlay sub-section</b>) average load time (including rendering time, until the application is ready to use) is between <b>300 and 400 Milliseconds</b>."
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START": {
@@ -720,13 +720,13 @@
     "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "<b>Copy&Paste</b> ist ein grundlegendes <b>x0-feature</b>, welches den <b>standardisierten Datenaustausch</b> zwischen Objekten über das interne <b>x0-clipboard</b> ermöglicht – wahlweise initiiert per Rechtsklick-Kontext-Menü oder über Schaltflächen. Da die <b>x0-core Architektur</b> auf eiem generischen, objektorientierten Modell aufbaut, lassen sich jegliche (sowohl interne als auch programmatische Eigenentwicklungen) durch Kontext-Menü Funktionalität erweitern.",
+        "value_de": "<b>Copy&Paste</b> ist ein grundlegendes <b>x0-feature</b>, welches den <b>standardisierten Datenaustausch</b> zwischen Objekten über das interne <b>x0-clipboard</b> ermöglicht – wahlweise initiiert per Rechtsklick-Kontext-Menü oder über Schaltflächen. Da die <b>x0-core Architektur</b> auf einem generischen, objektorientierten Modell aufbaut, lassen sich jegliche (sowohl interne als auch programmatische Eigenentwicklungen) durch Kontext-Menü Funktionalität erweitern.",
         "value_en": "<b>Copy/paste</b> is a fundamental <b>x0-feature</b> that provides <b>standardized data exchange</b> across objects via the internal <b>x0-clipboard</b>—whether triggered through a right-click context menu or dedicated buttons. Its underlying architecture follows a <b>strict OOP design</b>, and because everything inside the <b>x0-ecosystem</b> is an object, <b>virtually any element</b> can be decorated with this functionality."
     },
     "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Ein Rechtsklick <b>innerhalb des Formularelements</b> „Quell ObjektTyp - FormfieldList“ <b>öffnet ein Kontextmenü</b> mit den Optionen <b>Daten kopieren</b> und <b>Daten einfügen</b>. Über <b>Daten kopieren</b> werden die aktuellen Formulardaten im internen <b>x0-clipboard</b> (Zwischenablage) gespeichert, während <b>Daten einfügen</b> die dort hinterlegten Werte in das Formular überträgt. Im unteren Bereich stehen zudem Tab 1 („Ziel Objekt Typ FormList“) und Tab 2 („Ziel Objekt Typ List“) zum Einfügen von Daten aus der <b>globalen</b>Zwischenablage zur Verfügung.",
+        "value_de": "Ein Rechtsklick <b>innerhalb des Formularelements</b> „Quell ObjektTyp - FormfieldList“ <b>öffnet ein Kontextmenü</b> mit den Optionen <b>Daten kopieren</b> und <b>Daten einfügen</b>. Über <b>Daten kopieren</b> werden die aktuellen Formulardaten im internen <b>x0-clipboard</b> (Zwischenablage) gespeichert, während <b>Daten einfügen</b> die dort hinterlegten Werte in das Formular überträgt. Im unteren Bereich stehen zudem Tab 1 („Ziel Objekt Typ FormList“) und Tab 2 („Ziel Objekt Typ List“) zum Einfügen von Daten aus der <b>globalen</b> Zwischenablage zur Verfügung.",
         "value_en": "Specifically, right-clicking <b>anywhere within the boundaries</b> of the “Source ObjectType - FormfieldList” form element <b>opens a context menu</b> with the options <b>Copy data</b> and <b>Paste data</b>. Entering data into this form and selecting <b>Copy data</b> copies the values to the internal <b>x0-clipboard</b>, whereas selecting <b>Paste data</b> writes the stored clipboard data into the form. Below, Tab 1 (“Destination ObjectType FormList”) and Tab 2 (“Destination ObjectType List”) can be used for pasting clipboard data."
     },
     "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START": {
@@ -1044,8 +1044,8 @@
     "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Das <b>x0-feature</b> <b>drag-and-drop</b> ist nahezu fertiggestellt, aus strategischen Gründen wurde dessen finale Implementierung jedoch zurückgestellt. Voraussichtluch wird das feature in <b>x0-version 1.2</b> zur Verfügung stehen.",
-        "value_en": "The <b>x0-feature</b> <b>drag-and-drop</b> is neraly finished, but a strategic decision was made to defer its final implementation. The feature is expected to be included in <b>x0-version 1.2</b>."
+        "value_de": "Das <b>x0-feature</b> <b>drag-and-drop</b> ist nahezu fertiggestellt, aus strategischen Gründen wurde dessen finale Implementierung jedoch zurückgestellt. Voraussichtlich wird das feature in <b>x0-version 1.2</b> zur Verfügung stehen.",
+        "value_en": "The <b>x0-feature</b> <b>drag-and-drop</b> is nearly finished, but a strategic decision was made to defer its final implementation. The feature is expected to be included in <b>x0-version 1.2</b>."
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.THEME": {
         "id": "TXT.SYSTEMSETTINGS.SYSTEM.THEME",
@@ -1621,7 +1621,7 @@
     "TXT.EXAMPLE.TIMED_PROGRESS.ERROR.MIN_MAX": {
         "id": "TXT.EXAMPLE.TIMED_PROGRESS.ERROR.MIN_MAX",
         "group": "error",
-        "value_de": "Das Interval Minimum muss zwischen 100 und 500 liegen, Erhöhung innerhalb 1 bis 10",
+        "value_de": "Das Intervall Minimum muss zwischen 100 und 500 liegen, Erhöhung innerhalb 1 bis 10",
         "value_en": "The interval minimum must be between 100 and 500, increase value between 1 and 10"
     },
     "TXT.TABCONTAINER.EXAMPLES_OVERLAY_EDIT.PERSONAL_DATA": {
@@ -2072,13 +2072,13 @@
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_TYPE",
         "group": "form-label",
         "value_de": "Krankenversicherungs-Typ",
-        "value_en": "Healthinsurance Type"
+        "value_en": "Health Insurance Type"
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_COMPANY": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_COMPANY",
         "group": "form-label",
-        "value_de": "Name Krankenversicherung",
-        "value_en": "Healthinsurance Company"
+        "value_de": "Name der Krankenversicherung",
+        "value_en": "Health Insurance Company"
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_KV": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.SOCIALSECURITY_HEALTHINSURANCE_KV",
