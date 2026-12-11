@@ -282,7 +282,8 @@ sysObjImageSelector.prototype.init = function()
                             "SysObject": new sysFileUpload(),
                             "JSONAttributes": {
                                 "Style": "m-0 p-1",
-                                "StyleSelectButton": "text-primary-emphasis"
+                                "StyleSelectButton": "text-primary-emphasis",
+                                "UploadScript": "/python/Upload.py"
                             }
                         }
                     ]
