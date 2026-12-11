@@ -89,7 +89,8 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
 
                     case "HierarchyRootObject":
                         const HierarchyRootObject = ScreenObj.HierarchyRootObject;
-                        ObjectResultData[SrcObjectID] = sysConvertSysData2KeyValue(RawObjectData);
+                        const RootData = HierarchyRootObject.getObjectData();
+                        ObjectResultData[ScreenID] = sysConvertSysData2KeyValue(RootData);
                         break;
                 }
             }
