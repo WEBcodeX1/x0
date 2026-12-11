@@ -150,7 +150,7 @@ sysObjTreeSimpleNode.prototype.init = function()
 
     //- define open/close folder icon
     this.OpenCloseIcon = new sysObjDivUnique();
-    this.OpenCloseIcon.ObjectID = 'openCloseIcon' + this.ObjectID;
+    //this.OpenCloseIcon.ObjectID = 'openCloseIcon' + this.ObjectID;
     this.OpenCloseIcon.EventListeners = new Object();
     this.OpenCloseIcon.DOMStyle = 'col col-md-1 m-0 p-0 ps-2';
     this.OpenCloseIcon.DOMValue = '<i class="fa-solid fa-folder-open"></i>';
@@ -248,7 +248,7 @@ sysObjTreeSimpleItem.prototype = new sysBaseObject();
 sysObjTreeSimpleItem.prototype.init = function()
 {
     const Attributes = this.JSONConfig.Attributes;
-    this.ObjectID = Attributes.ObjectID;
+    this.ObjectID = this.TreeRootObj.ObjectID + Attributes.ObjectID;
 
     //- selected indicator object
     this.SelectedIndicator = new sysObjDiv();
@@ -274,8 +274,8 @@ sysObjTreeSimpleItem.prototype.init = function()
     this.LinkObj.EventListeners["MouseOut"] = EventMouseOut;
 
     //- set unique item IDs
-    const ItemSelectedID = this.TreeRootObj.ObjectID + "ItemSelected";
-    const ItemDisplayID = this.TreeRootObj.ObjectID + "ItemDisplay";
+    const ItemSelectedID = this.ObjectID + "ItemSelected" ;
+    const ItemDisplayID = this.ObjectID + "ItemDisplay";
 
     let TreeItemSelectedStyle = 'treeitem-selected';
     if (Attributes.Selected !== undefined && Attributes.Selected === true)
