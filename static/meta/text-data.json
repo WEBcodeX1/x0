@@ -678,7 +678,7 @@
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Durch die Implementierung <b>eigener, programmatischer x0-system-objects</b> (JavaScript-Klassen) kann das volle Potenzial des <b>x0-systems</b> erst vollständig ausgeschöpft werden. Die dem System zugrundeliegende, <b>strikte objektorientierte Architektur</b> auf Basis hochoptimierter Vererbung (System-Basisklassen), ermöglicht die dynamische Erstellung, Verknüpfung und Interaktion von UI-Komponenten <b>zur Laufzeit</b> – ganz <b>ohne Serverkommunikation</b>.",
+        "value_de": "Durch die Implementierung <b>eigener, programmatischer x0-system-objects</b> (JavaScript-Klassen) kann das volle Potenzial des <b>x0-systems</b> erst vollständig ausgeschöpft werden. Die dem System zugrundeliegende, <b>strikte objektorientierte Architektur</b> auf Basis hochoptimierter Vererbung (System-Basisklassen) ermöglicht die dynamische Erstellung, Verknüpfung und Interaktion von UI-Komponenten <b>zur Laufzeit</b> – ganz <b>ohne Serverkommunikation</b>.",
         "value_en": "Implementing <b>custom, programmatic x0-system-objects</b> (JavaScript classes) unlocks the full potential of the <b>x0-system</b>. Built on a <b>strict object-oriented architecture</b> utilizing system base classes and inheritance, the <b>x0-system</b> enables dynamic, <b>real-time object instantiation</b>, composition, and interaction <b>entirely on the client side</b>—with zero backend overhead."
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH3": {
@@ -690,8 +690,8 @@
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH4": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH4",
         "group": "infobox-text",
-        "value_de": "<b>Performance:</b> Die Ladezeit dieser kompletten Referenzanwendung (einschließlich des Personalfragebogens im <b>Overlay Abschnitt</b>) liegt durchschnittlich (einschließlich rendering, bis die Applikation einsatzbereit ist) bei <b>300 bis 400 Millisekunden</b>.",
-        "value_en": "<b>Performance:</b> This whole demo single page application (including the Personnel Questionnaire in the <b>Overlay sub-section</b>) average load time (including rendering time, until the application is ready to use) is between <b>300 and 400 Milliseconds</b>."
+        "value_de": "<b>Performance, Speicherverbrauch:</b> Die Ladezeit der gesamten Referenzanwendung (einschließlich des Rendering-Zeitraums) liegt durchschnittlich bei <b>300 bis 400</b> Millisekunden. Der Speicherverbrauch bei 12 - 25 Megabyte.",
+        "value_en": "<b>Performance, Memory:</b> The whole reference single page application (including the rendering process) average load time is between <b>300 and 400 Milliseconds</b>. Memory consumption is between 12 - 25 Megabytes."
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START",
@@ -708,7 +708,7 @@
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Während im Bereich des Tabs „Kombinierte Objekte“ anhand von Beispielflugdaten gezeigt wird, wie verschachtelte, kombinierte Elemente dargestellt werden, wird unter dem Tab, „Editierbare Liste“ ein vollständig <b>zur Laufzeit editierbares</b> Listen-Element bereitgestellt (Kontext-Menü Funktionalität vorausgesetzt).",
+        "value_de": "Während im Bereich des Tabs „Kombinierte Objekte“ anhand von Beispielflugdaten gezeigt wird, wie verschachtelte, kombinierte Elemente dargestellt werden, wird unter dem Tab „Editierbare Liste“ ein vollständig <b>zur Laufzeit editierbares</b> Listen-Element bereitgestellt (Kontext-Menü Funktionalität vorausgesetzt).",
         "value_en": "The second tab, “Combined Objects”, illustrates how <b>combined, nested objects</b> are rendered inside a <b>List</b> <b>x0-object</b> type using sample flight data, while the third tab, “Editable List”, presents a <b>fully editable List-element</b> for <b>runtime data manipulation</b> (providing context-menu functionality)."
     },
     "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START": {
@@ -756,8 +756,8 @@
     "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Dieser Abschnitt beinhaltet zwei Komponenten, welche das <b>x0-framework</b> auf seinem <b>höchsten technischen Niveau</b> repräsentiert. Auf der linken Seite wird demonstriert, wie Objekte <b>in Laufzeit</b> zwischen unterschiedlichen <i>Viewports</i> unter Zuhilfenahme des Kontext-Menüs (hier zwischen Ansichts- und Editiermodus) wechseln (umschalten) können. Das rechte Beispiel veranschaulicht <b>verschachtelte, voneinander abhängige Objekthierarchien</b> über mehr als zwei Ebenen hinweg (Card → Tasklists → Tasks).",
-        "value_en": "This section showcases two components that demonstrate the <b>x0-framework</b> at its <b>most advanced technical level</b>. The left example highlights objects with <b>multiple views</b> that can be <b>dynamically switched</b> (using context menu functionality) and re-rendered <b>at runtime</b> while <b>preserving their clean programmatic abstraction</b> layer. The right example illustrates <b>nested, dependent object hierarchies</b> spanning more than two levels (Card → Tasklists → Tasks)."
+        "value_de": "Dieser Abschnitt repräsentiert das <b>x0-framework</b> auf seinem <b>höchsten technischen Niveau</b>. Auf der linken Seite wird demonstriert, wie Objekte <b>in Laufzeit</b> zwischen unterschiedlichen <i>Viewports</i> unter Zuhilfenahme des Kontext-Menüs (hier zwischen Ansichts- und Editiermodus) wechseln (umschalten) können. Das rechte Beispiel veranschaulicht <b>verschachtelte, voneinander abhängige Objekthierarchien</b> über mehr als zwei Ebenen hinweg (Card → Tasklists → Tasks).",
+        "value_en": "This section represents the <b>x0-framework</b> at its <b>most advanced technical level</b>. The left example highlights objects with <b>multiple views</b> that can be <b>dynamically switched</b> (using context menu functionality) and re-rendered <b>at runtime</b> while <b>preserving their clean programmatic abstraction</b> layer. The right example illustrates <b>nested, dependent object hierarchies</b> spanning more than two levels (Card → Tasklists → Tasks)."
     },
     "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2",
@@ -2126,7 +2126,7 @@
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_SINCE_DATE",
         "group": "form-label",
         "value_de": "Empfang seit",
-        "value_en": "Assets received since"
+        "value_en": "Assets Received Since"
     },
     "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_CONTRACT_ID": {
         "id": "TXT.EXAMPLES.OVERLAY.LABEL.ASSETS_CONTRACT_ID",
