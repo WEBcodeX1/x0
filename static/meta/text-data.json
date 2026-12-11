@@ -690,8 +690,8 @@
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH4": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH4",
         "group": "infobox-text",
-        "value_de": "<b>Performance, Speicherverbrauch:</b> Die Ladezeit der gesamten Referenzanwendung (einschließlich des Rendering-Zeitraums) liegt durchschnittlich bei <b>300 bis 400</b> Millisekunden. Der Speicherverbrauch bei 12 - 25 Megabyte.",
-        "value_en": "<b>Performance, Memory:</b> The whole reference single page application (including the rendering process) average load time is between <b>300 and 400 Milliseconds</b>. Memory consumption is between 12 - 25 Megabytes."
+        "value_de": "<b>Performance, Speicherverbrauch:</b> Die Ladezeit der gesamten Referenzanwendung (einschließlich des Rendering-Zeitraums) liegt durchschnittlich bei <b>300 bis 400</b> Millisekunden. Der Speicherverbrauch liegt bei 12 - 25 Megabyte.",
+        "value_en": "<b>Performance, Memory:</b> The average load time of the <b>entire reference single-page application</b> (including the rendering process) is between <b>300 and 400</b> milliseconds. Memory consumption is between 12 and 25 megabytes."
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START",
@@ -756,7 +756,7 @@
     "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Dieser Abschnitt repräsentiert das <b>x0-framework</b> auf seinem <b>höchsten technischen Niveau</b>. Auf der linken Seite wird demonstriert, wie Objekte <b>in Laufzeit</b> zwischen unterschiedlichen <i>Viewports</i> unter Zuhilfenahme des Kontext-Menüs (hier zwischen Ansichts- und Editiermodus) wechseln (umschalten) können. Das rechte Beispiel veranschaulicht <b>verschachtelte, voneinander abhängige Objekthierarchien</b> über mehr als zwei Ebenen hinweg (Card → Tasklists → Tasks).",
+        "value_de": "Dieser Abschnitt repräsentiert das <b>x0-framework</b> auf seinem <b>höchsten technischen Niveau</b>. Auf der linken Seite wird demonstriert, wie Objekte <b>zur Laufzeit</b> zwischen unterschiedlichen <i>Viewports</i> unter Zuhilfenahme des Kontext-Menüs (hier zwischen Ansichts- und Editiermodus) wechseln (umschalten) können. Das rechte Beispiel veranschaulicht <b>verschachtelte, voneinander abhängige Objekthierarchien</b> über mehr als zwei Ebenen hinweg (Card → Tasklists → Tasks).",
         "value_en": "This section represents the <b>x0-framework</b> at its <b>most advanced technical level</b>. The left example highlights objects with <b>multiple views</b> that can be <b>dynamically switched</b> (using context menu functionality) and re-rendered <b>at runtime</b> while <b>preserving their clean programmatic abstraction</b> layer. The right example illustrates <b>nested, dependent object hierarchies</b> spanning more than two levels (Card → Tasklists → Tasks)."
     },
     "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2": {
