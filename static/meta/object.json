@@ -160,7 +160,8 @@
 				{ "ID": "TXT.INTRODUCTION.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-user-group" },
 				{ "ID": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" },
 				{ "ID": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" },
-				{ "ID": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH3", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" }
+				{ "ID": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH3", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" },
+				{ "ID": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH4", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-clock" }
 			]
 		}
 	},
@@ -559,7 +560,7 @@
 			"Text": [
 				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-edit" },
 				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" },
-				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-arrow-right" }
+				{ "ID": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-75", "IconStyle": "fa-solid fa-video" }
 			]
 		}
 	},
@@ -1177,7 +1178,7 @@
 					"ObjectType": "DynRadioList",
 					"ObjectAttributes": {
 						"ButtonTextDisabled": true,
-						"MaxEntries": 8
+						"MaxEntries": 4
 					}
 				},
 				{
@@ -1187,7 +1188,7 @@
 					"ObjectType": "DynRadioList",
 					"ObjectAttributes": {
 						"ButtonTextDisabled": true,
-						"MaxEntries": 8
+						"MaxEntries": 4
 					}
 				}
 			],
@@ -1230,7 +1231,7 @@
 		"Attributes":
 		{
 			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom border-secondary",
-			"RowCount": 8,
+			"RowCount": 6,
 			"RowsSelectable": false,
 			"Navigation": true,
 			"Columns": [
@@ -2826,11 +2827,20 @@
 			"TextID": "TXT.BUTTON.SYSTEMSETTINGS.SAVE_SETTINGS",
 			"Style": "btn btn-primary btn-lg w-100 mt-3",
 			"IconStyle": "fa-solid fa-floppy-disk",
-			"OnClick": "/python/saveSettings.py",
+			"OnClick": "/python/SaveSystemSettings.py",
 			"RequestMethod": "POST",
+			"SrcDataObjects": [
+				"SettingsGlobalSystemSettings",
+				"SettingsGlobalSystemSettingsMsgServer",
+				"SettingsGlobalVideoSettings",
+				"SettingsGlobalVideoSettingsColor",
+				"SettingsGlobalDefaultSettingsCSS",
+				"SettingsGlobalDefaultSettingsTimeout",
+				"SettingsGlobalSaveSelectionPulldown"
+			],
 			"Notify": {
 				"ID": "SaveSystemSettings",
-				"DisplayHeaderID": "TXT.NOTIFYMSG.SAVE_SYSTEMSETTINGS"
+				"DisplaySuccess": "TXT.NOTIFYMSG.SAVE_SYSTEMSETTINGS"
 			}
 		}
 	},
@@ -2901,7 +2911,7 @@
 			"Text": [
 				{ "ID": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.START", "Style": "h4 text-dark text-opacity-75 fw-bold", "IconStyle": "fa-solid fa-language" },
 				{ "ID": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" },
-				{ "ID": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrow-right" }
+				{ "ID": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2", "Style": "pt-2 p-1 text-dark text-opacitiy-50", "IconStyle": "fa-solid fa-arrows-up-down" }
 			]
 		}
 	},
@@ -6140,11 +6150,17 @@
 			"TextID": "TXT.BUTTON.EXAMPLE.OVERLAY.SAVE_DATA",
 			"Style": "btn btn-primary btn-lg w-100 mt-3",
 			"IconStyle": "fa-solid fa-floppy-disk",
-			"OnClick": "/python/SaveWorkerData.py",
+			"OnClick": "/python/SavePersonnelQuestionnaire.py",
 			"RequestMethod": "POST",
+			"SrcDataObjects": {
+				"Dummy": {
+					"Type": "HierarchyRootObject",
+					"ScreenID": "ExamplesOverlayEditData"
+				}
+			},
 			"Notify": {
 				"ID": "SaveSystemSettings",
-				"DisplayHeaderID": "TXT.NOTIFYMSG.SAVE_WORKER_DATA"
+				"DisplaySuccess": "TXT.NOTIFYMSG.SAVE_PERSONNEL_QUESTIONNAIRE_DATA"
 			}
 		}
 	},

@@ -36,8 +36,8 @@
     "TXT.SYS.NOTIFYINDICATOR.SYSSETTING_SAVE_SUCCESS": {
         "id": "TXT.SYS.NOTIFYINDICATOR.SYSSETTING_SAVE_SUCCESS",
         "group": "notify-indicator",
-        "value_de": "Systemeinstellung erfolgreich gespeichert.",
-        "value_en": "System setting successfully saved."
+        "value_de": "Systemeinstellung erfolgreich gespeichert",
+        "value_en": "System setting successfully saved"
     },
     "TXT.SYS.CONTEXTMENU.DISPLAY": {
         "id": "TXT.SYS.CONTEXTMENU.DISPLAY",
@@ -672,38 +672,44 @@
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Willkommen in der offiziellen Referenzanwendung des <b>x0-frameworks</b>, die dessen zentrale Leistungsmerkmale detailliert veranschaulicht. Dieser einführende <b>x0-screen</b> zeigt, wie grundlegende <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b> und <b>DivUnique</b>) durch das zugrunde liegende <b>x0-skeleton</b>-Layoutsystem visuell dargestellt werden – veranschaulicht durch zwei schlichte, nebeneinander platzierte <i>Bootstrap 5.3</i>-Container und <i>Font Awesome</i>-Icons.",
-        "value_en": "Welcome to the official demonstration application for the <b>x0-framework</b>, designed to showcase its core capabilities. This introductory <b>x0-screen</b> presents the rendered output of fundamental <b>x0-system-objects</b> (<b>InfoParagraph</b>, <b>HeaderBodyContainer</b>, and <b>DivUnique</b>) powered by the underlying <b>x0-skeleton</b> layout system, displaying two simple <i>Bootstrap 5.3</i> CSS-styled containers featuring <i>Font Awesome</i> icons side-by-side."
+        "value_de": "Willkommen in der <b>offiziellen Referenzanwendung</b> des <b>x0-frameworks</b>, welches dessen <b>zentrale Leistungsmerkmale</b> visuell veranschaulicht. Dieser einführende <b>x0-screen</b> zeigt, wie <b>grundlegende UI-Komponenten</b> (<i>InfoParagraph</i>, <i>HeaderBodyContainer</i> und <i>DivUnique</i>) durch das zugrunde liegende <b>x0-skeleton</b>-Layoutsystem platziert werden.",
+        "value_en": "Welcome to the <b>official demonstration application</b> for the <b>x0-framework</b>, designed to showcase its <b>core capabilities</b>. This introductory <b>x0-screen</b> presents the rendered output of <b>fundamental UI-Components</b> (<i>InfoParagraph</i>, <i>HeaderBodyContainer</i>, and <i>DivUnique</i>) powered by the underlying <b>x0-skeleton</b> layout system."
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Durch die Implementierung eigener, programmatischer <b>x0-system-objects</b> (JavaScript-Klassen) kann das volle Potenzial des x0-systems erst ausgeschöpft werden. Dank der konsequent objektorientierten Architektur auf Basis hochoptimierter Vererbung (System-Basisklassen) ermöglicht das x0-system die dynamische Erstellung, Verknüpfung und Interaktion von Objekten zur Laufzeit – ganz ohne Serverkommunikation.",
-        "value_en": "Implementing custom programmatic <b>x0-system-objects</b> (JavaScript classes) unlocks the full potential of the <b>x0-system</b>. Built on a strict object-oriented architecture utilizing system base classes and inheritance, the <b>x0-system<b> enables dynamic, real-time object instantiation, composition, and interaction entirely on the client side—with zero backend overhead."
+        "value_de": "Durch die Implementierung <b>eigener, programmatischer x0-system-objects</b> (JavaScript-Klassen) kann das volle Potenzial des <b>x0-systems</b> erst vollständig ausgeschöpft werden. Die dem System zugrundeliegende, <b>strikte objektorientierte Architektur</b> auf Basis hochoptimierter Vererbung (System-Basisklassen), ermöglicht die dynamische Erstellung, Verknüpfung und Interaktion von UI-Komponenten <b>zur Laufzeit</b> – ganz <b>ohne Serverkommunikation</b>.",
+        "value_en": "Implementing <b>custom, programmatic x0-system-objects</b> (JavaScript classes) unlocks the full potential of the <b>x0-system</b>. Built on a <b>strict object-oriented architecture</b> utilizing system base classes and inheritance, the <b>x0-system</b> enables dynamic, <b>real-time object instantiation</b>, composition, and interaction <b>entirely on the client side</b>—with zero backend overhead."
     },
     "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH3": {
         "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Dank des <b>100 % generischen OOP-Modells</b> abstrahiert die zugrunde liegende rekursive Datenarchitektur sowohl das Auslesen von Metadaten der UI-Komponenten als auch die Instanziierung komplexer, mehrdimensionaler Objektstrukturen. Darüber hinaus lässt sich jede UI-Komponente zur Laufzeit dynamisch instanziieren, wobei ihre aktuellen Metadaten rekursiv dupliziert (Object-Cloning) oder selektiv auf Ebene einzelner Teilbaumdaten modifiziert werden können.",
-        "value_en": "Enabled by its <b>100% generic OOP model</b>, the underlying recursive data architecture abstracts both the extraction of UI component metadata and the instantiation of complex, multi-dimensional object structures. Furthermore, any UI component can be dynamically instantiated at runtime, allowing its current metadata to be recursively duplicated (object cloning) or selectively modified at the level of individual subtree data."
+        "value_de": "Dank des <b>100 % generischen OOP-Modells</b> abstrahiert die zugrunde liegende <b>rekursive Datenarchitektur</b> sowohl das Auslesen von Metadaten der UI-Komponenten als auch die Instanziierung komplexer, mehrdimensionaler Objektstrukturen. Darüber hinaus lässt sich jede UI-Komponente zur Laufzeit dynamisch instanziieren, wobei ihre aktuellen Metadaten <b>rekursiv dupliziert</b> (Object-Cloning) oder selektiv auf Ebene einzelner Teilbaumdaten modifiziert werden können.",
+        "value_en": "Enabled by its <b>100% generic OOP model</b>, the underlying <b>recursive data architecture</b> abstracts both the extraction of UI-Component metadata and the instantiation of complex, <b>multi-dimensional object structures</b>. Furthermore, any UI-Component can be dynamically instantiated at runtime, allowing its current metadata to be <b>recursively duplicated</b> (object cloning) or selectively modified at the level of individual subtree data."
+    },
+    "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH4": {
+        "id": "TXT.INTRODUCTION.INFOPARAGRAPH.PARAGRAPH4",
+        "group": "infobox-text",
+        "value_de": "<b>Performance:</b> Die Ladezeit dieser kompletten Referenzanwendung (einschließlich des Personalfragebogens im <b>Overlay Abschnitt</b>) liegt durchschnittlich (einschließlich rendering, bis die Applikation einsatzbereit ist) liegt bei <b>300 bis 400 Millisekunden</b>.",
+        "value_en": "<b>Performance:</b> This whole demo single page application (including the Personnel Questionnaire in the <b>Overlay sub-section</b>) average load time (including rendering time, until the application is ready to use) is between <b>300 and 400 Milliseconds</b>."
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.START",
         "group": "infobox-text",
-        "value_de": "Basis-Können",
+        "value_de": "Basis-Skills",
         "value_en": "Basic Skills"
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Dieser Bereich (Menüpunkt „Basic/Examples“) repräsentiert die visuelle Darstellung grundlegender UI-Komponenten – erweiterte Anwendungsbeispiele folgen in den weiteren Menüabschnitten. Der erste Tab „Progress/Sliders“ repräsentiert eine sowohl zeitgesteuerte als auch schrittgesteuerte Fortschrittsvisualisierung.",
-        "value_en": "This “Basic/Examples” section demonstrates basic examples of ready-to-use UI components in action—more advanced examples are covered in the subsequent menu sections. The first “Progress/Sliders“ tab features both timer-based and step-controlled progress bars."
+        "value_de": "Dieser Bereich (Menüpunkt „Basic/Examples“) repräsentiert die visuelle Darstellung <b>grundlegender UI-Komponenten</b> – erweiterte Anwendungsbeispiele folgen in den weiteren Menüabschnitten. Der erste Tab „Progress/Sliders“ repräsentiert eine sowohl <b>zeitgesteuerte</b> als auch <b>schrittgesteuerte</b> Fortschrittsvisualisierung.",
+        "value_en": "This “Basic/Examples” section demonstrates <b>basic examples</b> of ready-to-use UI-Components in action—more advanced examples are covered in the subsequent menu sections. The first “Progress/Sliders“ tab features both <b>timer-based</b> and <b>step-controlled</b> progress bars."
     },
     "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.BASIC_EXAMPLES.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Während der zweite Tab, „Kombinierte Objekte“, anhand von Beispielflugdaten zeigt, wie verschachtelte, kombinierte Objekte in einem <b>x0-object</b> vom Typ <b>List</b> dargestellt werden, stellt der dritte Tab, „Editierbare Liste“, ein vollständig zur Laufzeit editierbares <b>x0-object</b> vom Typ <b>List</b> dar.",
-        "value_en": "The second tab, “Combined Objects”, illustrates how combined, nested objects are rendered inside a <b>List</b> <b>x0-object</b> type using sample flight data, while the third tab, “Editable List”, presents a fully editable List for runtime data manipulation."
+        "value_de": "Während im Bereich des Tabs „Kombinierte Objekte“ anhand von Beispielflugdaten gezeigt wird, wie verschachtelte, kombinierte Elemente dargestellt werden, wird unter dem Tab, „Editierbare Liste“ ein vollständig <b>zur Laufzeit editierbares</b> Listen-Element bereitgestellt (Kontext-Menü Funktionalität vorausgesetzt).",
+        "value_en": "The second tab, “Combined Objects”, illustrates how <b>combined, nested objects</b> are rendered inside a <b>List</b> <b>x0-object</b> type using sample flight data, while the third tab, “Editable List”, presents a <b>fully editable List-element</b> for <b>runtime data manipulation</b> (providing context-menu functionality)."
     },
     "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.START",
@@ -714,14 +720,14 @@
     "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "<b>Copy&Paste</b> ist ein grundlegendes <b>x0-feature</b>, welches den standardisierten Datenaustausch zwischen Objekten über das interne <b>x0-clipboard</b> ermöglicht – wahlweise initiiert per Rechtsklick-Kontextmenü oder über Schaltflächen. Da die zugrunde liegende Architektur einem konsequenten OOP-Design folgt und im gesamten <b>x0-ecosystem<b> jedes Element ein Objekt darstellt, lässt sich nahezu jede Komponente um diese Funktionalität erweitern.",
-        "value_en": "<b>Copy/paste</b> is a fundamental <b>x0-feature</b> that provides standardized data exchange across objects via the internal <b>x0-clipboard</b>—whether triggered through a right-click context menu or dedicated buttons. Its underlying architecture follows a strict OOP design, and because everything inside the <b>x0-ecosystem<b> is an object, virtually any element can be decorated with this functionality."
+        "value_de": "<b>Copy&Paste</b> ist ein grundlegendes <b>x0-feature</b>, welches den <b>standardisierten Datenaustausch</b> zwischen Objekten über das interne <b>x0-clipboard</b> ermöglicht – wahlweise initiiert per Rechtsklick-Kontext-Menü oder über Schaltflächen. Da die <b>x0-core Architektur</b> auf eiem generischen, objektorientierten Modell aufbaut, lassen sich jegliche (sowohl interne als auch programmatische Eigenentwicklungen) durch Kontext-Menü Funktionalität erweitern.",
+        "value_en": "<b>Copy/paste</b> is a fundamental <b>x0-feature</b> that provides <b>standardized data exchange</b> across objects via the internal <b>x0-clipboard</b>—whether triggered through a right-click context menu or dedicated buttons. Its underlying architecture follows a <b>strict OOP design</b>, and because everything inside the <b>x0-ecosystem</b> is an object, <b>virtually any element</b> can be decorated with this functionality."
     },
     "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.COPY_PASTE.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Ein Rechtsklick innerhalb des Formularelements „Quell ObjektTyp - FormfieldList“ öffnet ein Kontextmenü mit den Optionen Daten kopieren und Daten einfügen. Über <b>Daten kopieren</b> werden die aktuellen Formulardaten im internen <b>x0-clipboard</b> (Zwischenablage) gespeichert, während <b>Daten einfügen</b> die dort hinterlegten Werte in das Formular überträgt. Im unteren Bereich stehen zudem Tab 1 („Ziel Objekt Typ FormList“) und Tab 2 („Ziel Objekt Typ List“) zum Einfügen von Daten aus der Zwischenablage zur Verfügung.",
-        "value_en": "Specifically, right-clicking anywhere within the boundaries of the “Source ObjectType - FormfieldList” form element opens a context menu with the options <b>Copy data</b> and <b>Paste data</b>. Entering data into this form and selecting <b>Copy data</b> copies the values to the internal <b>x0-clipboard<b>, whereas selecting <b>Paste data</b> writes the stored clipboard data into the form. Below, Tab 1 (“Destination ObjectType FormList”) and Tab 2 (“Destination ObjectType List”) can be used for pasting clipboard data."
+        "value_de": "Ein Rechtsklick <b>innerhalb des Formularelements</b> „Quell ObjektTyp - FormfieldList“ <b>öffnet ein Kontextmenü</b> mit den Optionen <b>Daten kopieren</b> und <b>Daten einfügen</b>. Über <b>Daten kopieren</b> werden die aktuellen Formulardaten im internen <b>x0-clipboard</b> (Zwischenablage) gespeichert, während <b>Daten einfügen</b> die dort hinterlegten Werte in das Formular überträgt. Im unteren Bereich stehen zudem Tab 1 („Ziel Objekt Typ FormList“) und Tab 2 („Ziel Objekt Typ List“) zum Einfügen von Daten aus der <b>globalen</b>Zwischenablage zur Verfügung.",
+        "value_en": "Specifically, right-clicking <b>anywhere within the boundaries</b> of the “Source ObjectType - FormfieldList” form element <b>opens a context menu</b> with the options <b>Copy data</b> and <b>Paste data</b>. Entering data into this form and selecting <b>Copy data</b> copies the values to the internal <b>x0-clipboard</b>, whereas selecting <b>Paste data</b> writes the stored clipboard data into the form. Below, Tab 1 (“Destination ObjectType FormList”) and Tab 2 (“Destination ObjectType List”) can be used for pasting clipboard data."
     },
     "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START",
@@ -732,14 +738,14 @@
     "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.START",
         "group": "infobox-text",
-        "value_de": "Dieser Abschnitt veranschaulicht den <b>globalen</b> <b>x0-overlay</b>-Modus. Ein Overlay-Modus beschreibt in der UI-Architektur, wie sekundäre Oberflächenebenen abgegrenzt, gestapelt und vom darunterliegenden Inhalt isoliert werden. Das <b>globale</b> <b>x0-overlay</b> wird direkt im Root-Viewport verankert und überlagert jeden aktiven <b>x0-screen</b>. Weitere vom Framework unterstützte Overlay-Typen werden in diesem Abschnitt nicht behandelt.",
-        "value_en": "This section illustrates the <b>global</b> <b>x0-overlay</b> mode. In UI architecture, the methodology of an overlay mode defines how secondary interface layers are scoped, stacked, and isolated from underlying content. The <b>global</b> <b>x0-overlay</b> attaches to the root viewport and renders above any active <b>x0-screen</b>. Although the framework supports additional overlay mechanisms, their implementation lies outside the scope of this demonstration."
+        "value_de": "Dieser Abschnitt veranschaulicht den <b>globalen x0-overlay-Modus</b>. Grundlegend beschreibt ein Overlay-Modus in einer UI-Architektur, wie <b>sekundäre Oberflächenebenen</b> abgegrenzt, gestapelt und getrennt voneinander behandelt werden. Das <b>globale x0-overlay</b> stellt hierbei die <b>oberste</b>, alle anderen <b>aktiven x0-screens</b> überlagernde Ebene dar und kann gezielt für <b>unterliegende</b> Objekt-abhängige Inhalte (z.B. Formulare) verwendet werden. Das <b>x0-framework</b> unterstützt weitere Overlay-Typen, welche im Abschnitt „Editierbare Templates“ einsehbar sind.",
+        "value_en": "This section illustrates the <b>global</b> <b>x0-overlay</b> mode. In UI architecture, the methodology of an overlay mode defines how <b>secondary interface layers</b> are scoped, stacked, and isolated from underlying content. The <b>global x0-overlay</b> attaches to the <b>root viewport</b> and renders above any <b>active x0-screen</b>. The <b>x0-framework</b> supports additional overlay mechanisms, which can be viewed in the “Editable Templates” section."
     },
     "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.OVERLAY.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Um den globalen Overlay-Screen in diesem Beispiel zu öffnen: 1. Daten in das Formular auf der linken Seite eingeben, 2. die Formulardaten (per Rechtsklick) in die Zwischenablage kopieren, 3. die Daten an die Tabelle auf der rechten Seite anhängen (Rechtsklick auf die Tabellen<b>kopfzeile</b> und Daten anhängen auswählen) und 4. per Rechtsklick auf eine mit Daten gefüllte Tabellen<b>zeile</b> klicken und Im Overlay bearbeiten auswählen.",
-        "value_en": "To open the global overlay screen in this example: 1. enter data into the form on the left side, 2. copy data from the form (right-click) to the clipboard, 3. append data to the table on the right (right-click on the table <b>header</b> and select <b>Append Data</b>), and 4. right-click on a data-containing table <b>row</b> and select <b>Edit in Overlay</b>."
+        "value_de": "Um den <b>globalen Overlay-Screen</b> in diesem Beispiel zu <b>öffnen</b>: 1. <b>Daten</b> in das Formular auf der linken Seite <b>eingeben</b>, 2. die <b>Formulardaten</b> (per Rechtsklick) <b>in die Zwischenablage kopieren</b>, 3. die <b>Zwischenablage-Daten</b> an die Tabelle auf der rechten Seite <b>anhängen</b> (Rechtsklick auf die Tabellen<b>kopfzeile</b> und <b>Daten anhängen</b> auswählen) und 4. per <b>Rechtsklick</b> auf eine mit Daten gefüllte Tabellen<b>zeile</b> klicken und <b>Im Overlay bearbeiten</b> auswählen.",
+        "value_en": "To open the <b>global overlay screen</b> in this example: 1. <b>enter data</b> into the form on the left side, 2. <b>copy data</b> from the form (<b>right-click</b>) to the clipboard, 3. <b>append data</b> to the table on the right (<b>right-click</b> on the table <b>header</b> and select <b>Append Data</b>), and 4. <b>right-click</b> on the data-containing table <b>row</b> and select <b>Edit in Overlay</b>."
     },
     "TXT.EXAMPLES.EDITABLE_TEMPLATES.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.INFOPARAGRAPH.START",
@@ -750,14 +756,14 @@
     "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Dieser Abschnitt zeigt zwei Komponenten, die das <b>x0-framework</b> auf seinem höchsten architektonischen Niveau demonstrieren. Das linke Beispiel hebt Objekte mit mehreren Ansichten hervor, die zur Laufzeit dynamisch umgeschaltet und neu gerendert werden können, während ihre saubere programmatische Abstraktionsschicht erhalten bleibt. Das rechte Beispiel veranschaulicht verschachtelte, voneinander abhängige Objekthierarchien über mehr als zwei Ebenen hinweg (Card → Tasklists → Tasks).",
-        "value_en": "This section showcases two components that demonstrate the <b>x0-framework</b> at its most advanced architectural level. The left example highlights objects with multiple views that can be dynamically switched and re-rendered at runtime while preserving their clean programmatic abstraction layer. The right example illustrates nested, dependent object hierarchies spanning more than two levels (Card → Tasklists → Tasks)."
+        "value_de": "Dieser Abschnitt beinhaltet zwei Komponenten, welche das <b>x0-framework</b> auf seinem <b>höchsten technischen Niveau</b> repräsentiert. Auf der linken Seite wird demonstriert, wie Objekte <b>in Laufzeit</b> zwischen unterschiedlichen <i>Viewports</i> unter Zuhilfenahme des Kontext-Menüs (hier zwischen Ansichts- und Editiermodus) wechseln (umschalten) können. Das rechte Beispiel veranschaulicht <b>verschachtelte, voneinander abhängige Objekthierarchien</b> über mehr als zwei Ebenen hinweg (Card → Tasklists → Tasks).",
+        "value_en": "This section showcases two components that demonstrate the <b>x0-framework</b> at its <b>most advanced technical level</b>. The left example highlights objects with <b>multiple views</b> that can be <b>dynamically switched</b> (using context menu functionality) and re-rendered <b>at runtime</b> while <b>preserving their clean programmatic abstraction</b> layer. The right example illustrates <b>nested, dependent object hierarchies</b> spanning more than two levels (Card → Tasklists → Tasks)."
     },
     "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2": {
         "id": "TXT.EXAMPLES.EDITABLE_TEMPLATES.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Elemente, die dem linken Beispiel hinzugefügt werden, unterstützen automatisch Paginierung. Icons können entweder vor dem Hinzufügen eines Elements zugewiesen werden oder nachdem es über das Rechtsklick-Kontextmenü in den Bearbeitungsmodus umgeschaltet wurde. Zusätzlich lassen sich alle Elemente gleichzeitig in den Bearbeitungsmodus umschalten – auch diejenigen, die aktuell nicht im Viewport sichtbar sind. Die zugrunde liegende Implementierung findet sich in <b>userObjExampleEditableItemContainer.js</b>.",
-        "value_en": "Items added to the left example automatically support pagination. Icons can be assigned either prior to adding an item or after switching it to edit mode via the right-click context menu. Additionally, all items can be switched to edit mode simultaneously—including those not currently visible in the viewport. Refer to <b>userObjExampleEditableItemContainer.js</b> for the underlying implementation."
+        "value_de": "Details im <b>Beispiel Referenzvideo</b>.",
+        "value_en": "Watch the <b>reference example video</b>."
     },
     "TXT.INTRODUCTION.CONTAINER_RIGHT.HEADER": {
         "id": "TXT.INTRODUCTION.CONTAINER_RIGHT.HEADER",
@@ -901,7 +907,7 @@
         "id": "TXT.BUTTON.EXAMPLE.TEMPLATE1.ADD_ITEM",
         "group": "button",
         "value_de": "Bestellungsanmerkung hinzufügen",
-        "value_en": "Add order remark"
+        "value_en": "Add Order Remark"
     },
     "TXT.TABCONTAINER.EXAMPLES_COPY_PASTE.DST_OBJECT_FORMLIST": {
         "id": "TXT.TABCONTAINER.EXAMPLES_COPY_PASTE.DST_OBJECT_FORMLIST",
@@ -1008,14 +1014,14 @@
     "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Ein besonders bemerkenswertes <b>x0-feature</b> ist die Sprachumschaltung in Echtzeit, mit der sich die gesamte Anzeigesprache der Anwendung im laufenden Betrieb und ohne Neuladen der Seite wechseln lässt. Sobald eine neue Sprache ausgewählt wird, aktualisieren sich alle Anwendungsobjekte, die lokalisierte Texte enthalten, automatisch mit den entsprechenden Übersetzungen. Derzeit werden Englisch und Deutsch unterstützt, während das Hinzufügen weiterer Sprachen kleinere programmatische Anpassungen an der Core-Implementierung erfordert.",
-        "value_en": "A particularly notable <b>x0-feature</b> is real-time language switching, which lets users change the entire application's display language on the fly without reloading the page. As soon as a new language is selected, all application objects containing localized text automatically re-render with the corresponding translations. English and German are currently supported, while adding additional languages requires minor programmatic adjustments to the core implementation."
+        "value_de": "Ein bemerkenswertes <b>x0-feature</b> ist die <b>Sprachumschaltung zur Laufzeit</b>, mit der sich die <b>gesamte Anzeigesprache</b> der Anwendung <b>ohne Neuladen der Seite</b> und <b>ohne jegliche Serverkommunikation</b> umschalten lässt. Sobald eine <b>neue Sprache ausgewählt wird</b>, aktualisieren sich <b>alle Anwendungsobjekte</b>, die lokalisierte Texte enthalten, <b>automatisch mit den entsprechenden Übersetzungen</b>. Derzeit werden <b>Englisch</b> und <b>Deutsch</b> unterstützt, während das Hinzufügen weiterer Sprachen <b>kleinere programmatische Anpassungen</b> an der Core-Implementierung erfordert.",
+        "value_en": "A notable <b>x0-feature</b> is <b>real-time language switching</b>, which lets users change the <b>entire application's display language</b> on the fly <b>without reloading the page</b>. As soon as a <b>new language</b> is selected, <b>all application objects</b> containing localized text <b>automatically re-render</b> with the corresponding translations. <b>English</b> and <b>German</b> are currently supported natively, while adding additional languages requires <b>minor programmatic adjustments</b> to the core implementation."
     },
     "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2": {
         "id": "TXT.SYSTEMSETTINGS.LANGUAGE.INFOPARAGRAPH.PARAGRAPH2",
         "group": "infobox-text",
-        "value_de": "Um die Sprache zu wechseln, im untenstehenden Dropdown-Menü eine Option auswählen und anschließend auf die Schaltfläche <b>Sprache umstellen</b> klicken.",
-        "value_en": "To switch the language, select an option from the dropdown menu below and click the <b>Set language</b> button."
+        "value_de": "Um die Sprache zu wechseln, <b>im untenstehenden Dropdown-Menü eine Option auswählen</b> und anschließend auf die Schaltfläche <b>Sprache umstellen</b> klicken.",
+        "value_en": "To switch the language, <b>select an option from the dropdown menu below</b> and click the <b>Set language</b> button."
     },
     "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START": {
         "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.START",
@@ -1026,8 +1032,8 @@
     "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.SYSTEMSETTINGS.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Der Bereich „System Settings“ simuliert eine Konfigurationsoberfläche, um zu demonstrieren, wie eigene, programmatisch umgesetzte <b>x0-classes</b> dynamische (zur Laufzeit anpassbare) Objekte darstellen. Es handelt sich hierbei nur um eine virtuelle Demonstration – es werden keine echten Systemeinstellungen verwaltet oder gespeichert.",
-        "value_en": "The “System Settings” section simulates an application configuration interface to demonstrate how custom, programmatically built <b>x0-classes</b> can produce dynamic (runtime-modifiable) user interfaces. Because this is a virtual demonstration only, no actual system settings are managed or persisted here."
+        "value_de": "Der Bereich „System Einstellungen“ hebt anhand eines <b>virtuellen System-Einstellungs-Bereichs</b> die Stärken <b>programmatisch umgesetzter UI-Komponenten</b>, speziell die Verwendung des <b>dynamischen x0-grid</b> Systems hervor. Hierbei werden <b>keine echten Systemeinstellungen</b> verwaltet oder gespeichert.",
+        "value_en": "The “System Settings” section simulates an <b>application configuration interface</b> to demonstrate how <b>custom, programmatically</b> built <b>x0-classes</b> can efficiently produce dynamic <b>runtime-modifiable</b> user interfaces by utilizing the <b>x0-grid</b> system. Because this is a virtual demonstration only, <b>no actual system settings</b> are managed or persisted here."
     },
     "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START": {
         "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.START",
@@ -1038,13 +1044,13 @@
     "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1": {
         "id": "TXT.EXAMPLES.DRAGDROP.INFOPARAGRAPH.PARAGRAPH1",
         "group": "infobox-text",
-        "value_de": "Das <b>x0-feature</b> <b>drag-and-drop</b> wurde bereits vorbereitet; aus strategischen Gründen wurde dessen Implementierung jedoch zurückgestellt, voraussichtluch wird das feature in <b>x0-version 1.2</b> zur Verfügung stehen.",
-        "value_en": "The <b>x0-feature</b> <b>drag-and-drop</b> has already been prepared, but a strategic decision was made to defer its implementation until the <b>x0-generic-data-abstraction-layer</b> is completed in <b>x0-version 1.2</b>."
+        "value_de": "Das <b>x0-feature</b> <b>drag-and-drop</b> ist nahezu fertiggestellt, aus strategischen Gründen wurde dessen finale Implementierung jedoch zurückgestellt. Voraussichtluch wird das feature in <b>x0-version 1.2</b> zur Verfügung stehen.",
+        "value_en": "The <b>x0-feature</b> <b>drag-and-drop</b> is neraly finished, but a strategic decision was made to defer its final implementation. The feature is expected to be included in <b>x0-version 1.2</b>."
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.THEME": {
         "id": "TXT.SYSTEMSETTINGS.SYSTEM.THEME",
         "group": "sys-setting",
-        "value_de": "Anzeige-Theme",
+        "value_de": "Anzeige-Layout",
         "value_en": "Display-Theme"
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.DEBUGLEVEL": {
@@ -1273,8 +1279,8 @@
     "TXT.NOTIFYMSG.SAVE_SYSTEMSETTINGS": {
         "id": "TXT.NOTIFYMSG.SAVE_SYSTEMSETTINGS",
         "group": "notify-indicator",
-        "value_de": "Systemeinstellungen speichern",
-        "value_en": "Save System Settings"
+        "value_de": "Systemeinstellungen erfolgreich gespeichert",
+        "value_en": "System Settings successfully saved"
     },
     "TXT.SYSTEMSETTINGS.SYSTEM.PULLDOWN_OPT.SAVE.SYSTEM": {
         "id": "TXT.SYSTEMSETTINGS.SYSTEM.PULLDOWN_OPT.SAVE.SYSTEM",
@@ -1462,8 +1468,8 @@
         "value_de": "Vertrag akzeptieren",
         "value_en": "Accept Contract"
     },
-    "TXT.BUTTON.EXAMPLE.WIZARD.SUBMIT_FINALLY": {
-        "id": "TXT.BUTTON.EXAMPLE.WIZARD.SUBMIT_FINALLY",
+    "TXT.BUTTON.EXAMPLE.WIZARD.SUBMIT_DATA": {
+        "id": "TXT.BUTTON.EXAMPLE.WIZARD.SUBMIT_DATA",
         "group": "button",
         "value_de": "Bestellung kostenpflichtig übermitteln",
         "value_en": "Submit order (charges apply)"
@@ -2560,10 +2566,40 @@
         "value_de": "Personalfragebogen speichern",
         "value_en": "Save Personnel Questionnaire"
     },
-    "TXT.NOTIFYMSG.SAVE_WORKER_DATA": {
-        "id": "TXT.NOTIFYMSG.SAVE_WORKER_DATA",
+    "TXT.NOTIFYMSG.SAVE_PERSONNEL_QUESTIONNAIRE_DATA": {
+        "id": "TXT.NOTIFYMSG.SAVE_PERSONNEL_QUESTIONNAIRE_DATA",
         "group": "notify-indicator",
         "value_de": "Personalfragebogen wird gespeichert",
         "value_en": "Saving personnel questionnaire"
+    },
+    "TXT.NOTIFYMSG.SAVE_WIZARD_DATA": {
+        "id": "TXT.NOTIFYMSG.SAVE_WIZARD_DATA",
+        "group": "notify-indicator",
+        "value_de": "Bestelldaten werden gesendet",
+        "value_en": "Sending Order Data"
+    },
+    "TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.INCOMING": {
+        "id": "TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.INCOMING",
+        "group": "notify-indicator",
+        "value_de": "Eingehend",
+        "value_en": "Incoming"
+    },
+    "TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.LANDED": {
+        "id": "TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.LANDED",
+        "group": "notify-indicator",
+        "value_de": "Gelandet",
+        "value_en": "Landed"
+    },
+    "TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.DELAYED": {
+        "id": "TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.DELAYED",
+        "group": "notify-indicator",
+        "value_de": "Verspätet",
+        "value_en": "Delayed"
+    },
+    "TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.CANCELED": {
+        "id": "TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.CANCELED",
+        "group": "notify-indicator",
+        "value_de": "Abgesagt",
+        "value_en": "Canceled"
     }
 }
