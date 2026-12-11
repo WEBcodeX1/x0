@@ -361,8 +361,6 @@ sysBaseObject.prototype.getObjectDataRecursive = function()
     if (typeof this.RuntimeGetDataFunc === 'function') {
         getObjectDataRecursiveResultData[this.ObjectID] = {
             "ObjectType": this.ObjectType,
-            "ParentObject": this.ParentObject,
-            "ParentDataObject": getObjectDataRecursiveParentDataObject,
             "KeyID": this.KeyID,
             "ObjectValue": this.RuntimeGetDataFunc()
         }
