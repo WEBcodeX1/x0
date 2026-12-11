@@ -24,7 +24,7 @@ function sysObjAsyncNotifyIndicator()
 
     this.ObjectID         = 'SYSGlobalAsyncNotifyIndicator';
 
-    this.zIndex           = 100;
+    this.zIndex           = 400;
 
     this.init();
 }

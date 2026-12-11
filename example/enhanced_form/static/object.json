@@ -1,194 +1,260 @@
 {
-	"HostingNewHostsSelectedUser": {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
+	"Link1":
+	{
+		"Type": "Link",
+		"Attributes": {
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-network-wired",
+			"TextID": "TXT.MENU.EXAMPLE_ENHANCED_FORM.SCREEN1",
+			"Action": "switchscreen",
+			"ScreenID": "Screen1"
+		}
+	},
+
+	"SwitchLanguageContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row p-2 m-0 bg-dark-subtle rounded"
+		}
+	},
+
+	"SwitchLanguageSelect":
+	{
+		"Type": "LanguageSwitch",
+		"Attributes": {
+			"Style": "row p-0 m-0",
+			"CtrLeftStyle": "col p-1 m-0 col-md-7",
+			"CtrRightStyle": "col p-1 m-0 col-md-5",
+			"ButtonStyle": "btn btn-secondary w-100",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.BUTTON.SWITCH_LANGUAGE"
+		}
+	},
+
+	"HostingNewHostsMainRow":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row"
+		}
+	},
+
+	"HostingNewHostsColLeft":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-6"
+		}
+	},
+
+	"HostingNewHostsColRight":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col-md-6"
+		}
+	},
+
+	"HostingNewHostsCardContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "card"
+		}
+	},
+
+	"HostingNewHostsHeaderContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "card-header"
+		}
+	},
+
+	"HostingNewHostsHeaderContainerRow":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row p-0 m-0"
+		}
+	},
+
+	"HostingNewHostsHeaderContainerColHeader":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-9"
+		}
+	},
+
+	"HostingNewHostsHeaderContainerColIcon":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-3 p-0 pe-1 h1 fw-bold text-end text-primary-emphasis",
+			"Value": "<i class=\"fa-solid fa-network-wired\">"
+		}
+	},
+
+	"HostingNewHostsHeader":
+	{
+		"Type": "SQLText",
+		"Attributes": {
+			"DOMType": "h1",
+			"Style": "text-primary-emphasis",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.MAIN_CARD_HEADER"
+		}
+	},
+
+	"HostingNewHostsBodyContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "card-body"
+		}
+	},
+
+	"HostingNewHostsSelectedUser":
+	{
 		"Type": "FormfieldList",
 		"Attributes": {
-			"HiddenFields": [
-				"UserID"
+			"Style": "card border border-dark-subtle border-2 p-3",
+			"ObjectIDs": [
+				"UserNameLabel",
+				"UserName",
+				"UserSurenameLabel",
+				"UserSurename",
+				"DomainPulldownLabel",
+				"DomainPulldown"
 			],
-			"Sections": [
-				{
-					"ID": "User",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n6",
-						"HeaderIcon": "fa-solid fa-user",
-						"HeaderTextID": "TXT.HostingNewFormUserSection.Header",
-						"SubHeaderTextID": "TXT.HostingNewFormUserSection.SubHeader"
-					},
-					"Formfields": [
-						"UserNameDescr",
-						"UserName",
-						"UserSurenameDescr",
-						"UserSurename"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 4,
-					"ColStyle": "col-md-6",
-					"ColAfterElements": 2
-				}
-			]
+			"RowStyle": "row",
+			"RowAfterElements": [ 4, 2 ],
+			"ColAfterElements": 2,
+			"ColStyle": [ "col-md-6 p-2", "col-md-6 p-2", "col-md-12 p-2" ]
 		}
 	},
 
-	"UserNameDescr": {
-		"Type": "Formfield",
+	"UserNameLabel":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.HostingNewForm.UserNameDescr"
+			"Style": "h5 p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.LABEL.USER_NAME"
 		}
 	},
 
-	"UserName": {
-		"Type": "Formfield",
+	"UserName":
+	{
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Disabled": true,
 			"Value": "Henry",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
-	"UserSurenameDescr": {
-		"Type": "Formfield",
+	"UserSurenameLabel":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.HostingNewForm.UserSurenameDescr"
+			"Style": "h5 p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-user-tag",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.LABEL.USER_SURENAME"
 		}
 	},
 
-	"UserSurename": {
-		"Type": "Formfield",
+	"UserSurename":
+	{
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Disabled": true,
 			"Value": "Miller",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
-	"UserID": {
-		"Type": "Formfield",
+	"DomainPulldownLabel":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "hidden",
-			"Value": "webcodex"
+			"Style": "h5 p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-globe",
+			"TextStyle": "required",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.LABEL.DOMAIN"
 		}
 	},
 
-	"HostingNewHostsSelectedDomain": {
-		"Type": "FormfieldList",
+	"DomainPulldown":
+	{
+		"Type": "FormfieldPulldown",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "Domain",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n8",
-						"HeaderIcon": "fa-solid fa-building",
-						"HeaderTextID": "TXT.HostingNewFormDomainSection.Header",
-						"SubHeaderTextID": "TXT.HostingNewFormDomainSection.SubHeader"
-					},
-					"Formfields": [
-						"DomainPulldownDescr",
-						"DomainPulldown"
-					],
-					"RowStyle": "row mb-4",
-					"RowAfterElements": 2,
-					"ColStyle": "col-md-12"
-				}
-			]
-		}
-	},
-
-	"DomainPulldownDescr": {
-		"Type": "Formfield",
-		"Attributes": {
-			"Type": "label",
-			"Style": "required",
-			"TextID": "TXT.HostingNewForm.DomainPDDescr"
-		}
-	},
-
-	"DomainPulldown": {
-		"Type": "FormField",
-		"Attributes": {
-			"Type": "pulldown",
 			"Style": "form-select w-100",
 			"Options": [
 				{
 					"TextID": "TXT.ID.DOMAIN1",
-					"Value": "domain1.com",
+					"Value": "your-tld-domain1.com",
 					"Default": true
 				},
 				{
 					"TextID": "TXT.ID.DOMAIN2",
-					"Value": "domain2.com"
+					"Value": "your-tld-domain2.org"
 				},
 				{
 					"TextID": "TXT.ID.DOMAIN3",
-					"Value": "domain3.com"
+					"Value": "your-tld-domain3.io"
 				}
 			]
 		}
 	},
 
-	"HostingNewHost": {
+	"SeparatorImg1":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/form-separator-arrow.png"
+		}
+	},
+
+	"HostingNewHostRecord":
+	{
 		"Type": "FormfieldList",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "RecordMainProperties",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n8",
-						"HeaderIcon": "fa-solid fa-globe",
-						"HeaderTextID": "TXT.HostingNewFormHostSectionMainProps.Header",
-						"SubHeaderTextID": "TXT.HostingNewFormHostSectionMainProps.SubHeader"
-					},
-					"Formfields": [
-						"RecordNameDescr",
-						"RecordName",
-						"RecordTypeDescr",
-						"RecordType",
-						"RecordValueDescr",
-						"RecordValue"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": [ 4, 2 ],
-					"ColStyle": [
-						"col-md-6",
-						"col-md-6",
-						"col-md-12"
-					],
-					"ColAfterElements": 2
-				},
-				{
-					"ID": "RecordAdditionalProperties",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n8",
-						"HeaderIcon": "fa-regular fa-clock",
-						"HeaderTextID": "TXT.HostingNewFormHostSectionAdditionalProps.Header",
-						"SubHeaderTextID": "TXT.HostingNewFormHostSectionAdditionalProps.SubHeader"
-					},
-					"Formfields": [
-						"RecordTTLDescr",
-						"RecordTTL",
-						"RecordPriorityDescr",
-						"RecordPriority"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 4,
-					"ColStyle": "col-md-6",
-					"ColAfterElements": 2
-				}
+			"Style": "card border border-dark-subtle border-2 p-3 m-0",
+			"ObjectIDs": [
+				"RecordNameLabel",
+				"RecordName",
+				"RecordTypeLabel",
+				"RecordType",
+				"RecordValueLabel",
+				"RecordValue",
+				"RecordTTLLabel",
+				"RecordTTL",
+				"RecordPriorityLabel",
+				"RecordPriority"
+			],
+			"RowStyle": "row",
+			"RowAfterElements": [ 4, 2 ],
+			"ColAfterElements": 2,
+			"ColStyle": [
+				"col-md-6 p-2",
+				"col-md-6 p-2",
+				"col-md-12 p-2",
+				"col-md-6 p-2",
+				"col-md-6 p-2"
 			],
 			"GroupValidate": [
 				{
-					"ValidateErrorTextID": "TXT.VALIDATE.RECORD-RDATA",
+					"ValidateErrorTextID": "TXT.VALIDATE.RECORD_RDATA",
 					"FunctionRef": "DNSRecordValuePlusType",
 					"ObjectIDs": [
 						"RecordType",
@@ -200,75 +266,81 @@
 		}
 	},
 
-	"HostDNSRecordErrorContainer": {
+	"HostDNSRecordErrorContainer":
+	{
 		"Type": "ErrorContainer",
 		"Attributes": {
 		}
 	},
 
-	"RecordNameDescr": {
-		"Type": "Formfield",
+	"RecordNameLabel":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"Style": "required",
-			"TextID": "TXT.HostingNewForm.RecordNameDescr"
+			"Style": "h5 p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-barcode",
+			"TextStyle": "required",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.LABEL.RECORD_NAME"
 		}
 	},
 
-	"RecordName": {
-		"Type": "Formfield",
+	"RecordName":
+	{
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Style": "form-control mb-1 p-1 w-100",
 			"ValidateRef": "DNSRecordName",
-			"ValidateErrorTextID": "TXT.VALIDATE.RECORD-NAME",
-			"Placeholder": "www"
+			"ValidateErrorTextID": "TXT.VALIDATE.RECORD_NAME",
+			"Placeholder": "www1"
 		}
 	},
 
-	"RecordTypeDescr": {
-		"Type": "Formfield",
+	"RecordTypeLabel":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"Style": "required",
-			"TextID": "TXT.HostingNewForm.RecordTypeDescr"
+			"Style": "h5 p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-file",
+			"TextStyle": "required",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.LABEL.RECORD_TYPE"
 		}
 	},
 
-	"RecordType": {
-		"Type": "Formfield",
+	"RecordType":
+	{
+		"Type": "FormfieldPulldown",
 		"Attributes": {
-			"Type": "pulldown",
 			"Style": "form-select w-100",
 			"Options": [
 				{
-					"TextID": "TXT.PULLDOWN.RECORD-TYPE.A",
+					"TextID": "TXT.PULLDOWN.RECORD_TYPE.A",
 					"Value": "A",
 					"Default": true
 				},
 				{
-					"TextID": "TXT.PULLDOWN.RECORD-TYPE.AAAA",
+					"TextID": "TXT.PULLDOWN.RECORD_TYPE.AAAA",
 					"Value": "AAAA"
 				},
 				{
-					"TextID": "TXT.PULLDOWN.RECORD-TYPE.CNAME",
+					"TextID": "TXT.PULLDOWN.RECORD_TYPE.CNAME",
 					"Value": "CNAME"
 				},
 				{
-					"TextID": "TXT.PULLDOWN.RECORD-TYPE.MX",
+					"TextID": "TXT.PULLDOWN.RECORD_TYPE.MX",
 					"Value": "MX"
 				},
 				{
-					"TextID": "TXT.PULLDOWN.RECORD-TYPE.TXT",
+					"TextID": "TXT.PULLDOWN.RECORD_TYPE.TXT",
 					"Value": "TXT"
 				},
 				{
-					"TextID": "TXT.PULLDOWN.RECORD-TYPE.SRV",
+					"TextID": "TXT.PULLDOWN.RECORD_TYPE.SRV",
 					"Value": "SRV"
 				}
 			],
-			"OnChange": {
-				"ObjectID": "RecordPriority",
+			"OnChange":
+			{
+				"ObjectID": "HostingNewHostRecordRecordPriority",
 				"EnableOnValues": [
 					"MX"
 				],
@@ -283,38 +355,45 @@
 		}
 	},
 
-	"RecordValueDescr": {
-		"Type": "Formfield",
+	"RecordValueLabel":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"Style": "required",
-			"TextID": "TXT.HostingNewForm.RecordValueDescr"
+			"Style": "h5 p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-table",
+			"TextStyle": "required",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.LABEL.RECORD_VALUE"
 		}
 	},
 
-	"RecordValue": {
-		"Type": "Formfield",
+	"RecordValue":
+	{
+		"Type": "FormfieldTextarea",
 		"Attributes": {
-			"Type": "textarea",
 			"Style": "form-control mb-1 p-1 w-100",
 			"Rows": 2,
 			"Placeholder": "1.1.1.1",
 			"ValidateNullable": false,
-			"ValidateErrorTextID": "TXT.VALIDATE.RECORD-VALUE"
+			"ValidateErrorTextID": "TXT.VALIDATE.RECORD_VALUE"
 		}
 	},
 
-	"RecordTTLDescr": {
-		"Type": "Formfield",
+	"RecordTTLLabel":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.HostingNewForm.RecordTTLDescr"
+			"Style": "h5 p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-clock",
+			"TextStyle": "required",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.LABEL.RECORD_TTL"
 		}
 	},
 
-	"RecordTTL": {
-		"Type": "Formfield",
-		"Attributes": {
+	"RecordTTL":
+	{
+		"Type": "FormfieldText",
+		"Attributes":
+		{
 			"Type": "number",
 			"Style": "form-control mb-1 p-1 w-100",
 			"Min": 1,
@@ -322,22 +401,27 @@
 			"Number": true,
 			"ValidateNullable": true,
 			"ValidateRef": "MinMax",
-			"ValidateErrorTextID": "TXT.VALIDATE.RECORD-TTL",
+			"ValidateErrorTextID": "TXT.VALIDATE.RECORD_TTL",
 			"Placeholder": "0"
 		}
 	},
 
-	"RecordPriorityDescr": {
-		"Type": "Formfield",
+	"RecordPriorityLabel":
+	{
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.HostingNewForm.RecordPriorityDescr"
+			"Style": "h5 p-1 w-100 text-primary-emphasis",
+			"IconStyle": "fa-solid fa-up-down",
+			"TextStyle": "required",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.LABEL.RECORD_PRIORITY"
 		}
 	},
 
-	"RecordPriority": {
-		"Type": "Formfield",
-		"Attributes": {
+	"RecordPriority":
+	{
+		"Type": "FormfieldText",
+		"Attributes":
+		{
 			"Type": "number",
 			"Style": "form-control mb-1 p-1 w-100",
 			"Min": 1,
@@ -346,38 +430,42 @@
 			"Disabled": true,
 			"ValidateNullable": true,
 			"ValidateRef": "MinMax",
-			"ValidateErrorTextID": "TXT.VALIDATE.RECORD-PRIORITY",
+			"ValidateErrorTextID": "TXT.VALIDATE.RECORD_PRIORITY",
 			"Placeholder": "0"
 		}
 	},
 
-	"HostingNewHostAddHostButton": {
+	"HostingNewHostAddHostButton":
+	{
 		"Type": "ButtonInternal",
 		"Attributes": {
 			"Style": "btn btn-secondary w-100 mb-3",
-			"IconStyle": "fa-solid fa-circle-arrow-down",
-			"TextID": "TXT.HOSTINGNEWHOSTS.BUTTON.ADDHOST",
+			"IconStylePost": "fa-solid fa-circle-arrow-right",
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.BUTTON.ADDHOST",
 			"Action": "append",
-			"SrcDataObject": "HostingNewHost",
+			"SrcDataObject": "HostingNewHostRecord",
 			"DstDataObject": "HostingNewHostsList",
 			"Validate": {
 				"Formlists":[
-					"HostingNewHost"
+					"HostingNewHostRecord"
 				]
 			}
 		}
 	},
 
-	"HostingNewHostsListContainer": {
-		"Type": "Div",
+	"HostingNewHostsListContainer":
+	{
+		"Type": "DivUnique",
 		"Attributes": {}
 	},
 
-	"HostingNewHostsList": {
+	"HostingNewHostsList":
+	{
 		"Type": "List",
-		"Attributes": {
-			"Style": "border border-dark border-3 rounded-top rounded-bottom",
-			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom",
+		"Attributes":
+		{
+			"Style": "p-2",
+			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom border-dark-subtle",
 			"RowCount": 5,
 			"RowsSelectable": true,
 			"Navigation": true,
@@ -385,49 +473,53 @@
 			"Columns": [
 				{
 					"ID": "RecordName",
-					"HeaderTextID": "TXT.HOSTINGNEWHOSTS.LIST.COL.RECNAME",
-					"HeaderStyle": "col-md-3 p-3 border-end"
+					"HeaderTextID": "TXT.EXAMPLE_ENHANCED_FORM.LIST.COL.RECNAME",
+					"HeaderStyle": "col-md-3 m-0 p-3 border-end border-dark-subtle text-primary-emphasis h5",
+					"HeaderIconStyle": "fa-solid fa-barcode"
 				},
 				{
 					"ID": "RecordType",
-					"HeaderTextID": "TXT.HOSTINGNEWHOSTS.LIST.COL.RECTYPE",
-					"HeaderStyle": "col-md-2 p-3 border-end"
+					"HeaderTextID": "TXT.EXAMPLE_ENHANCED_FORM.LIST.COL.RECTYPE",
+					"HeaderStyle": "col-md-2 m-0 p-3 border-end border-dark-subtle text-primary-emphasis h5",
+					"HeaderIconStyle": "fa-solid fa-file"
 				},
 				{
 					"ID": "RecordValue",
-					"HeaderTextID": "TXT.HOSTINGNEWHOSTS.LIST.COL.RECVALUE",
-					"HeaderStyle": "col-md-4 p-3 border-end"
+					"HeaderTextID": "TXT.EXAMPLE_ENHANCED_FORM.LIST.COL.RECVALUE",
+					"HeaderStyle": "col-md-4 m-0 p-3 border-end border-dark-subtle text-primary-emphasis h5",
+					"HeaderIconStyle": "fa-solid fa-table"
 				},
 				{
 					"ID": "RecordTTL",
-					"HeaderTextID": "TXT.HOSTINGNEWHOSTS.LIST.COL.RECTTL",
-					"HeaderStyle": "col-md-2 p-3 border-end"
+					"HeaderTextID": "TXT.EXAMPLE_ENHANCED_FORM.LIST.COL.RECTTL",
+					"HeaderStyle": "col-md-2 m-0 p-3 border-end border-dark-subtle text-primary-emphasis h5",
+					"HeaderIconStyle": "fa-solid fa-clock"
 				},
 				{
 					"ID": "RecordPriority",
-					"HeaderTextID": "TXT.HOSTINGNEWHOSTS.LIST.COL.RECPRIO",
-					"HeaderStyle": "col-md-1 p-3"
+					"HeaderTextID": "TXT.EXAMPLE_ENHANCED_FORM.LIST.COL.RECPRIO",
+					"HeaderStyle": "col-md-1 m-0 p-3 border-end text-primary-emphasis h5"
 				}
 			],
 			"RowStyle": "row m-0 border-bottom",
 			"RowAfterElements": 5,
 			"ColStyle": [
-				"col-md-3 p-3 border-end",
-				"col-md-2 p-3 border-end",
-				"col-md-4 p-3 border-end",
-				"col-md-2 p-3 border-end",
+				"col-md-3 p-3 border-end border-dark-subtle",
+				"col-md-2 p-3 border-end border-dark-subtle",
+				"col-md-4 p-3 border-end border-dark-subtle",
+				"col-md-2 p-3 border-end border-dark-subtle",
 				"col-md-1 p-3"
 			],
 			"ContextMenuItems": [
 				{
 					"ID": "RemoveSingle",
-					"TextID": "TXT.CONTEXTMENU.REMOVE-ITEM-SINGLE",
+					"TextID": "TXT.CONTEXTMENU.REMOVE_ITEM_SINGLE",
 					"IconStyle": "fa-regular fa-trash-can",
 					"InternalFunction": "remove"
 				},
 				{
 					"ID": "RemoveSelected",
-					"TextID": "TXT.CONTEXTMENU.REMOVE-ITEM-SELECTED",
+					"TextID": "TXT.CONTEXTMENU.REMOVE_ITEM_SELECTED",
 					"IconStyle": "fa-regular fa-trash-can",
 					"InternalFunction": "remove-selected"
 				}
@@ -436,27 +528,29 @@
 		}
 	},
 
-	"HostingNewHostsListErrorContainer": {
+	"HostingNewHostsListErrorContainer":
+	{
 		"Type": "ErrorContainer",
 		"Attributes": {
 		}
 	},
 
-	"HostingNewHostsSubmit": {
+	"HostingNewHostsSubmit":
+	{
 		"Type": "Button",
-		"Attributes": {
-			"TextID": "TXT.HOSTINGNEWHOSTS.BUTTON.SUBMIT",
+		"Attributes":
+		{
+			"TextID": "TXT.EXAMPLE_ENHANCED_FORM.BUTTON.SUBMIT",
 			"Style": "btn btn-primary w-100 mt-3",
 			"IconStyle": "fa-solid fa-square-check",
-			"OnClick": "/python/not-working.py",
+			"OnClick": "/python/SaveDNSZoneData.py",
 			"SrcDataObjects": [
 				"HostingNewHostsSelectedUser",
-				"HostingNewHostsSelectedDomain",
 				"HostingNewHostsList"
 			],
 			"Notify": {
-				"ID": "NewDomainHostsRequest",
-				"DisplayHeaderID": "TXT.HOSTINGNEWHOSTS.SUBMITDATA"
+				"ID": "DNSZoneCreate",
+				"DisplaySuccess": "TXT.EXAMPLE_ENHANCED_FORM.SUBMITDATA"
 			}
 		}
 	}

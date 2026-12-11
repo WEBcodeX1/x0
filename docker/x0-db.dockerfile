@@ -1,5 +1,4 @@
 FROM ubuntu:26.04
-MAINTAINER Claus Prüfer
 
 ARG DEBIAN_FRONTEND=noninteractive
 
@@ -24,6 +23,7 @@ CMD /root/start-postgresql.sh
 
 EXPOSE 5432
 
-LABEL org.opencontainers.image.source=https://github.com/WEBcodeX1/x0
-LABEL org.opencontainers.image.description="x0 docker container image - database component"
+LABEL org.opencontainers.image.source=https://ghcr.io/webcodex1/x0-db:latest
+LABEL org.opencontainers.image.description="x0 Docker Container Image - Database Component"
+LABEL org.opencontainers.image.maintainer="Claus Prüfer"
 LABEL org.opencontainers.image.licenses=AGPL-3.0-or-later

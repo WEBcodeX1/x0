@@ -73,7 +73,7 @@ sysPagination.prototype.render = function()
                     "DOMType": "a",
                     "Style": "page-link",
                     "IconStyle": "fa-solid fa-angle-left",
-                    "TextID": "TXT.BUTTON.LEFT"
+                    "TextID": "TXT.SYS.PAGINATION.BUTTON_LEFT"
                 }
             }
         ]
@@ -94,7 +94,7 @@ sysPagination.prototype.render = function()
                     "DOMType": "a",
                     "Style": "page-link",
                     "IconStylePost": "fa-solid fa-angle-right",
-                    "TextID": "TXT.BUTTON.RIGHT"
+                    "TextID": "TXT.SYS.PAGINATION.BUTTON_RIGHT"
                 }
             }
         ]
@@ -144,14 +144,22 @@ sysPagination.prototype.render = function()
     let ObjDefs = [
         {
             "id": this.ObjectID + "PagesSumCol",
-            "SysObject": new sysObjDiv(),
+            "SysObject": new sysObjDivUnique(),
             "JSONAttributes": {
                 "Style": "col"
             },
             "ObjectDefs": [
                 {
+                    "id": this.ObjectID + "PagesSumDescr",
+                    "SysObject": new sysObjSQLText(),
+                    "JSONAttributes": {
+                        "Style": "text-body-secondary mb-0 pe-1 float-start",
+                        "TextID": "TXT.SYS.PAGINATION.PAGE_DESCRIPTION"
+                    }
+                },
+                {
                     "id": this.ObjectID + "PagesSumTxt",
-                    "SysObject": new sysObjDiv(),
+                    "SysObject": new sysObjDivUnique(),
                     "JSONAttributes": {
                         "DOMType": "p",
                         "Style": "text-body-secondary mb-0",

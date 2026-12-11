@@ -94,7 +94,10 @@ sysScreen.prototype.setupObject = function(ObjectID, HierarchyObject, HierarchyL
     {
         const Key = Object.keys(ObjectItem)[0];
         const SkeletonItem = ObjectItem[Key];
-        let JSONConfig = sysFactory.DataObject.XMLRPCResultData[Key];
+
+        let JSONConfig = structuredClone(
+            sysFactory.DataObject.XMLRPCResultData[Key]
+        );
 
         //console.debug('::setupObject ParamObjectID:%s ProcessObjectKey:%s JSONConfig:%o', ObjectID, Key, JSONConfig);
 
@@ -114,7 +117,7 @@ sysScreen.prototype.setupObject = function(ObjectID, HierarchyObject, HierarchyL
             AddHierarchyObject.Level = HierarchyLevel;
             AddHierarchyObject.ScreenObject = this;
 
-            AddHierarchyObject.ParentID = SkeletonItem.ElementID === undefined ? SkeletonItem.RefID : SkeletonItem.ElementID;
+            AddHierarchyObject.ParentID = (SkeletonItem.ElementID === undefined) ? SkeletonItem.RefID : SkeletonItem.ElementID;
 
             console.debug('::setupObject ObjectID:%s ParentID:%s', Key, AddHierarchyObject.ParentID);
 
@@ -187,7 +190,7 @@ sysScreen.prototype.configObjectInstance = function(JSONConfig)
     const JSONConfigRef = sysFactory.DataObject.XMLRPCResultData[JSONConfig.InstanceOf];
     const AttributesOverwrite = JSONConfig.AttributesOverwrite;
 
-    console.debug('AttributesOverwrite:%o', AttributesOverwrite);
+    console.debug('::sysScreen configObjectInstance() AttributesOverwrite:%o', AttributesOverwrite);
 
     if (AttributesOverwrite !== undefined) {
         for (AttrOverwriteKey in AttributesOverwrite)
@@ -198,7 +201,17 @@ sysScreen.prototype.configObjectInstance = function(JSONConfig)
             }
         }
     }
-    return sysMergeObjects(JSONConfig, JSONConfigRef);
+
+    const MergedAttributes = sysMergeObjects(
+        JSONConfigRef.Attributes,
+        JSONConfig.Attributes
+    );
+    JSONConfig.Attributes = MergedAttributes;
+    JSONConfig.Type = JSONConfigRef.Type;
+
+    console.debug('::sysScreen configObjectInstance() final JSONConfig:%o', JSONConfig);
+
+    return JSONConfig;
 }
 
 

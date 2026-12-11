@@ -35,7 +35,7 @@ sysButtonActionProcessor.prototype.executeAction = function(Attributes)
 
     if (!Action) return;
 
-    console.debug('::ButtonActionProcessor executeAction Action:%s Conf:%o', Action, Attributes);
+    console.debug('::ButtonActionProcessor executeAction() Action:%s Conf:%o', Action, Attributes);
 
     let DstObject;
     try {
@@ -45,8 +45,9 @@ sysButtonActionProcessor.prototype.executeAction = function(Attributes)
         DstObject = undefined;
     }
 
-    switch (Action) {
+    console.log('::ButtonActionProcessor executeAction() Action:%s', Action);
 
+    switch (Action) {
         case 'set':
             try {
                 const SrcObj = sysFactory.getObjectByID(Attributes.SrcDataObject);
@@ -54,7 +55,7 @@ sysButtonActionProcessor.prototype.executeAction = function(Attributes)
                 DstObj.setObjectData(SrcObj.getObjectData());
             }
             catch(err) {
-                console.log('::ButtonActionProcessor set error:%s', err);
+                console.log('::ButtonActionProcessor executeAction() set error:%s', err);
             }
             break;
 
@@ -110,7 +111,7 @@ sysButtonActionProcessor.prototype.executeAction = function(Attributes)
                 const ScreenObj = sysFactory.getScreenByID(Attributes.DstScreenID);
                 ScreenObj.HierarchyRootObject.processReset();
             }
-            sysFactory.switchScreen(Attributes.DstScreenID);
+            sysFactory.switchScreen(Attributes.ScreenID);
             break;
 
         case 'setglobalvar':
@@ -120,6 +121,10 @@ sysButtonActionProcessor.prototype.executeAction = function(Attributes)
 
         case 'openoverlay':
             sysFactory.OverlayObj.activateOverlay(Attributes.ScreenID);
+            break;
+
+        case 'closeoverlay':
+            sysFactory.OverlayObj.closeOverlay(Attributes.ScreenID);
             break;
 
         default:

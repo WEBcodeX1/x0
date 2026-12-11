@@ -31,20 +31,24 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
     if (Attributes === undefined) { return; }
 
     const SrcObjects = Attributes.SrcDataObjects;
-    console.debug('::processSourceObjects SrcObjects:%o', SrcObjects);
+    console.debug('::sysSourceObjectHandler processSourceObjects() SrcObjects:%o', SrcObjects);
 
-    var ObjectResultData = new Object();
+    let ObjectResultData = new Object();
 
     if (Array.isArray(SrcObjects) == true)
     {
         for (const ObjectID of SrcObjects)
         {
             const ObjectRef = sysFactory.getObjectByID(ObjectID);
-            const ObjectRuntimeData = ObjectRef.getObjectData();
-            ObjectResultData[ObjectID] = ObjectRuntimeData;
+            const ObjectAttributes = ObjectRef.JSONConfig.Attributes;
+            const ObjectSrcDataFormat = ObjectAttributes.SrcDataFormat;
+
+            const RawObjectData = ObjectRef.getObjectData();
+            const KeyValueObjectData = sysConvertSysData2KeyValue(RawObjectData);
+            console.debug('::sysSourceObjectHandler ObjAttributes:%o RawData:%o KeyValueData RuntimeData:%o', ObjectAttributes, RawObjectData, KeyValueObjectData);
+            ObjectResultData[ObjectID] = (ObjectSrcDataFormat !== undefined) ? KeyValueObjectData : RawObjectData;
         }
     }
-
     else {
         for (SrcObjectID in SrcObjects)
         {
@@ -53,7 +57,7 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
             const ScreenObj = (ScreenID != null && ScreenID !== undefined) ? sysFactory.getScreenByID(ScreenID): this.ScreenObject;
             const SrcObjectType = SourceObject.Type;
 
-            //console.debug('::processSourceObjects SrcObjectID:%s ScreenID:%s Type:%s ScreenObject:%o', SrcObjectID, ScreenID, SrcObjectType, ScreenObj);
+            console.debug('::sysSourceObjectHandler processSourceObjects() SrcObjectID:%s ScreenID:%s Type:%s ScreenObject:%o', SrcObjectID, ScreenID, SrcObjectType, ScreenObj);
 
             try {
                 switch (SrcObjectType) {
@@ -71,7 +75,7 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
                         break;
 
                     case "GlobalObject":
-                        var SrcObject = ScreenObj.HierarchyRootObject.getObjectByID(SrcObjectID);
+                        const SrcObject = ScreenObj.HierarchyRootObject.getObjectByID(SrcObjectID);
                         ObjectResultData[SrcObjectID] = SrcObject.getObjectData();
                         break;
 
@@ -82,13 +86,19 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
                     case "GlobalVar":
                         ObjectResultData[SrcObjectID] = sysFactory.getGlobalVar(SrcObjectID)
                         break;
+
+                    case "HierarchyRootObject":
+                        const HierarchyRootObject = ScreenObj.HierarchyRootObject;
+                        const RootData = HierarchyRootObject.getObjectData();
+                        ObjectResultData[ScreenID] = sysConvertSysData2KeyValue(RootData);
+                        break;
                 }
             }
             catch(err) {
-                console.log('::processSourceObjects SrcObjectID:%s err:%s', SrcObjectID, err);
+                console.log('::sysSourceObjectHandler processSourceObjects() SrcObjectID:%s err:%s', SrcObjectID, err);
             }
         }
     }
-    //console.debug('::processSourceObjects ObjectResultData:%o', ObjectResultData);
+    console.debug('::sysSourceObjectHandler processSourceObjects() ObjectResultData:%o', ObjectResultData);
     this.PostRequestData.merge(ObjectResultData);
 }

@@ -9,10 +9,17 @@
 		},
 
 		{
-			"TestList1Connector":
+			"CSSContainerSource":
 			{
 				"RefID": "TabContainer1",
 				"ElementID": "Tab1Content"
+			}
+		},
+
+		{
+			"TestList1Connector":
+			{
+				"RefID": "CSSContainerSource"
 			}
 		},
 

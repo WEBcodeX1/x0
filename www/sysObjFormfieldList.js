@@ -59,8 +59,16 @@ sysFormfieldList.prototype.init = function()
 
     for (const ObjectID of Attributes.ObjectIDs)
     {
-        const JSONConfig = sysFactory.DataObject.XMLRPCResultData[ObjectID];
+        let JSONConfig = structuredClone(
+            sysFactory.DataObject.XMLRPCResultData[ObjectID]
+        );
+
         const InstanceObjectID = this.ObjectID + ObjectID;
+
+        if (Attributes.Disable !== undefined) {
+            JSONConfig.Attributes.Disabled = true;
+        }
+
         this.FormfieldItems.push(
             this.setupFormObject(ObjectID, InstanceObjectID, JSONConfig)
         );
@@ -79,20 +87,6 @@ sysFormfieldList.prototype.init = function()
 
 
 //------------------------------------------------------------------------------
-//- METHOD "reset"
-//------------------------------------------------------------------------------
-
-sysFormfieldList.prototype.reset = function()
-{
-    const Attributes = this.JSONConfig.Attributes;
-
-    if (Attributes !== undefined && Attributes.Disable === true) {
-        this.disableDOMElementRecursive();
-    }
-}
-
-
-//------------------------------------------------------------------------------
 //- METHOD "setupFormObject"
 //------------------------------------------------------------------------------
 
@@ -101,7 +95,7 @@ sysFormfieldList.prototype.setupFormObject = function(ObjectID, InstanceObjectID
     let FormObj = new sysFactory.SetupClasses[JSONConfig.Type]();
     FormObj.overrideDOMObjectID = true;
     FormObj.ObjectID = InstanceObjectID;
-    FormObj.KeyID = ObjectID;
+    FormObj.KeyID = (JSONConfig.Attributes.KeyID === undefined) ? ObjectID : JSONConfig.Attributes.KeyID;
     FormObj.JSONConfig = JSONConfig;
     FormObj.init();
     return FormObj;
@@ -158,12 +152,30 @@ sysFormfieldList.prototype.genGrid = function(Attrributes)
 
 
 //------------------------------------------------------------------------------
+//- METHOD "getFormItemByKeyID"
+//------------------------------------------------------------------------------
+
+sysFormfieldList.prototype.getFormItemByKeyID = function(KeyID)
+{
+    for (const FormItem of this.FormfieldItems)
+    {
+        if (FormItem.KeyID == KeyID)
+        {
+            return FormItem;
+        }
+    }
+    return null;
+}
+
+
+//------------------------------------------------------------------------------
 //- METHOD "getServiceData"
 //------------------------------------------------------------------------------
 
 sysFormfieldList.prototype.getServiceData = function()
 {
     RPC = new sysCallXMLRPC(this.DataURL);
+    RPC.setRequestType('POST');
     RPC.Request(this);
 }
 
@@ -174,7 +186,29 @@ sysFormfieldList.prototype.getServiceData = function()
 
 sysFormfieldList.prototype.callbackXMLRPCAsync = function()
 {
-    this.setObjectData(this.XMLRPCResultData[0]);
+    const ProgressBarObj = this.ParentObject.ProgressBarObj;
+    ProgressBarObj.RuntimeSetDataFunc(100);
+    setTimeout(this.callbackXMLRPCAsyncHideProgress, 2000, ProgressBarObj);
+
+    for (const FormItem of this.FormfieldItems) {
+        if (typeof FormItem.RuntimeSetDataFunc === 'function') {
+            console.debug('::sysFormfieldList callbackXMLRPCAsync() KeyID:%s XMLRPCData:%o', FormItem.KeyID, this.XMLRPCResultData);
+            FormItem.RuntimeSetDataFunc(this.XMLRPCResultData[0][FormItem.KeyID]);
+        }
+    }
+
+    this.enableDOMElementRecursive();
+}
+
+
+//------------------------------------------------------------------------------
+//- METHOD "callbackXMLRPCAsyncHideProgress"
+//------------------------------------------------------------------------------
+
+sysFormfieldList.prototype.callbackXMLRPCAsyncHideProgress = function(ProgressBarObj)
+{
+    ProgressBarObj.VisibleState = 'hidden';
+    ProgressBarObj.setDOMVisibleState();
 }
 
 
@@ -207,7 +241,9 @@ sysFormfieldList.prototype.validate = function()
         // - form item validate
         // ----------------------------------------------------------------
 
+        let ValidateError;
         let ErrorCount = 0;
+
         for (const FormItem of this.FormfieldItems)
         {
             const FormAttributes = FormItem.JSONConfig.Attributes;
@@ -216,8 +252,6 @@ sysFormfieldList.prototype.validate = function()
             console.debug('::validate FormValidateErrorTextID:%s', ErrorDisplayTextID);
             const RetValue = FormItem.validate();
             console.debug('::validate RetValue:%s', RetValue);
-
-            let ValidateError;
 
             if (typeof RetValue == 'object' && RetValue['Error'] == true) {
                 ErrorDetailDisplayText = RetValue['Message'];
@@ -258,16 +292,19 @@ sysFormfieldList.prototype.validate = function()
                 console.debug('GroupValidate:%o', GroupItem);
 
                 const GroupFunction = GroupItem.FunctionRef;
-                let FormObjects = new Array();
+                let FormValidateObjects = new Array();
 
                 for (FormID of GroupItem.ObjectIDs)
                 {
-                    FormObjects.push(sysFactory.getObjectByID(FormID));
+                    const FormValidateObj = this.getFormItemByKeyID(FormID);
+                    if (FormValidateObj !== null) {
+                        FormValidateObjects.push(FormValidateObj);
+                    }
                 }
 
                 const Result = this.ValidateGroupObj.validate(
                     GroupFunction,
-                    FormObjects
+                    FormValidateObjects
                 );
 
                 if (Result['Error'] !== undefined && Result['Error'] == true) {

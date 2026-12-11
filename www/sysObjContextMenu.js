@@ -24,7 +24,7 @@ function sysContextMenu()
 
     this.pageX             = 0;                     //- Screen Coordinates X
     this.pageY             = 0;                     //- Screen Coordinates Y
-    this.DOMStyleZIndex    = 1000;                  //- Screen z-index
+    this.DOMStyleZIndex    = 100;                   //- Screen z-index
 
     this.ScreenObject      = null;                  //- Reset "bound" Screen Object
     this.ParentObject      = null;                  //- Reset Parent Object
@@ -98,6 +98,7 @@ sysContextMenu.prototype.init = function()
     this.renderObject();
     this.processEventListener();
     this.setDOMElementStyleAttributes();
+    this.setDOMElementZIndex();
 }
 
 
@@ -194,7 +195,7 @@ sysContextMenu.prototype.setupHeader = function()
     this.HeaderItemObj.overrideDOMObjectID = true;
     this.HeaderItemObj.ObjectID = this.ID + 'CMHeader';
     this.HeaderItemObj.DOMType = 'li';
-    this.HeaderItemObj.TextID = 'TXT.SYS.CONTEXTMENU.DISPLAY';
+    this.HeaderItemObj.TextID = 'TXT.CONTEXTMENU.HEADER';
 
     this.HeaderItemObj.JSONConfig = {
         "Attributes": {

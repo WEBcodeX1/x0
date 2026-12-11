@@ -121,6 +121,13 @@ userObjExampleFlightStatus.prototype.init = function()
 
     this.DOMStyle = 'row m-0 p-0 align-items-center border border-2 border-opacity-50 rounded-pill border-' + Alert;
 
+    let TypeTextID = null;
+
+    if (Attributes.Value.Type == 'Incoming') { TypeTextID = 'TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.INCOMING'; }
+    if (Attributes.Value.Type == 'Landed') { TypeTextID = 'TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.LANDED'; }
+    if (Attributes.Value.Type == 'Delayed') { TypeTextID = 'TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.DELAYED'; }
+    if (Attributes.Value.Type == 'Canceled') { TypeTextID = 'TXT.EXAMPLE.FLIGHT_DATA.FLIGHT_STATUS.TYPE.CANCELED'; }
+
     let ObjDefs = [
         {
             "id": "ColCtrCircle",
@@ -148,9 +155,9 @@ userObjExampleFlightStatus.prototype.init = function()
             "ObjectDefs": [
                 {
                     "id": this.ObjectID + "StatusType",
-                    "SysObject": new sysObjDivValue(),
+                    "SysObject": new sysObjSQLText(),
                     "JSONAttributes": {
-                        "Value": Attributes.Value.Type,
+                        "TextID": TypeTextID,
                         "Style": "text-opacity-75 text-" + Alert
                     }
                 }

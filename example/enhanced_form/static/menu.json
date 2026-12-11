@@ -1,8 +1,26 @@
 [
 	{
+		"x0Logo":
+		{
+			"RefID": "sysMenu"
+		}
+	},
+	{
 		"Link1":
 		{
 			"RefID": "sysMenu"
+		}
+	},
+	{
+		"SwitchLanguageContainer":
+		{
+			"RefID": "sysMenu"
+		}
+	},
+	{
+		"SwitchLanguageSelect":
+		{
+			"RefID": "SwitchLanguageContainer"
 		}
 	}
 ]

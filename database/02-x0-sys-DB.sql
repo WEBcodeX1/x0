@@ -62,21 +62,3 @@ ALTER TABLE ONLY system.config
 GRANT SELECT ON system.config TO x0;
 
 CREATE UNIQUE INDEX sys_config_app_value ON system.config (app_id, config_group, "value");
-
-COPY webui.text (id, "group", value_de, value_en, orderby) FROM stdin;
-TXT.FORMFIELD.GLOBAL.YES	formfield	Ja	Yes	1
-TXT.FORMFIELD.GLOBAL.NO	formfield	Nein	No	1
-TXT.SYS.ERROR	sysinternal	Fehler	Global error	1
-TXT.SYS.EDITNOTALLOWED	sysinternal	Bearbeitung nicht erlaubt.	Edit not allowed	1
-TXT.CONTEXTMENU.EDIT	contextmenu	Bearbeiten	Edit	1
-TXT.SYS.CONTEXTMENU.DISPLAY	sysinternal	Context Menü	Context Menu	1
-TXT.SYS.INDICATOR.SYSTEMMSG	sysinternal	Systemnachricht	System message	1
-TXT.SYS.INDICATOR.ACTIONPENDING	sysinternal	Vorgang in Bearbeitung	Process in progress	1
-TXT.CONTEXTMENU.DELETE	contextmenu	Löschen	Delete	1
-TXT.CONTEXTMENU.DETAIL	contextmenu	Detail	Detail	1
-TXT.SYS.OBJECT.DEFAULT.TEXT	default	Default	Default	1
-TXT.CONTEXTMENU.RESET	contextmenu	Alle Zeilen löschen	Delete all rows	1
-TXT.CONTEXTMENU.REMOVE	contextmenu	Entfernen	Remove	1
-TXT.CONTEXTMENU.APPLY	contextmenu	Zeile übernehmen	Accept line	1
-TXT.SYS.INDICATOR.INCOMINGPHONECALL	indicatorheader	Eingehender Anruf	Incoming Call	1
-\.

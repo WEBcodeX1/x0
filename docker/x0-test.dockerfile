@@ -1,6 +1,4 @@
-﻿FROM ubuntu:24.04
-
-MAINTAINER Claus Prüfer
+﻿FROM ubuntu:26.04
 
 ARG DEBIAN_FRONTEND=noninteractive
 
@@ -19,8 +17,9 @@ RUN TZ="Europe/Berlin" apt-get -qq install -y tzdata locales
 
 RUN apt-get -qq install -y ./$APP_DEB_FILE
 
-CMD /var/lib/x0/sys/docker-run-pytest.sh
+CMD [ "/var/lib/x0/sys/docker-run-pytest.sh" ]
 
-LABEL org.opencontainers.image.source=https://github.com/WEBcodeX1/x0
-LABEL org.opencontainers.image.description="x0 docker container image - global test component"
+LABEL org.opencontainers.image.source=https://ghcr.io/webcodex1/x0-test:latest
+LABEL org.opencontainers.image.description="x0 Docker Container Image - Local Test Component"
+LABEL org.opencontainers.image.maintainer="Claus Prüfer"
 LABEL org.opencontainers.image.licenses=AGPL-3.0-or-later

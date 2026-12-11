@@ -18,6 +18,7 @@
 function sysObjDiv()
 {
     this.ObjectType             = 'Div';            //- System Object Type
+    this.DOMAttributes          = new Object();     //- DOM Attributes
     this.ChildObjects           = new Array();      //- Child Objects
     this.EventListeners         = new Object();     //- Event Listeners
 }
@@ -44,6 +45,11 @@ sysObjDiv.prototype.init = function()
 
         //- set DOM style
         this.DOMStyle = Attributes.Style;
+
+        if (Attributes.DOMAttributes !== undefined)
+        {
+            this.DOMAttributes = Attributes.DOMAttributes;
+        }
     }
 }
 
@@ -57,6 +63,7 @@ function sysObjDivUnique()
     this.ObjectType             = 'DivUnique';      //- System Object Type
     this.overrideDOMObjectID    = true;             //- Override recursive ObjectID
 
+    this.DOMAttributes          = new Object();     //- DOM Attributes
     this.ChildObjects           = new Array();      //- Child Objects
     this.EventListeners         = new Object();     //- Event Listeners
 }
@@ -78,6 +85,7 @@ function sysObjDivValue()
     this.RuntimeSetDataFunc     = this.setValue;    //- Set RuntimeData Function
     this.RuntimeGetDataFunc     = this.getValue;    //- Get RuntimeData Function
 
+    this.DOMAttributes          = new Object();     //- DOM Attributes
     this.ChildObjects           = new Array();      //- Child Objects
     this.EventListeners         = new Object();     //- Event Listeners
 }
