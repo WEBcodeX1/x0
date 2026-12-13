@@ -4,9 +4,6 @@ basedir="../.."
 exampledir="${basedir}/example"
 databasedir="${basedir}/database"
 
-PGPASSWORD=changeme psql -U postgres -h 127.0.0.1 -d x0 -c "DELETE FROM webui.text"
-PGPASSWORD=changeme psql -U postgres -h 127.0.0.1 -d x0 -c "DELETE FROM system.config"
-
 PGPASSWORD=changeme psql -U postgres -h 127.0.0.1 -d x0 -f ${databasedir}/03-insert-sys-config.sql
 PGPASSWORD=changeme psql -U postgres -h 127.0.0.1 -d x0 -f ${databasedir}/04-sys-text.sql
 
