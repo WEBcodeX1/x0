@@ -62,11 +62,6 @@ sysSourceObjectHandler.prototype.processSourceObjects = function() {
             try {
                 switch (SrcObjectType) {
 
-                    case "SourceObject":
-                        ObjectResultData['SourceObjectSelectedColumnId'] = SourceObject.FilterColumn;
-                        ObjectResultData['SourceObjectSelectedColumnValue'] = ScreenObj.SourceObjectFilter[SourceObject.FilterColumn];
-                        break;
-
                     case "HardcodedValues":
                         //console.debug('::processSourceObjects Values:%o', SourceObject.Values);
                         for (Key in SourceObject.Values) {
