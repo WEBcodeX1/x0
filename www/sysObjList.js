@@ -156,7 +156,7 @@ sysListRow.prototype.addColumns = function()
 
         ColumnObj.JSONConfig.Attributes['Value'] = setValue;
 
-        ColumnObj.ObjectID = this.ParentObject.ObjectID + ColumnID + this.Index;
+        ColumnObj.ObjectID = 'TC_' + this.ParentObject.ObjectID + '_' + ColumnID + '_r' + this.Index;
         ColumnObj.KeyID = ColumnID;
         ColumnObj.init();
 
