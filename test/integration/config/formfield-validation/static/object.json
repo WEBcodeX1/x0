@@ -11,46 +11,33 @@
 	"FormFieldValidationList": {
 		"Type": "FormfieldList",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "Formvalidation",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n6",
-						"HeaderIcon": "fa-solid fa-microscope",
-						"HeaderTextID": "TXT.TEST.FORMVALIDATION.FORM-SECTION-HEADER",
-						"SubHeaderTextID": "TXT.TEST.FORMVALIDATION.FORM-SECTION-SUBHEADER"
-					},
-					"Formfields": [
-						"FormFieldDefaultString",
-						"FormFieldDefaultAtoZ",
-						"FormFieldDefaultInteger",
-						"FormFieldDefaultAtoZPlusNumbers",
-						"FormFieldDefaultAtoZUpper",
-						"FormFieldDefaultDateInternational",
-						"FormFieldDefaultDateGerman",
-						"FormFieldDefaultDatepicker",
-						"FormFieldZipCodeGerman",
-						"FormFieldUserName",
-						"FormFieldUserPass",
-						"FormFieldUserGroup",
-						"FormFieldMailAddress",
-						"FormFieldPhoneNrInternational",
-						"FormFieldPhoneNrGerman",
-						"FormFieldPhoneNrAreaGerman",
-						"FormFieldQuantity",
-						"FormFieldCountry",
-						"FormFieldStreetNr",
-						"FormFieldEuroWithCents",
-						"FormFieldBarcode",
-						"FormFieldDummy"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 2,
-					"ColStyle": "col-md-6"
-				}
+			"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
+			"ObjectIDs": [
+				"FormFieldDefaultString",
+				"FormFieldDefaultAtoZ",
+				"FormFieldDefaultInteger",
+				"FormFieldDefaultAtoZPlusNumbers",
+				"FormFieldDefaultAtoZUpper",
+				"FormFieldDefaultDateInternational",
+				"FormFieldDefaultDateGerman",
+				"FormFieldDefaultDatepicker",
+				"FormFieldZipCodeGerman",
+				"FormFieldUserName",
+				"FormFieldUserPass",
+				"FormFieldUserGroup",
+				"FormFieldMailAddress",
+				"FormFieldPhoneNrInternational",
+				"FormFieldPhoneNrGerman",
+				"FormFieldPhoneNrAreaGerman",
+				"FormFieldQuantity",
+				"FormFieldCountry",
+				"FormFieldStreetNr",
+				"FormFieldEuroWithCents",
+				"FormFieldBarcode"
 			],
+			"RowStyle": "row",
+			"RowAfterElements": 2,
+			"ColStyle": "col-md-6",
 			"ErrorContainer": "FormFieldValidationListError"
 		}
 	},
@@ -62,9 +49,8 @@
 	},
 
 	"FormFieldDefaultString": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "DefaultString",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -73,9 +59,8 @@
 	},
 
 	"FormFieldDefaultAtoZ": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "DefaultAtoZ",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -84,9 +69,8 @@
 	},
 
 	"FormFieldDefaultInteger": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "DefaultInteger",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -95,9 +79,8 @@
 	},
 
 	"FormFieldDefaultAtoZPlusNumbers": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "DefaultAtoZPlusNumbers",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -106,9 +89,8 @@
 	},
 
 	"FormFieldDefaultAtoZUpper": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "DefaultAtoZUpper",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -117,9 +99,8 @@
 	},
 
 	"FormFieldDefaultDateInternational": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "DateInternational",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -128,9 +109,8 @@
 	},
 
 	"FormFieldDefaultDateGerman": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "DateGerman",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -139,7 +119,7 @@
 	},
 
 	"FormFieldDefaultDatepicker": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
 			"Type": "date",
 			"ValidateRef": "DateInternational",
@@ -150,9 +130,8 @@
 	},
 
 	"FormFieldZipCodeGerman": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "ZipCodeGerman",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -161,9 +140,8 @@
 	},
 
 	"FormFieldUserName": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "UserName",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -172,7 +150,7 @@
 	},
 
 	"FormFieldUserPass": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
 			"Type": "password",
 			"ValidateRef": "UserPass",
@@ -183,9 +161,8 @@
 	},
 
 	"FormFieldUserGroup": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "UserGroup",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -194,9 +171,8 @@
 	},
 
 	"FormFieldMailAddress": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "MailAddress",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -205,9 +181,8 @@
 	},
 
 	"FormFieldPhoneNrInternational": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "PhoneNrInternational",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -216,9 +191,8 @@
 	},
 
 	"FormFieldPhoneNrGerman": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "PhoneNrGerman",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -227,9 +201,8 @@
 	},
 
 	"FormFieldPhoneNrAreaGerman": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "PhoneNrAreaGerman",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -238,9 +211,8 @@
 	},
 
 	"FormFieldQuantity": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "Quantity",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -249,9 +221,8 @@
 	},
 
 	"FormFieldCountry": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "Country",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -260,9 +231,8 @@
 	},
 
 	"FormFieldStreetNr": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "StreetNr",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -271,9 +241,8 @@
 	},
 
 	"FormFieldEuroWithCents": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "EuroWithCents",
 			"ValidateNullable": false,
 			"Style": "form-control",
@@ -282,22 +251,12 @@
 	},
 
 	"FormFieldBarcode": {
-		"Type": "FormField",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "BarcodeZebra",
 			"ValidateNullable": false,
 			"Style": "form-control",
 			"Placeholder": "Zebra-Barcode"
-		}
-	},
-
-	"FormFieldDummy": {
-		"Type": "FormField",
-		"Attributes": {
-			"Type": "text",
-			"Style": "form-control",
-			"Placeholder": "Dummy"
 		}
 	},
 

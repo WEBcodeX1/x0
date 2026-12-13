@@ -4,8 +4,6 @@ import time
 import pytest
 import logging
 
-import globalconf
-
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
@@ -23,71 +21,42 @@ wd_options.add_argument('headless')
 @pytest.fixture(scope='module')
 def config():
 
-    try:
-        run_namespace = os.environ['RUN_NAMESPACE']
-    except Exception as e:
-        run_namespace = None
+    selenium_server_url = 'http://selenium-server-local:4444'
 
-    try:
-        run_kube_env = os.environ['KUBERNETES_SERVICE_HOST']
-    except Exception as e:
-        run_kube_env = None
-
-    try:
-        domain_suffix = '.' + run_namespace
-    except Exception as e:
-        domain_suffix = ''
-
-    if run_kube_env is not None:
-        domain_suffix += '.svc.cluster.local'
-
-    vhost_test_urls = globalconf.setup()
-
-    logger.info('test urls:{}'.format(vhost_test_urls))
-
-    selenium_server_url = 'http://selenium-server-0{}:4444'.format(domain_suffix)
-
-    logger.info('selenium server url:{}'.format(selenium_server_url))
-
-    wd = webdriver.Remote(
+    config = {}
+    config["timeout"] = 3
+    config["driver"] = webdriver.Remote(
         command_executor=selenium_server_url,
         options=wd_options
     )
 
-    config = {}
-    config["timeout"] = 10
-    config["driver"] = wd
-
-    get_url = '{}/python/Index.py?appid=test_base'.format(vhost_test_urls['x0-app'])
+    get_url = 'http://x0-app.x0.localnet/python/Index.py?appid=test_base'
 
     logger.info('test (get) url:{}'.format(get_url))
 
     config["driver"].get(get_url)
 
-    config["ready_selector"] = "#Test1" # selector to look for to declare DOM ready
+    config["ready_selector"] = "Test1" # selector to look for to declare DOM ready
+
+    d, w = config["driver"], config["timeout"]
+    wait = WebDriverWait(d, w)
+    elem = wait.until(EC.presence_of_element_located((By.ID, config["ready_selector"])))
 
     return config
 
 
-class TestGeneral:
+class TestObjectIDAnomalies:
 
     def test_suspicious_id_null(self, config):
         """Find suspicious ID names containing the string null"""
-        d, w = config["driver"], config["timeout"]
-        wait = WebDriverWait(d, w)
-        elem = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, config["ready_selector"])))
 
-        elems = d.find_elements(By.XPATH, "//*[contains(@id,'null')]")
-        assert len(elems) == 0, 'Problematic string "null" found in one or more IDs'
+        elems = config["driver"].find_elements(By.XPATH, "//*[contains(@id,'null')]")
+        assert len(elems) == 0, 'Elements with DOM ID "null" found indicating wrong ObjectID naming'
 
     def test_suspicious_id_undefined(self, config):
         """Find suspicious ID names containing the string undefined"""
-        d, w = config["driver"], config["timeout"]
-        wait = WebDriverWait(d, w)
-        elem = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, config["ready_selector"])))
 
-        elems = d.find_elements(By.XPATH, "//*[contains(@id,'undefined')]")
+        elems = config["driver"].find_elements(By.XPATH, "//*[contains(@id,'undefined')]")
+        assert len(elems) == 0, 'Elements with DOM ID "undefined" found indicating wrong ObjectID naming'
 
-        assert len(elems) == 0, 'Problematic string "undefined" found in one or more IDs'
-
-        d.quit()
+        config["driver"].quit()
