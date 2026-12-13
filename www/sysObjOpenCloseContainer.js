@@ -41,7 +41,7 @@ sysObjOpenCloseContainer.prototype.init = function()
     const HeaderStyle = (Attributes.HeaderStyle !== undefined) ? Attributes.HeaderStyle : 'card-header';
 
     //- define open/close button
-    this.OpenCloseIcon = new sysBaseObject();
+    this.OpenCloseIcon = new sysObjDivUnique();
     this.OpenCloseIcon.EventListeners = new Object();
     this.OpenCloseIcon.DOMType = 'h4';
     this.OpenCloseIcon.DOMStyle = 'col-sm-4 mb-3 mb-sm-0 text-secondary text-end';
@@ -80,7 +80,7 @@ sysObjOpenCloseContainer.prototype.init = function()
                             }
                         },
                         {
-                            "id": "OpenCloseButton",
+                            "id": this.ObjectID + "OpenCloseButton",
                             "SysObject": this.OpenCloseIcon
                         }
                     ]
@@ -89,7 +89,7 @@ sysObjOpenCloseContainer.prototype.init = function()
         },
         {
             "id": this.ObjectID + 'Content',
-            "SysObject": new sysObjDiv(),
+            "SysObject": new sysObjDivUnique(),
             "JSONAttributes": {
                 "Style": "card-body"
             }
