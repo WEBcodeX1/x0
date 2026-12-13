@@ -632,6 +632,7 @@ sysFormfieldItemDynPulldown.prototype.getDynPulldownData = function()
     }
 
     RPC = new sysCallXMLRPC(Attributes.ServiceURL);
+    RPC.setRequestType('POST');
     RPC.Request(this);
 }
 
