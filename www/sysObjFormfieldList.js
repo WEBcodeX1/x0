@@ -307,9 +307,21 @@ sysFormfieldList.prototype.validate = function()
                     FormValidateObjects
                 );
 
-                if (Result['Error'] !== undefined && Result['Error'] == true) {
+                console.debug('::sysFormfieldList validate() GroupValidate Result:%o', Result);
+
+                let ProcessResult = Object();
+
+                if (Result !== undefined && typeof Result !== 'object') {
+                    ProcessResult.Error = Result;
+                    ProcessResult.Message = '';
+                }
+                else {
+                    ProcessResult = Result;
+                }
+
+                if (ProcessResult.Error === true) {
                     ErrorDisplayText = sysFactory.getText(GroupErrorDisplayTextID);
-                    ErrorDetailDisplayText = Result['Message'];
+                    ErrorDetailDisplayText = ProcessResult.Message;
                     ValidateStatus = false;
                 }
             }
