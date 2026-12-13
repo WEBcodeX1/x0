@@ -44,7 +44,7 @@ sysPagination.prototype.render = function()
     this.ChildObjects = new Array();
 
     this.DOMStyle = 'row allign-items-center m-0 p-1';
-    this.ObjectID = this.ParentObject.ObjectID + 'PaginatioMainRow';
+    this.ObjectID = this.ParentObject.ObjectID + 'PaginationMainRow';
 
     this.setPageCount();
 
