@@ -8,14 +8,33 @@
 			}
 		},
 		{
-			"SQLText1":
+			"CSSContainerLevel1Tab1":
 			{
 				"RefID": "TabContainer1",
 				"ElementID": "Tab1Content"
 			}
 		},
 		{
+			"CSSContainerLevel1Tab2":
+			{
+				"RefID": "TabContainer1",
+				"ElementID": "Tab2Content"
+			}
+		},
+		{
+			"SQLText1":
+			{
+				"RefID": "CSSContainerLevel1Tab1"
+			}
+		},
+		{
 			"SQLText2":
+			{
+				"RefID": "CSSContainerLevel1Tab2"
+			}
+		},
+		{
+			"CSSContainerLevel2TabContainer":
 			{
 				"RefID": "TabContainer1",
 				"ElementID": "Tab2Content"
@@ -24,22 +43,33 @@
 		{
 			"TabContainer2":
 			{
-				"RefID": "TabContainer1",
-				"ElementID": "Tab2Content"
+				"RefID": "CSSContainerLevel2TabContainer"
 			}
 		},
 		{
-			"SQLText3":
+			"CSSContainerLevel2Tab1":
 			{
 				"RefID": "TabContainer2",
 				"ElementID": "Tab2-1Content"
 			}
 		},
 		{
-			"SQLText4":
+			"CSSContainerLevel2Tab2":
 			{
 				"RefID": "TabContainer2",
 				"ElementID": "Tab2-2Content"
+			}
+		},
+		{
+			"SQLText3":
+			{
+				"RefID": "CSSContainerLevel2Tab1"
+			}
+		},
+		{
+			"SQLText4":
+			{
+				"RefID": "CSSContainerLevel2Tab2"
 			}
 		}
 	]

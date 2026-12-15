@@ -1,7 +1,7 @@
 # Example #1 (Add Object Table Column)
 
-This example demonstrates how to use the *x0-object* `sysObjObjList.js` to add
-already existing *x0-object-types* `sysObjButton.js` and `sysObjFileUpload.js` dynamically as column data.
+This example demonstrates how to use the *x0-object* type `List` to add already
+existing *x0-object* types `Button` and `FileUpload` dynamically as column data.
 
 ## URL
 
@@ -80,7 +80,7 @@ The following JSON excerpt shows how to configure the two columns used in this e
 > The **Attributes** *sub* element gets passed to each objects `init()` as `JSONConfig.Attributes`
 > on row / column rendering.
 
-## How It Works
+## How it Works
 
 1. On initialization, the `TestObjTableConnector` triggers a backend call to fetch table data.
 2. The `TestObjTable` gets rendered independent of the backend data.

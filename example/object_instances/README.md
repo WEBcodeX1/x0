@@ -15,10 +15,6 @@ Open URL: `http://x0-app.x0.localnet/python/Index.py?appid=example11`
 
 ### 1. Overview
 
-Object instancing allows developers to create multiple instances of the same
-x0-object type dynamically, each with its own state and configuration. This
-feature is particularly useful for creating dynamic user interfaces where
-the number of components isn't known at design time.
 
 ### 2. Object Metadata
 

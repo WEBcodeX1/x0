@@ -1,4 +1,25 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
+	"Link1":
+	{
+		"Type": "Link",
+		"Attributes": {
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-table-columns",
+			"TextID": "TXT.MENU.MULTIPLE_TABCONTAINER.SCREEN1",
+			"Action": "switchscreen",
+			"ScreenID": "Screen1"
+		}
+	},
+
 	"TabContainer1":
 	{
 		"Type": "TabContainer",
@@ -10,7 +31,7 @@
 					"Attributes":
 						{
 							"Default": true,
-							"TextID": "TXT.BASIC-TABCONTAINER.TAB1",
+							"TextID": "TXT.EXAMPLE.MULTIPLE_TABCONTAINER.LEVEL1.TAB1",
 							"Style": "col-md-4"
 						}
 				},
@@ -18,7 +39,7 @@
 					"ID": "Tab2",
 					"Attributes":
 						{
-							"TextID": "TXT.BASIC-TABCONTAINER.TAB2",
+							"TextID": "TXT.EXAMPLE.MULTIPLE_TABCONTAINER.LEVEL1.TAB2",
 							"Style": "col-md-8"
 						}
 				}
@@ -26,13 +47,19 @@
 		}
 	},
 
-	"Link1":
+	"CSSContainerLevel1Tab1":
 	{
-		"Type": "Link",
+		"Type": "DivUnique",
 		"Attributes": {
-			"Style": "btn btn-secondary d-none",
-			"TextID": "TXT.MENU.BASIC-TABCONTAINER.SCREEN1",
-			"ScreenID": "Screen1"
+			"Style": "p-2 border border-4 border-white"
+		}
+	},
+
+	"CSSContainerLevel1Tab2":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "p-2 border border-4 border-bottom-0 border-white"
 		}
 	},
 
@@ -40,8 +67,8 @@
 	{
 		"Type": "SQLText",
 		"Attributes": {
-			"Style": "md-4",
-			"TextID": "TXT.BASIC-TABCONTAINER.TEXT1"
+			"Style": "p-3 md-4 h3",
+			"TextID": "TXT.EXAMPLE.MULTIPLE_TABCONTAINER.LEVEL1.TAB1.TEXT"
 		}
 	},
 
@@ -49,8 +76,16 @@
 	{
 		"Type": "SQLText",
 		"Attributes": {
-			"Style": "md-4",
-			"TextID": "TXT.BASIC-TABCONTAINER.TEXT2"
+			"Style": "p-3 md-4 h3",
+			"TextID": "TXT.EXAMPLE.MULTIPLE_TABCONTAINER.LEVEL1.TAB2.TEXT"
+		}
+	},
+
+	"CSSContainerLevel2TabContainer":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "p-2 border border-4 border-top-0 border-white"
 		}
 	},
 
@@ -65,7 +100,7 @@
 					"Attributes":
 						{
 							"Default": true,
-							"TextID": "TXT.BASIC-TABCONTAINER2.TAB1",
+							"TextID": "TXT.EXAMPLE.MULTIPLE_TABCONTAINER.LEVEL2.TAB1",
 							"Style": "col-md-4"
 						}
 				},
@@ -73,7 +108,7 @@
 					"ID": "Tab2-2",
 					"Attributes":
 						{
-							"TextID": "TXT.BASIC-TABCONTAINER2.TAB2",
+							"TextID": "TXT.EXAMPLE.MULTIPLE_TABCONTAINER.LEVEL2.TAB2",
 							"Style": "col-md-8"
 						}
 				}
@@ -81,12 +116,28 @@
 		}
 	},
 
+	"CSSContainerLevel2Tab1":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "p-2 border border-4 border-white"
+		}
+	},
+
+	"CSSContainerLevel2Tab2":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "p-2 border border-4 border-white"
+		}
+	},
+
 	"SQLText3":
 	{
 		"Type": "SQLText",
 		"Attributes": {
-			"Style": "md-4",
-			"TextID": "TXT.BASIC-TABCONTAINER2.TEXT1"
+			"Style": "p-3 md-4 h3",
+			"TextID": "TXT.EXAMPLE.MULTIPLE_TABCONTAINER.LEVEL2.TAB1.TEXT"
 		}
 	},
 
@@ -94,8 +145,8 @@
 	{
 		"Type": "SQLText",
 		"Attributes": {
-			"Style": "md-4",
-			"TextID": "TXT.BASIC-TABCONTAINER2.TEXT2"
+			"Style": "p-3 md-4 h3",
+			"TextID": "TXT.EXAMPLE.MULTIPLE_TABCONTAINER.LEVEL2.TAB2.TEXT"
 		}
 	}
 

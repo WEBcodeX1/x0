@@ -1,76 +1,90 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
 	"Link1":
 	{
 		"Type": "Link",
 		"Attributes": {
-			"Style": "button d-none",
-			"TextID": "TXT.MENU.INTEGRATIONTEST.SCREEN-TEST1",
+			"Style": "btn btn-secondary",
+			"TextID": "TXT.MENU.INTEGRATIONTEST.SCREEN_TEST1",
 			"ScreenID": "Test1"
 		}
 	},
-	"FormFieldList1": {
-		"Type": "FormfieldList",
+
+	"Link2":
+	{
+		"Type": "Link",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "Formlist1",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n6",
-						"HeaderIcon": "fa-solid fa-user",
-						"HeaderTextID": "TXT.HostingNewFormUserSection.Header",
-						"SubHeaderTextID": "TXT.HostingNewFormUserSection.SubHeader"
-					},
-					"Formfields": [
-						"FormField1Label",
-						"FormField1",
-						"FormField2",
-						"FormFieldPulldown1",
-						"FormFieldDynPulldown1"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 1,
-					"ColStyle": "col-md-12",
-					"ColAfterElements": 1
-				}
-			]
+			"Style": "btn d-none",
+			"TextID": "TXT.MENU.INTEGRATIONTEST.SCREEN_TEST2",
+			"ScreenID": "Test1"
 		}
 	},
-	"FormField1Label": {
-		"Type": "FormField",
+
+	"FormFieldList1":
+	{
+		"Type": "FormfieldList",
 		"Attributes": {
-			"Type": "label",
-			"DisplayText": "Form Field 1",
+			"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
+			"ObjectIDs": [
+				"FormField1Label",
+				"FormField1",
+				"FormField2",
+				"FormFieldPulldown1",
+				"FormFieldDynPulldown1"
+			],
+			"RowStyle": "row",
+			"RowAfterElements": 1,
+			"ColStyle": "col-md-12",
+			"ColAfterElements": 1
+		}
+	},
+
+	"FormField1Label":
+	{
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"TextID": "TXT.FORM.LABEL1",
 			"Style": "form-label",
 			"LabelFor": "FormField1"
 		}
 	},
-	"FormField1": {
-		"Type": "FormField",
+
+	"FormField1":
+	{
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"ValidateRef": "DefaultString",
 			"ValidateNullable": true,
 			"Style": "form-control"
 		}
 	},
-	"FormField2": {
-		"Type": "FormField",
+
+	"FormField2":
+	{
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Value": "Value1",
 			"ValidateRef": "DefaultString",
 			"ValidateNullable": true,
 			"Style": "form-control"
 		}
 	},
-	"FormFieldPulldown1": {
-		"Type": "FormField",
+
+	"FormFieldPulldown1":
+	{
+		"Type": "FormfieldPulldown",
 		"Attributes": {
-			"Type": "pulldown",
 			"Style": "form-select",
 			"AddNoneItem": true,
+			"AddNoneItemTxtID": "TXT.PULLDOWN.NONE_FUNCTIONAL_ITEM1",
 			"Options": [
 				{
 					"TextID": "TXT.ID.1",
@@ -84,18 +98,22 @@
 			]
 		}
 	},
-	"FormFieldDynPulldown1": {
-		"Type": "FormField",
+
+	"FormFieldDynPulldown1":
+	{
+		"Type": "FormfieldDynPulldown",
 		"Attributes": {
-			"Type": "dynpulldown",
 			"AddNoneItem": true,
+			"AddNoneItemTxtID": "TXT.PULLDOWN.NONE_FUNCTIONAL_ITEM2",
 			"Default": null,
 			"Style": "form-select",
 			"ServiceURL": "DynPulldown.py",
 			"ServiceID": "test_dynpulldown1"
 		}
 	},
-	"ServiceConnector1": {
+
+	"ServiceConnector1":
+	{
 		"Type": "ServiceConnector",
 		"Attributes": {
 			"OnEvent": {
@@ -104,6 +122,7 @@
 			}
 		}
 	},
+
 	"List1":
 	{
 		"Type": "List",
@@ -125,7 +144,8 @@
 			"Columns": [
 				{
 					"ID": "id",
-					"VisibleState": "hidden"
+					"HeaderTextID": "TXT.TABLE.HEADER.ID",
+					"HeaderStyle": "col-md-1 border-end"
 				},
 				{
 					"ID": "col1",
@@ -135,35 +155,39 @@
 				{
 					"ID": "col2",
 					"HeaderTextID": "TXT.TABLE.HEADER.COL2",
-					"HeaderStyle": "col-md-4"
+					"HeaderStyle": "col-md-3"
 				}
 			],
-			"ContextMenuItems": {
-			    "Edit": {
+			"ContextMenuItems": [
+				{
+					"ID": "Edit",
 					"TextID": "TXT.CONTEXTMENU.EDIT",
-					"Icon": "Edit",
-					"DstScreenID": "Screen3",
-					"RowColumn": "id",
+					"IconStyle": "fa-solid fa-edit",
+					"ScreenID": "Screen3",
 					"FireEvents": [ "GetFormfieldData" ]
 				}
-			},
+			],
 			"RowStyle": "row m-1 border-bottom tr-height-default",
 			"RowAfterElements": 3,
 			"ColStyle": [
-				"dummy",
+				"col-md-1 border-end",
 				"col-md-8 border-end",
-				"col-md-4"
+				"col-md-3"
 			]
 		}
 	},
-	"SQLText1": {
+
+	"SQLText1":
+	{
 		"Type": "SQLText",
 		"Attributes": {
 			"Style": "sqltext",
 			"TextID": "TXT.SQLTEXT.TEST"
 		}
 	},
-	"Button1": {
+
+	"Button1":
+	{
 		"Type": "Button",
 		"Attributes": {
 			"Style": "btn btn-primary",
@@ -173,39 +197,23 @@
 			"FireEvents": [ "Event1" ]
 		}
 	},
-	"ButtonInternal1": {
+
+	"ButtonInternal1":
+	{
 		"Type": "ButtonInternal",
 		"Attributes": {
 			"Style": "btn btn-primary",
-			"TextID": "TXT.BUTTON.CONTACT_SEARCH.SUBMIT",
-			"FireEvents": ["ContactSearch"]
+			"TextID": "TXT.BUTTON_INTERNAL",
+			"FireEvents": [ "ContactSearch" ]
 		}
 	},
-	"FileUpload1": {
+
+	"FileUpload1":
+	{
 		"Type": "FileUpload",
 		"Attributes": {
 			"TextID": "TXT.UPLOAD.BUTTON1",
-			"Style": "md-3",
-			"StyleDescription": "fst-italic",
-			"StyleSelectButton": "",
-			"StyleProgressContainer": "progress",
-			"StyleUploadButton": "btn btn-primary",
-			"ProgressBarStyle": "progress-bar progress-bar-striped progress-bar-animated",
-			"ProgressBarPercentageStyle": "",
-			"UploadScript": "/python/IntegrationTestUpload.py",
-			"Validate": {
-				"ObjectProperty": "Status",
-				"Operator": "!=",
-				"Value": "uploaded",
-				"ErrorContainer": "ErrorContainerID",
-				"ErrorMessage": "Der Anhang muss hinzugefügt werden!"
-			},
-			"DependOnGlobal": {
-				"Var": "GlobalVarID",
-				"Operator": "==",
-				"Value": "1",
-				"Action": "deactivate"
-			}
+			"UploadScript": "/python/Upload.py"
 		}
 	}
 }

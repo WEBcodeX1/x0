@@ -8,9 +8,47 @@
             }
         },
         {
-            "TreeSimpleElement1":
+            "OpenCloseElement1Ctr":
             {
-                "RefID": "OpenCloseElement1"
+                "RefID": "OpenCloseElement1",
+                "ElementID": "OpenCloseElement1Content"
+            }
+        },
+        {
+            "OpenCloseElement1ColLeft":
+            {
+                "RefID": "OpenCloseElement1Ctr"
+            }
+        },
+        {
+            "OpenCloseElement1ColRight":
+            {
+                "RefID": "OpenCloseElement1Ctr"
+            }
+        },
+        {
+            "TreeSimpleElementScreen1Left":
+            {
+                "RefID": "OpenCloseElement1ColLeft"
+            }
+        },
+        {
+            "OpenCloseElement4":
+            {
+                "RefID": "OpenCloseElement1ColRight"
+            }
+        },
+        {
+            "TestList1Connector":
+            {
+                "RefID": "OpenCloseElement4",
+                "ElementID": "OpenCloseElement4Content"
+            }
+        },
+        {
+            "TestList1":
+            {
+                "RefID": "TestList1Connector"
             }
         }
     ],
@@ -24,61 +62,79 @@
             }
         },
         {
-            "TreeSimpleElement2":
+            "OpenCloseElement2Ctr":
             {
-                "RefID": "OpenCloseElement2"
-            }
-        }
-    ],
-
-    "Screen3":
-    [
-        {
-            "OpenCloseElement3":
-            {
-                "RefID": "Screen3"
+                "RefID": "OpenCloseElement2",
+                "ElementID": "OpenCloseElement2Content"
             }
         },
         {
-            "OpenCloseElement4":
+            "OpenCloseElement2ColLeft":
             {
-                "RefID": "Screen3"
+                "RefID": "OpenCloseElement2Ctr"
+            }
+        },
+        {
+            "OpenCloseElement2ColMidLeft":
+            {
+                "RefID": "OpenCloseElement2Ctr"
+            }
+        },
+        {
+            "OpenCloseElement2ColMidRight":
+            {
+                "RefID": "OpenCloseElement2Ctr"
+            }
+        },
+        {
+            "OpenCloseElement2ColRight":
+            {
+                "RefID": "OpenCloseElement2Ctr"
+            }
+        },
+        {
+            "TreeSimpleElementScreen2Left":
+            {
+                "RefID": "OpenCloseElement2ColLeft"
+            }
+        },
+        {
+            "OpenCloseElement3":
+            {
+                "RefID": "OpenCloseElement2ColMidRight"
             }
         },
         {
             "OpenCloseElement5":
             {
-                "RefID": "Screen3"
+                "RefID": "OpenCloseElement2ColMidLeft"
             }
         },
         {
             "OpenCloseElement6":
             {
-                "RefID": "Screen3"
+                "RefID": "OpenCloseElement2ColRight"
             }
         },
         {
-            "TreeSimpleElement1":
+            "TreeSimpleElementScreen2MidLeft":
             {
-                "RefID": "OpenCloseElement3"
+                "RefID": "OpenCloseElement3",
+                "ElementID": "OpenCloseElement3Content"
             }
         },
         {
-            "TreeSimpleElement2":
+            "TreeSimpleElementScreen2MidRight":
             {
-                "RefID": "OpenCloseElement4"
+                "RefID": "OpenCloseElement5",
+                "ElementID": "OpenCloseElement5Content"
             }
         },
         {
-            "TreeSimpleElement1":
+            "TreeSimpleElementScreen2Right":
             {
-                "RefID": "OpenCloseElement5"
-            }
-        },
-        {
-            "TreeSimpleElement2":
-            {
-                "RefID": "OpenCloseElement6"
+                "RefID": "OpenCloseElement6",
+                "ElementID": "OpenCloseElement6Content"
             }
         }
     ]

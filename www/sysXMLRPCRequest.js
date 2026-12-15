@@ -81,7 +81,7 @@ sysCallXMLRPC.prototype.Request = function(RequestObject)
     var HeaderAccept = null;
 
     //------------------------------------------------------------------------------
-    //- REQUEST
+    //- Request
     //------------------------------------------------------------------------------
 
     if (this.RPCType == 'ASYNC') {
@@ -120,7 +120,7 @@ sysCallXMLRPC.prototype.Request = function(RequestObject)
         }
 
         //------------------------------------------------------------------------------
-        //- CACHED REQUEST
+        //- Cached Request
         //------------------------------------------------------------------------------
 
         if (this.RequestCache == false) {
@@ -131,7 +131,7 @@ sysCallXMLRPC.prototype.Request = function(RequestObject)
         }
 
         //------------------------------------------------------------------------------
-        //- PREPARE REQUEST
+        //- Prepare Request
         //------------------------------------------------------------------------------
 
         var RequestURL = '';
@@ -172,9 +172,8 @@ sysCallXMLRPC.prototype.Request = function(RequestObject)
         request.setRequestHeader('Content-Type', HeaderContentType);
         request.setRequestHeader('Accept', HeaderAccept);
 
-
         //------------------------------------------------------------------------------
-        //- AUTHENTICATION
+        //- Authentication
         //------------------------------------------------------------------------------
 
         if (this.HTTPAuthBasic == true) {
@@ -185,7 +184,7 @@ sysCallXMLRPC.prototype.Request = function(RequestObject)
         }
 
         //------------------------------------------------------------------------------
-        //- SEND REQUEST
+        //- Send Request
         //------------------------------------------------------------------------------
 
         if (this.RequestType == 'GET' && this.URL !== undefined) {
@@ -198,7 +197,7 @@ sysCallXMLRPC.prototype.Request = function(RequestObject)
     }
 
     //------------------------------------------------------------------------------
-    //- SYNCHRONOUS REUQEST
+    //- Synchronous Request
     //------------------------------------------------------------------------------
 
     if (this.RPCType == 'SYNC') {

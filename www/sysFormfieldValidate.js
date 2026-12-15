@@ -120,9 +120,9 @@ sysFormFieldValidate.prototype.validateByParams = function(ValidateID, Value, Fo
 
 sysFormFieldValidate.prototype.MinMax = function(Value, FormObj)
 {
-    const ErrorMsgMinValue = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.MIN-VALUE');
-    const ErrorMsgMaxValue = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.MAX-VALUE');
-    const ErrorMsgNotANumber = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.MINMAX-NAN');
+    const ErrorMsgMinValue = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.MIN_VALUE');
+    const ErrorMsgMaxValue = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.MAX_VALUE');
+    const ErrorMsgNotANumber = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.MINMAX_NAN');
 
     const CheckMinValue = FormObj.JSONConfig.Attributes.Min;
     const CheckMaxValue = FormObj.JSONConfig.Attributes.Max;
@@ -160,8 +160,8 @@ sysFormFieldValidate.prototype.MinMax = function(Value, FormObj)
 
 sysFormFieldValidate.prototype.IPv4Address = function(Value)
 {
-    const ErrorMsgOctetCount = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv4ADDRESS-OCTET');
-    const ErrorMsgInteger = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv4ADDRESS-INTEGER');
+    const ErrorMsgOctetCount = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv4ADDRESS_OCTET');
+    const ErrorMsgInteger = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv4ADDRESS_INTEGER');
 
     const IPArray = Value.split('.');
 
@@ -196,8 +196,8 @@ sysFormFieldValidate.prototype.IPv4Address = function(Value)
 
 sysFormFieldValidate.prototype.IPv4SubnetMask = function(Value)
 {
-    const ErrorMsgOctetCount = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv4SUBNET-OCTET');
-    const ErrorMsgBitmask = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv4SUBNET-BITMASK');
+    const ErrorMsgOctetCount = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv4SUBNET_OCTET');
+    const ErrorMsgBitmask = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv4SUBNET_BITMASK');
 
     const NetmaskArray = Value.split('.');
 
@@ -271,8 +271,8 @@ sysFormFieldValidate.prototype.IPv4SubnetMask = function(Value)
 
 sysFormFieldValidate.prototype.IPPort = function(Value)
 {
-    const ErrorMsgPortEmpty = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IP-PORT-EMPTY');
-    const ErrorMsgPortRange = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IP-PORT-RANGE');
+    const ErrorMsgPortEmpty = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IP_PORT_EMPTY');
+    const ErrorMsgPortRange = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IP_PORT_RANGE');
 
     //- check empty string
     if (Value.length == 0) {
@@ -301,8 +301,8 @@ sysFormFieldValidate.prototype.IPPort = function(Value)
 
 sysFormFieldValidate.prototype.IPv6Address = function(Value)
 {
-    const ErrorMsgQuadNibbleCount = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv6ADDRESS-QUADNIBBLE-COUNT');
-    const ErrorMsgQuadNibble = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv6ADDRESS-QUADNIBBLE-SYNTAX');
+    const ErrorMsgQuadNibbleCount = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv6ADDRESS_QUADNIBBLE_COUNT');
+    const ErrorMsgQuadNibble = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.IPv6ADDRESS_QUADNIBBLE_SYNTAX');
 
     const IPArray = Value.split(':');
 
@@ -338,7 +338,7 @@ sysFormFieldValidate.prototype.IPv6Address = function(Value)
 
 sysFormFieldValidate.prototype.DNSRecordName = function(Value)
 {
-    const ErrorMsgDNSNameLength = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DNSNAME-LENGTH');
+    const ErrorMsgDNSNameLength = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DNSNAME_LENGTH');
     const ErrorMsgDNSName = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DNSNAME');
 
     const RecordNameLength = Value.length;
@@ -376,8 +376,8 @@ sysFormFieldValidate.prototype.DNSRecordName = function(Value)
 
 sysFormFieldValidate.prototype.DateInternational = function(Value)
 {
-    const ErrorMsgDateInternational = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DATE-INTERNATIONAL-FORMAT');
-    const ErrorMsgDateInternationalInvalid = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DATE-GLOBAL-INVALIDDATE');
+    const ErrorMsgDateInternational = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DATE_INTERNATIONAL_FORMAT');
+    const ErrorMsgDateInternationalInvalid = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DATE_GLOBAL_INVALIDDATE');
 
     const DateSplit = Value.split('-');
 
@@ -421,8 +421,8 @@ sysFormFieldValidate.prototype.DateInternational = function(Value)
 
 sysFormFieldValidate.prototype.DateGerman = function(Value)
 {
-    const ErrorMsgDateGerman = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DATE-GERMAN-FORMAT');
-    const ErrorMsgDateGermanInvalid = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DATE-GLOBAL-INVALIDDATE');
+    const ErrorMsgDateGerman = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DATE_GERMAN_FORMAT');
+    const ErrorMsgDateGermanInvalid = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.DATE_GLOBAL_INVALIDDATE');
 
     const DateSplit = Value.split('.');
 
@@ -466,7 +466,7 @@ sysFormFieldValidate.prototype.DateGerman = function(Value)
 
 sysFormFieldValidate.prototype.Float = function(Value)
 {
-    const ErrorMsgFloatFormat = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.FLOAT-FORMAT-INCORRECT');
+    const ErrorMsgFloatFormat = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.FLOAT_FORMAT_INCORRECT');
 
     console.debug('CheckFloat Value:%s', Value);
 
@@ -509,6 +509,7 @@ function sysFormFieldValidateGroup()
 
 sysFormFieldValidateGroup.prototype.validate = function(FunctionID, FormfieldItems)
 {
+    console.debug('::validateGroup FunctionID:%s FormfieldItems:%o', FunctionID, FormfieldItems);
     try {
         //- reset form style to validated
         for (const FormItem of FormfieldItems) {
@@ -533,7 +534,7 @@ sysFormFieldValidateGroup.prototype.validate = function(FunctionID, FormfieldIte
 
         try {
             let RetValue = sysFactory.UserValidateGroup.ValidateFunc[FunctionID](FormfieldItems);
-            console.debug('::User validateGroup() RetValue:%o', RetValue);
+            console.debug('::validateGroup RetValue:%o', RetValue);
             if (
                 (typeof RetValue == 'object' && RetValue['Error'] == true) || (RetValue == true)) {
                 for (const FormItem of FormfieldItems) {
@@ -565,12 +566,12 @@ sysFormFieldValidateGroup.prototype.CheckDiffer = function(Items)
 
     for (ItemID in Items) {
         Item = Items[ItemID];
-        UniqueElements[Item.getObjectData()] = 0;
+        UniqueElements[Item.RuntimeGetDataFunc()] = 0;
     }
 
     for (ItemID in Items) {
         Item = Items[ItemID];
-        UniqueElements[Item.getObjectData()] += 1;
+        UniqueElements[Item.RuntimeGetDataFunc()] += 1;
     }
 
     var FormFieldsCount = Object.keys(Items).length;
@@ -591,7 +592,7 @@ sysFormFieldValidateGroup.prototype.CheckNull = function(Items)
     var i=0;
     for (Index in Items) {
         var Item = Items[Index];
-        var ItemData = Item.getObjectData();
+        var ItemData = Item.RuntimeGetDataFunc();
         console.debug('::CheckNull Item:%o ItemData:%s', Item, ItemData);
         if (ItemData == '<NULL>') { return true; }
     }
@@ -608,7 +609,7 @@ sysFormFieldValidateGroup.prototype.CheckEmpty = function(Items)
     var i=0;
     for (Index in Items) {
         var Item = Items[Index];
-        var ItemData = Item.getObjectData();
+        var ItemData = Item.RuntimeGetDataFunc();
         console.debug('::CheckEmpty Item:%o ItemData:%s', Item, ItemData);
         if (ItemData.length == 0) { return true; }
     }
@@ -631,13 +632,13 @@ sysFormFieldValidateGroup.prototype.CheckDatePeriodOneYear = function(Items)
         const ItemEndMonth = Items[4];
         const ItemEndYear = Items[5];
 
-        var BeginDay = ItemStartDay.getObjectData();
-        var BeginMonth = ItemStartMonth.getObjectData();
-        var BeginYear = ItemStartYear.getObjectData();
+        var BeginDay = ItemStartDay.RuntimeGetDataFunc();
+        var BeginMonth = ItemStartMonth.RuntimeGetDataFunc();
+        var BeginYear = ItemStartYear.RuntimeGetDataFunc();
 
-        var EndDay = ItemEndDay.getObjectData();
-        var EndMonth = ItemEndMonth.getObjectData();
-        var EndYear = ItemEndYear.getObjectData();
+        var EndDay = ItemEndDay.RuntimeGetDataFunc();
+        var EndMonth = ItemEndMonth.RuntimeGetDataFunc();
+        var EndYear = ItemEndYear.RuntimeGetDataFunc();
 
         if (BeginDay === undefined || EndDay === undefined) { return true; }
 
@@ -663,8 +664,8 @@ sysFormFieldValidateGroup.prototype.CheckDatePeriodOneYear = function(Items)
 sysFormFieldValidateGroup.prototype.CheckDatePeriodOneYearDP = function(Items)
 {
     try {
-        const DateStartSplit = Items[0].getObjectData().split('-');
-        const DateEndSplit = Items[1].getObjectData().split('-');
+        const DateStartSplit = Items[0].RuntimeGetDataFunc().split('-');
+        const DateEndSplit = Items[1].RuntimeGetDataFunc().split('-');
 
         var BeginDay = DateStartSplit[2];
         var BeginMonth = DateStartSplit[1];
@@ -697,10 +698,10 @@ sysFormFieldValidateGroup.prototype.CheckDatePeriodOneYearDP = function(Items)
 
 sysFormFieldValidateGroup.prototype.CheckItemsOr = function(Items)
 {
-    const ErrorMessage = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.FIELDS-2ITEMS-OR-LENGTH');
+    const ErrorMessage = sysFactory.getText('TXT.SYS.ERROR.FORMVALIDATE.FIELDS_2ITEMS_OR_LENGTH');
 
-    const Item1Value = Items[0].getObjectData();
-    const Item2Value = Items[1].getObjectData();
+    const Item1Value = Items[0].RuntimeGetDataFunc();
+    const Item2Value = Items[1].RuntimeGetDataFunc();
 
     console.debug('Val1:%s Val2:%s', Item1Value.length, Item2Value.length);
 
@@ -724,8 +725,8 @@ sysFormFieldValidateGroup.prototype.CheckItemsMatch = function(Items)
     const Attributes1 = Items[0].JSONConfig.Attributes;
     const Attributes2 = Items[1].JSONConfig.Attributes;
 
-    const Item1Value = Items[0].getObjectData();
-    const Item2Value = Items[1].getObjectData();
+    const Item1Value = Items[0].RuntimeGetDataFunc();
+    const Item2Value = Items[1].RuntimeGetDataFunc();
 
     console.debug('Val1:%s Val2:%s', Item1Value.length, Item2Value.length);
 
@@ -747,7 +748,7 @@ sysFormFieldValidateGroup.prototype.MinOneItemNotNull = function(Items)
 
     for (Index in Items) {
         Item = Items[Index];
-        const ItemValue = Items[Index].getObjectData();
+        const ItemValue = Items[Index].RuntimeGetDataFunc();
         if (ItemValue.length > 0) {
             ItemsNotNull += 1;
         }
@@ -765,7 +766,7 @@ sysFormFieldValidateGroup.prototype.MinOneItemNotNull = function(Items)
 
 sysFormFieldValidateGroup.prototype.CheckTableRows = function(Items)
 {
-    const TableData = Items[0].getObjectData();
+    const TableData = Items[0].RuntimeGetDataFunc();
 
     if (TableData.length == 0) {
         return true;
@@ -784,8 +785,8 @@ sysFormFieldValidateGroup.prototype.DNSRecordValuePlusType = function(Items)
     const DNSValueTypeObj = Items[0];
     const DNSValueObj = Items[1];
 
-    const DNSValueType = DNSValueTypeObj.getObjectData();
-    const DNSValue = DNSValueObj.getObjectData();
+    const DNSValueType = DNSValueTypeObj.RuntimeGetDataFunc();
+    const DNSValue = DNSValueObj.RuntimeGetDataFunc();
 
     var ValidateID;
 

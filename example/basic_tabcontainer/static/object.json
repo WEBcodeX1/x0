@@ -1,4 +1,26 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes":
+		{
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
+	"Link1":
+	{
+		"Type": "Link",
+		"Attributes": {
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-table-columns",
+			"TextID": "TXT.MENU.BASIC_TABCONTAINER.SCREEN1",
+			"Action": "switchscreen",
+			"ScreenID": "Screen1"
+		}
+	},
+
 	"TabContainer1":
 	{
 		"Type": "TabContainer",
@@ -10,47 +32,55 @@
 					"Attributes":
 						{
 							"Default": true,
-							"TextID": "TXT.BASIC-TABCONTAINER.TAB1",
-							"Style": "col-md-4"
+							"TextID": "TXT.BASIC_TABCONTAINER.TAB1",
+							"Style": "col-md-4",
+							"IconStyle": "fa-solid fa-comment"
 						}
 				},
 				{
 					"ID": "Tab2",
 					"Attributes":
 						{
-							"TextID": "TXT.BASIC-TABCONTAINER.TAB2",
-							"Style": "col-md-8"
+							"TextID": "TXT.BASIC_TABCONTAINER.TAB2",
+							"Style": "col-md-8",
+							"IconStyle": "fa-solid fa-comments"
 						}
 				}
 			]
 		}
 	},
 
-	"Link1":
+	"CSSContainerTab1":
 	{
-		"Type": "Link",
+		"Type": "DivUnique",
 		"Attributes": {
-			"Style": "btn btn-secondary d-none",
-			"TextID": "TXT.MENU.BASIC-TABCONTAINER.SCREEN1",
-			"ScreenID": "Screen1"
+			"Style": "p-3 border border-4 border-rounded border-white"
 		}
 	},
 
-	"SQLText1":
+	"Text1":
 	{
-		"Type": "SQLText",
+		"Type": "Text",
 		"Attributes": {
-			"Style": "md-4",
-			"TextID": "TXT.BASIC-TABCONTAINER.TEXT1"
+			"Style": "h3 p-2 md-4",
+			"TextID": "TXT.BASIC_TABCONTAINER.TEXT1"
 		}
 	},
 
-	"SQLText2":
+	"CSSContainerTab2":
 	{
-		"Type": "SQLText",
+		"Type": "DivUnique",
 		"Attributes": {
-			"Style": "md-4",
-			"TextID": "TXT.BASIC-TABCONTAINER.TEXT2"
+			"Style": "p-3 border border-4 border-rounded border-white"
+		}
+	},
+
+	"Text2":
+	{
+		"Type": "Text",
+		"Attributes": {
+			"Style": "h3 p-2 md-4",
+			"TextID": "TXT.BASIC_TABCONTAINER.TEXT2"
 		}
 	}
 }

@@ -19,6 +19,7 @@ sysMergeObjects = function(Object1, Object2)
 {
     let o1 = Object.assign({}, Object1);
     let o2 = Object.assign({}, Object2);
+
     for (const Key in o2) {
         // if processing type Object, recurse
         if (o2[Key].constructor == Object) {

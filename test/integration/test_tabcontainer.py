@@ -4,8 +4,6 @@ import time
 import pytest
 import logging
 
-import globalconf
-
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
@@ -22,29 +20,7 @@ wd_options.add_argument('headless')
 @pytest.fixture(scope='module')
 def config():
 
-    try:
-        run_namespace = os.environ['RUN_NAMESPACE']
-    except Exception as e:
-        run_namespace = None
-
-    try:
-        run_kube_env = os.environ['KUBERNETES_SERVICE_HOST']
-    except Exception as e:
-        run_kube_env = None
-
-    try:
-        domain_suffix = '.' + run_namespace
-    except Exception as e:
-        domain_suffix = ''
-
-    if run_kube_env is not None:
-        domain_suffix += '.svc.cluster.local'
-
-    vhost_test_urls = globalconf.setup()
-
-    logger.info('test urls:{}'.format(vhost_test_urls))
-
-    selenium_server_url = 'http://selenium-server-0{}:4444'.format(domain_suffix)
+    selenium_server_url = 'http://selenium-server-local:4444'
 
     logger.info('selenium server url:{}'.format(selenium_server_url))
 
@@ -57,7 +33,7 @@ def config():
     config["timeout"] = 10
     config["driver"] = wd
 
-    get_url = '{}/python/Index.py?appid=test_tabcontainer'.format(vhost_test_urls['x0-app'])
+    get_url = 'http://x0-app.x0.localnet/python/Index.py?appid=test_tabcontainer'
 
     logger.info('test (get) url:{}'.format(get_url))
 
@@ -74,52 +50,77 @@ class TestTabContainer:
         d = config["driver"]
         wait = WebDriverWait(d, config["timeout"])
 
-        TabContainerID = 'Screen1_TabContainer1_TabContainer1TabsContainer'
+        TabContainerID = 'TabContainer1'
 
-        wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, "#{}".format(TabContainerID))))
+        wait.until(EC.presence_of_element_located((By.ID, TabContainerID)))
 
-        tab1_button = d.find_element(By.CSS_SELECTOR, "#{}_Tab1".format(TabContainerID))
-        tab2_button = d.find_element(By.CSS_SELECTOR, "#{}_Tab2".format(TabContainerID))
-        tab3_button = d.find_element(By.CSS_SELECTOR, "#{}_Tab3".format(TabContainerID))
-        tab4_button = d.find_element(By.CSS_SELECTOR, "#{}_Tab4".format(TabContainerID))
+        tab1_element = d.find_element(By.ID, "Tab1")
+        tab2_element = d.find_element(By.ID, "Tab2")
+        tab3_element = d.find_element(By.ID, "Tab3")
+        tab4_element = d.find_element(By.ID, "Tab4")
 
-        TabContainerContentID = 'Screen1_TabContainer1_TabContainer1Ctnt'
+        tab1_text_element = d.find_element(By.ID, "Tab1_Tab1Text")
+        tab2_text_element = d.find_element(By.ID, "Tab2_Tab2Text")
+        tab3_text_element = d.find_element(By.ID, "Tab3_Tab3Text")
+        tab4_text_element = d.find_element(By.ID, "Tab4_Tab4Text")
 
-        tab1_container = d.find_element(By.CSS_SELECTOR, "#{}_Tab1Content".format(TabContainerContentID))
-        tab2_container = d.find_element(By.CSS_SELECTOR, "#{}_Tab2Content".format(TabContainerContentID))
-        tab3_container = d.find_element(By.CSS_SELECTOR, "#{}_Tab3Content".format(TabContainerContentID))
-        tab4_container = d.find_element(By.CSS_SELECTOR, "#{}_Tab4Content".format(TabContainerContentID))
+        tab1_content_element = d.find_element(By.ID, "TabContainer1Ctnt_Tab1Content")
+        tab2_content_element = d.find_element(By.ID, "TabContainer1Ctnt_Tab2Content")
+        tab3_content_element = d.find_element(By.ID, "TabContainer1Ctnt_Tab3Content")
+        tab4_content_element = d.find_element(By.ID, "TabContainer1Ctnt_Tab4Content")
 
-        # Following our test-setup, tab2 is selected by default
-        logging.info("Checking for default tab (#2) to be selected..")
-        assert tab2_container.is_displayed(), "Default tab content (#2) isn't displayed."
+        tab1_content_text_element = d.find_element(By.ID, "TabContainer1Ctnt_Tab1Content_SQLText1")
+        tab2_content_text_element = d.find_element(By.ID, "TabContainer1Ctnt_Tab2Content_SQLText2")
+        tab3_content_text_element = d.find_element(By.ID, "TabContainer1Ctnt_Tab3Content_SQLText3")
+        tab4_content_text_element = d.find_element(By.ID, "TabContainer1Ctnt_Tab4Content_SQLText4")
 
-        logging.info("Clicking tab1 button..")
-        tab1_button.click()
-        assert tab1_container.is_displayed(), "Tab switching is not working (#1)."
-        assert tab2_container.is_displayed() == False, "Wrong container (#2) is still displayed."
-        assert tab3_container.is_displayed() == False, "Wrong container (#3) is still displayed."
-        assert tab4_container.is_displayed() == False, "Wrong container (#4) is still displayed."
+        # Check tab text element values
+        assert tab1_text_element.get_attribute("innerHTML") == 'Tab Nr.1' , "Incorrect tab text"
+        assert tab2_text_element.get_attribute("innerHTML") == 'Tab Nr.2' , "Incorrect tab text"
+        assert tab3_text_element.get_attribute("innerHTML") == 'Tab Nr.3' , "Incorrect tab text"
+        assert tab4_text_element.get_attribute("innerHTML") == 'Tab Nr.4' , "Incorrect tab text"
 
-        logging.info("Clicking tab2 button..")
-        tab2_button.click()
-        assert tab2_container.is_displayed(), "Tab switching is not working (#2)."
-        assert tab1_container.is_displayed() == False, "Wrong container (#1) is still displayed."
-        assert tab3_container.is_displayed() == False, "Wrong container (#3) is still displayed."
-        assert tab4_container.is_displayed() == False, "Wrong container (#4) is still displayed."
+        # Check tab content text element values
+        assert tab1_content_text_element.get_attribute("innerHTML") == 'SQL-Text Nr.1' , "Incorrect tab content text"
+        assert tab2_content_text_element.get_attribute("innerHTML") == 'SQL-Text Nr.2' , "Incorrect tab content text"
+        assert tab3_content_text_element.get_attribute("innerHTML") == 'SQL-Text Nr.3' , "Incorrect tab content text"
+        assert tab4_content_text_element.get_attribute("innerHTML") == 'SQL-Text Nr.4' , "Incorrect tab content text"
 
-        logging.info("Clicking tab3 button..")
-        tab3_button.click()
-        assert tab3_container.is_displayed(), "Tab switching is not working (#3)."
-        assert tab1_container.is_displayed() == False, "Wrong container (#1) is still displayed."
-        assert tab2_container.is_displayed() == False, "Wrong container (#2) is still displayed."
-        assert tab4_container.is_displayed() == False, "Wrong container (#4) is still displayed."
+        # Check tab is selected by default
+        logger.info("Checking if default tab has been selected correctly")
+        assert tab2_content_element.is_displayed(), "Default tab does not display correctly."
 
-        logging.info("Clicking tab4 button..")
-        tab4_button.click()
-        assert tab4_container.is_displayed(), "Tab switching is not working (#4)."
-        assert tab1_container.is_displayed() == False, "Wrong container (#1) is still displayed."
-        assert tab2_container.is_displayed() == False, "Wrong container (#2) is still displayed."
-        assert tab3_container.is_displayed() == False, "Wrong container (#3) is still displayed."
+        # Check working tab1
+        logger.info("Click tab1.")
+        tab1_element.click()
+        assert tab1_content_element.is_displayed(), "Tab switching broken (#1)."
+        assert tab2_content_element.is_displayed() == False, "Invalid, container (#2) is still displayed."
+        assert tab3_content_element.is_displayed() == False, "Invalid, container (#3) is still displayed."
+        assert tab4_content_element.is_displayed() == False, "Invalid, container (#4) is still displayed."
 
+        # Check working tab2
+        logger.info("Click tab2.")
+        tab2_element.click()
+        assert tab2_content_element.is_displayed(), "Tab switching broken (#2)."
+        assert tab1_content_element.is_displayed() == False, "Invalid, container (#1) is still displayed."
+        assert tab3_content_element.is_displayed() == False, "Invalid, container (#3) is still displayed."
+        assert tab4_content_element.is_displayed() == False, "Invalid, container (#4) is still displayed."
+
+        # Check working tab3
+        logger.info("Click tab3.")
+        tab3_element.click()
+        assert tab3_content_element.is_displayed(), "Tab switching broken (#3)."
+        assert tab1_content_element.is_displayed() == False, "Invalid, container (#1) is still displayed."
+        assert tab2_content_element.is_displayed() == False, "Invalid, container (#2) is still displayed."
+        assert tab4_content_element.is_displayed() == False, "Invalid, container (#4) is still displayed."
+
+        # Check working tab4
+        logger.info("Click tab4.")
+        tab4_element.click()
+        assert tab4_content_element.is_displayed(), "Tab switching broken (#4)."
+        assert tab1_content_element.is_displayed() == False, "Invalid, container (#1) is still displayed."
+        assert tab2_content_element.is_displayed() == False, "Invalid, container (#2) is still displayed."
+        assert tab3_content_element.is_displayed() == False, "Invalid, container (#3) is still displayed."
+
+        # Quit driver after test run has been finished
         d.quit()

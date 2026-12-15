@@ -21,3 +21,4 @@ PGPASSWORD=${PSQL_ROOT_PWD} psql -U postgres ${DB_HOST} -f /tmp/01-create-databa
 PGPASSWORD=${PSQL_ROOT_PWD} psql -U postgres ${DB_HOST} -f /tmp/02-x0-sys-DB.sql
 PGPASSWORD=${PSQL_ROOT_PWD} psql -U postgres ${DB_HOST} -d ${DB_NAME} -f ${BASEDIR}/database/03-insert-sys-config.sql
 PGPASSWORD=${PSQL_ROOT_PWD} psql -U postgres ${DB_HOST} -d ${DB_NAME} -f ${BASEDIR}/database/04-sys-text.sql
+PGPASSWORD=${PSQL_ROOT_PWD} psql -U postgres ${DB_HOST} -d ${DB_NAME} -f ${BASEDIR}/database/05-sys-static-text.sql

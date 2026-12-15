@@ -28,8 +28,10 @@ function sysFactory()
         "ImageSelector": sysObjImageSelector,
         "BadgeSelector": sysObjBadgeSelector,
         "SQLText": sysObjSQLText,
+        "Text": sysObjSQLText,
         "Button": sysObjButton,
         "ButtonInternal": sysObjButtonInternal,
+        "Link": sysObjButtonInternal,
         "List": sysList,
         "FormfieldList": sysFormfieldList,
         "ServiceConnector": sysServiceConnector,
@@ -142,7 +144,7 @@ sysFactory.prototype.init = function()
 
 sysFactory.prototype.addScreen = function(ScreenID, SkeletonData) {
 
-    //console.debug('::addScreen ScreenID:%s SkeletonData:%o', ScreenID, SkeletonData);
+    console.debug('::addScreen ScreenID:%s SkeletonData:%o', ScreenID, SkeletonData);
 
     var ScreenObj = new sysScreen();
 
@@ -154,8 +156,6 @@ sysFactory.prototype.addScreen = function(ScreenID, SkeletonData) {
     }
     catch(err) {
     }
-
-    //console.debug('::addScreen add LinkObject:%o to ScreenObj:%o', LinkObj, ScreenObj);
 
     this.Screens[ScreenID] = ScreenObj;
     ScreenObj.setup();
@@ -349,11 +349,24 @@ sysFactory.prototype.updateLanguageObjectsGlobal = function()
     for (const ScreenID in this.Screens)
     {
         console.debug('updateSQLObjects ScreenID:%s', ScreenID);
+
         const TextObjects = this.getObjectsByType(ScreenID, 'SQLText');
         console.debug('updateSQLObjects TxtObjects:%o', TextObjects);
         for (const TextObjID in TextObjects) {
             const TextObj = TextObjects[TextObjID];
             TextObj.update();
+        }
+
+        const Objects1 = this.getObjectsByType(ScreenID, 'FormfieldPulldown');
+        const Objects2 = this.getObjectsByType(ScreenID, 'FormfieldText');
+        const Objects3 = this.getObjectsByType(ScreenID, 'FormfieldTextarea');
+
+        const UpdateObjects = Object.assign(Objects1, Objects2, Objects3);
+
+        console.debug('updateSQLObjects PulldownObjects:%o', UpdateObjects);
+        for (const UpdateObjID in UpdateObjects) {
+            const UpdateObj = UpdateObjects[UpdateObjID];
+            UpdateObj.rerenderObject();
         }
     }
 }
@@ -368,7 +381,7 @@ sysFactory.prototype.setupObjectRefsRecursive = function(ObjDefs, RefObj)
     for (const ObjItem of ObjDefs)
     {
         CurrentObject = ObjItem['SysObject'];
-        CurrentObject.ObjectID = ObjItem['id']
+        CurrentObject.ObjectID = ObjItem['id'];
         CurrentObject.JSONConfig = { "Attributes": ObjItem['JSONAttributes'] };
 
         if (ObjItem['id'] !== undefined) {

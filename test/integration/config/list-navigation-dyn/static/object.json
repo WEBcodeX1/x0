@@ -11,51 +11,36 @@
 	"FormfieldListSrc": {
 		"Type": "FormfieldList",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "Formcontainer",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n6",
-						"HeaderIcon": "fa-solid fa-microscope",
-						"HeaderTextID": "TXT.TEST.LISTNAV-DYN.HEADER1",
-						"SubHeaderTextID": "TXT.TEST.LISTNAV-DYN.SUBHEADER1"
-					},
-					"Formfields": [
-						"ListCol1",
-						"ListCol2",
-						"ListCol3"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 3,
-					"ColStyle": "col-md-4"
-				}
+			"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
+			"ObjectIDs": [
+				"ListCol1",
+				"ListCol2",
+				"ListCol3"
 			],
+			"RowStyle": "row",
+			"RowAfterElements": 3,
+			"ColStyle": "col-md-4",
 			"ErrorContainer": "FormfieldListSrcErrorContainer"
 		}
 	},
 
 	"ListCol1": {
-		"Type": "Formfield",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
 	"ListCol2": {
-		"Type": "Formfield",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
 	"ListCol3": {
-		"Type": "Formfield",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},

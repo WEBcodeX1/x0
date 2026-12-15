@@ -1,5 +1,4 @@
 FROM ubuntu:26.04
-MAINTAINER Claus Prüfer
 
 ARG DEBIAN_FRONTEND=noninteractive
 
@@ -19,8 +18,9 @@ RUN TZ="Europe/Berlin" apt-get -qq install -y tzdata locales
 
 RUN apt-get -qq install -y ./$APP_DEB_FILE
 
-CMD /var/lib/x0/app-setup/bin/kubernetes-setup-db.sh
+CMD [ "/var/lib/x0/app-setup/bin/kubernetes-setup-db.sh" ]
 
-LABEL org.opencontainers.image.source=https://github.com/WEBcodeX1/x0
-LABEL org.opencontainers.image.description="x0 docker container image - kubernetes database install component"
+LABEL org.opencontainers.image.source=https://ghcr.io/webcodex1/x0-db-install:latest
+LABEL org.opencontainers.image.description="x0 Docker Container Image - Kubernetes Database Install Component"
+LABEL org.opencontainers.image.maintainer="Claus Prüfer"
 LABEL org.opencontainers.image.licenses=AGPL-3.0-or-later

@@ -194,7 +194,6 @@ sysObjAsyncNotifyIndicatorItem.prototype.processResult = function(Status)
             this.setProcessStatus(2);
     }
 
-    this.setDisplayText(UpdateDisplayText);
     this.updateDisplay();
 
     //- on success, fire events
@@ -246,7 +245,9 @@ sysObjAsyncNotifyIndicatorItem.prototype.updateDisplayText = function()
 {
     switch (this.ProcessStatus) {
         case 0:
-            this.DisplayText = sysFactory.getText('TXT.SYS.NOTIFYINDICATOR.SUCCESS') + ' (' + this.DisplaySuccess + ')';
+            const SuccessSysText = sysFactory.getText('TXT.SYS.NOTIFYINDICATOR.SUCCESS');
+            const SuccessText = sysFactory.getText(this.DisplaySuccess);
+            this.DisplayText = SuccessSysText + ' (' + SuccessText + ').';
             break;
         case 1:
             this.DisplayText = sysFactory.getText('TXT.SYS.NOTIFYINDICATOR.ERROR') + ' "' + this.ID + '"';

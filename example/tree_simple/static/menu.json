@@ -1,8 +1,14 @@
 [
-    {
-        "TreeSimpleElement2":
-        {
-            "RefID": "sysMenu"
-        }
-    }
+	{
+		"x0Logo":
+		{
+			"RefID": "sysMenu"
+		}
+	},
+	{
+		"TreeSimpleElementMenu":
+		{
+			"RefID": "sysMenu"
+		}
+	}
 ]

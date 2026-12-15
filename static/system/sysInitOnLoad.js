@@ -126,15 +126,15 @@ function InitOk(XHR) {
     //- Set System Vars
     //----------------------------------------------------------------------------
 
-    sysFactory.DisplayDefaultScreen         = sysVarDisplayDefaultScreen;
+    sysFactory.DisplayDefaultScreen         = 'Introduction';
 
-    sysFactory.SysDebugLevel                = sysVarDebugLevel;
+    sysFactory.SysDebugLevel                = 10;
     sysFactory.SysSessionID                 = 'SYS_SESSION';
     sysFactory.SysUserID                    = UserID;
     sysFactory.SysSessionValue              = UserSession;
     sysFactory.MsgServerGetURL              = 'http://x0-msg-server.x0.localnet:8080/python/MsgHandler.py';
 
-    sysFactory.ParentWindowURL              = sysVarParentWindowURL;
+    sysFactory.ParentWindowURL              = null;
 
 
     //----------------------------------------------------------------------------

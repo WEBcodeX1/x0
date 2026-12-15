@@ -1,142 +1,231 @@
 {
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
+
 	"Link1":
 	{
 		"Type": "Link",
 		"Attributes": {
-			"Style": "btn btn-primary d-none",
-			"TextID": "TXT.LINK.EXAMPLE.OBJECT-INSTANCES.SCREEN1",
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-layer-group",
+			"TextID": "TXT.MENU.EXAMPLE_OBJECT_INSTANCES.SCREEN1",
+			"Action": "switchscreen",
 			"ScreenID": "Screen1"
+		}
+	},
+
+	"Link2":
+	{
+		"Type": "Link",
+		"Attributes": {
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-clone",
+			"TextID": "TXT.MENU.EXAMPLE_OBJECT_INSTANCES.SCREEN2",
+			"Action": "switchscreen",
+			"ScreenID": "Screen2"
+		}
+	},
+
+	"Link3":
+	{
+		"Type": "Link",
+		"Attributes": {
+			"Style": "btn btn-secondary w-100",
+			"IconStyle": "fa-solid fa-clone",
+			"TextID": "TXT.MENU.EXAMPLE_OBJECT_INSTANCES.SCREEN3",
+			"Action": "switchscreen",
+			"ScreenID": "Screen3"
 		}
 	},
 
 	"Formlist1": {
 		"Type": "FormfieldList",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "Section1",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n6",
-						"HeaderIcon": "fa-solid fa-user",
-						"HeaderTextID": "TXT.EXAMPLE.OBJECT-INSTANCES.FORMLIST1.HEADER",
-						"SubHeaderTextID": "TXT.EXAMPLE.OBJECT-INSTANCES.FORMLIST1.SUBHEADER"
-					},
-					"Formfields": [
-						"Form1Descr",
-						"Form1",
-						"Form2Descr",
-						"Form2"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 4,
-					"ColStyle": "col-md-6",
-					"ColAfterElements": 2
-				}
-			]
+			"Style": "card border border-dark-subtle border-4 p-3 mb-3",
+			"ObjectIDs": [
+				"Form1Label",
+				"Form1",
+				"Form2Label",
+				"Form2",
+				"Form3Label",
+				"Form3",
+				"Form4Label",
+				"Form4"
+			],
+			"RowStyle": "row p-3",
+			"RowAfterElements": 4,
+			"ColStyle": "col-md-6",
+			"ColAfterElements": 2
 		}
 	},
 
-	"Form1Descr": {
-		"Type": "Formfield",
+	"Form1Label": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.OBJECT-INSTANCES.FORM1-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-barcode",
+			"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.FORM1_LABEL"
 		}
 	},
 
 	"Form1": {
-		"Type": "Formfield",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Disabled": true,
 			"Value": "Form1 Disabled Value",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
-	"Form2Descr": {
-		"Type": "Formfield",
+	"Form2Label": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.OBJECT-INSTANCES.FORM2-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-table-cells",
+			"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.FORM2_LABEL"
 		}
 	},
 
 	"Form2": {
-		"Type": "Formfield",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
-	"Formlist2": {
-		"Type": "FormfieldList",
-		"RefID": "Formlist1",
+	"Form3Label": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Sections": [
-				{
-					"ID": "Section2",
-					"Object": "FormSectionHeader",
-					"ObjectAttributes": {
-						"Style": "card card-line bg-body-tertiary border border-dark border-2 mb-3",
-						"SubStyle": "card-body mt-n6",
-						"HeaderIcon": "fa-regular fa-font-awesome",
-						"HeaderTextID": "TXT.EXAMPLE.OBJECT-INSTANCES.FORMLIST2.HEADER",
-						"SubHeaderTextID": "TXT.EXAMPLE.OBJECT-INSTANCES.FORMLIST2.SUBHEADER"
-					},
-					"Formfields": [
-						"Form3Descr",
-						"Form3",
-						"Form4Descr",
-						"Form4"
-					],
-					"RowStyle": "row",
-					"RowAfterElements": 4,
-					"ColStyle": "col-md-6",
-					"ColAfterElements": 2
-				}
-			]
-		}
-	},
-
-	"Form3Descr": {
-		"Type": "Formfield",
-		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.OBJECT-INSTANCES.FORM3-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.FORM3_LABEL"
 		}
 	},
 
 	"Form3": {
-		"Type": "Formfield",
+		"Type": "FormfieldText",
 		"Attributes": {
-			"Type": "text",
 			"Disabled": true,
 			"Value": "Form3 Disabled Value",
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
-	"Form4Descr": {
-		"Type": "Formfield",
+	"Form4Label": {
+		"Type": "FormfieldLabel",
 		"Attributes": {
-			"Type": "label",
-			"TextID": "TXT.EXAMPLE.OBJECT-INSTANCES.FORM4-LABEL"
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user-group",
+			"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.FORM4_LABEL"
 		}
 	},
 
 	"Form4": {
-		"Type": "Formfield",
+		"Type": "FormfieldPulldown",
 		"Attributes": {
-			"Type": "text",
+			"Style": "form-select w-100",
+			"Options": [
+				{
+					"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.PD_OPTION.1",
+					"Value": 10,
+					"Default": true
+				},
+				{
+					"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.PD_OPTION.2",
+					"Value": 20
+				},
+				{
+					"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.PD_OPTION.3",
+					"Value": 30
+				}
+			]
+		}
+	},
+
+	"Formlist2": {
+		"InstanceOf": "Formlist1",
+		"AttributesOverwrite": {
+			"RowStyle": "row p-2 pt-1",
+			"RowAfterElements": 4,
+			"ColStyle": [
+				"col-md-6 p-2 pt-0",
+				"col-md-6 p-2 pt-0",
+				"col-md-6 p-2 pt-0",
+				"col-md-6 p-2 pt-0",
+				"col-md-6 p-2 pt-0",
+				"col-md-6 p-2 pt-0",
+				"col-md-12 p-2 pt-0"
+			],
+			"ColAfterElements": 2
+		},
+		"Attributes": {
+			"ObjectIDs": [
+				"Form5Label",
+				"Form5",
+				"Form6Label",
+				"Form6",
+				"Form7Label",
+				"Form7"
+			]
+		}
+	},
+
+	"Form5Label": {
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.FORM5_LABEL"
+		}
+	},
+
+	"Form5": {
+		"Type": "FormfieldCheckbox",
+		"Attributes": {
+			"Style": "form-check border-secondary form-check-input mb-1 p-1 w-100",
+			"Value": true
+		}
+	},
+
+	"Form6Label": {
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.FORM6_LABEL"
+		}
+	},
+
+	"Form6": {
+		"Type": "FormfieldText",
+		"Attributes": {
 			"Style": "form-control mb-1 p-1 w-100"
 		}
 	},
 
-	"ServiceConnector":
+	"Form7Label": {
+		"Type": "FormfieldLabel",
+		"Attributes": {
+			"Style": "p-1 w-100 text-primary-emphasis h5",
+			"IconStyle": "fa-solid fa-user",
+			"TextID": "TXT.EXAMPLE.OBJECT_INSTANCES.FORM7_LABEL"
+		}
+	},
+
+	"Form7": {
+		"Type": "FormfieldTextarea",
+		"Attributes": {
+			"Style": "form-control mb-1 p-1 w-100"
+		}
+	},
+
+	"ServiceConnectorList1":
 	{
 		"Type": "ServiceConnector",
 		"Attributes":
@@ -152,12 +241,16 @@
 	"TestList1":
 	{
 		"Type": "List",
-		"RefID": "TestList2",
 		"Attributes":
 		{
-			"Style": "border rounded-top rounded-bottom",
-			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom",
-			"RowCount": 12,
+			"Style": "p-3",
+			"HeaderStyle": {
+				"id": "col-md-2 p-3 m-0 border-dark-subtle border-end text-primary-emphasis h4",
+				"col1": "col-md-5 p-3 m-0 border-dark-subtle border-end text-primary-emphasis h4",
+				"col2": "col-md-5 p-3 m-0 text-primary-emphasis h4"
+			},
+			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-dark-subtle border-bottom",
+			"RowCount": 6,
 			"Navigation": true,
 			"SrcDataObjects":
 			{
@@ -172,53 +265,129 @@
 			"Columns": [
 				{
 					"ID": "id",
-					"VisibleState": "hidden"
+					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL1",
+					"HeaderIconStyle": "fa-solid fa-barcode"
 				},
 				{
 					"ID": "col1",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT-INSTANCES.TABLE-HEADER.COL1",
-					"HeaderStyle": "col-md-3 p-3 border-end"
+					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL2",
+					"HeaderIconStyle": "fa-solid fa-square-check"
 				},
 				{
 					"ID": "col2",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT-INSTANCES.TABLE-HEADER.COL2",
-					"HeaderStyle": "col-md-3 p-3 border-end"
+					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL3",
+					"HeaderIconStyle": "fa-solid fa-file"
 				}
 			],
-			"RowStyle": "row m-0 border-bottom border-right"
+			"RowStyle": "row m-0 border-dark-subtle border-bottom",
+			"RowAfterElements": 3,
+			"ColStyle": [
+				"col-md-2 p-3 border-dark-subtle border-end",
+				"col-md-5 p-3 border-dark-subtle border-end",
+				"col-md-5 p-3"
+			]
 		}
+	},
+
+	"ServiceConnectorList2":
+	{
+		"InstanceOf": "ServiceConnectorList1"
 	},
 
 	"TestList2":
 	{
-		"Type": "List",
+		"InstanceOf": "TestList1",
+		"AttributesOverwrite": {
+			"HeaderStyle": {
+				"id": "col-md-2 p-3 m-0 border-dark-subtle border-end text-primary-emphasis h4",
+				"col1": "col-md-3 p-3 m-0 border-dark-subtle border-end text-primary-emphasis h4",
+				"col2": "col-md-3 p-3 m-0 border-dark-subtle border-end text-primary-emphasis h4",
+				"col3": "col-md-2 p-3 m-0 border-dark-subtle border-end text-primary-emphasis h4",
+				"col4": "col-md-2 p-3 m-0 text-primary-emphasis h4"
+			},
+			"RowCount": 10,
+			"RowAfterElements": 5,
+			"ColStyle": [
+				"col-md-2 p-3 border-dark-subtle border-end",
+				"col-md-3 p-3 border-dark-subtle border-end",
+				"col-md-3 p-3 border-dark-subtle border-end",
+				"col-md-2 p-3 border-dark-subtle border-end",
+				"col-md-2 p-3"
+			]
+		},
 		"Attributes":
 		{
-			"Style": "border rounded-top rounded-bottom",
-			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom",
-			"RowCount": 12,
 			"Columns": [
 				{
 					"ID": "col3",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT-INSTANCES.TABLE-HEADER.COL3",
-					"HeaderStyle": "col-md-3 p-3 border-end"
+					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL4",
+					"HeaderIconStyle": "fa-solid fa-table-cells"
 				},
 				{
 					"ID": "col4",
-					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT-INSTANCES.TABLE-HEADER.COL4",
-					"HeaderStyle": "col-md-3 p-3"
+					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL5",
+					"HeaderIconStyle": "fa-solid fa-code-branch"
+				}
+			]
+		}
+	},
+
+	"ServiceConnectorList3":
+	{
+		"InstanceOf": "ServiceConnectorList1"
+	},
+
+	"TestList3":
+	{
+		"Type": "List",
+		"Attributes":
+		{
+			"Style": "p-3",
+			"HeaderStyle": {
+				"id": "col-md-2 p-2 m-0 border-dark-subtle border-end text-primary-emphasis h4",
+				"col3": "col-md-5 m-0 p-2 border-dark-subtle border-end text-primary-emphasis h4",
+				"col4": "col-md-5 m-0 p-2 text-primary-emphasis h4"
+			},
+			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-dark-subtle border-bottom",
+			"RowCount": 5,
+			"Navigation": true,
+			"RowsSelectable": false,
+			"SrcDataObjects":
+			{
+				"Dummy":
+				{
+					"Type": "HardcodedValues",
+					"Values": {
+						"LimitRows": "25"
+					}
+				}
+			},
+			"Columns": [
+				{
+					"ID": "id",
+					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL3",
+					"HeaderIconStyle": "fa-solid fa-barcode"
+				},
+				{
+					"ID": "col3",
+					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL4",
+					"HeaderIconStyle": "fa-solid fa-table-cells",
+					"ObjectInstanceOf": "Form4"
+				},
+				{
+					"ID": "col4",
+					"HeaderTextID": "TXT.TABLE.EXAMPLE.OBJECT_INSTANCES.TABLE_HEADER.COL5",
+					"HeaderIconStyle": "fa-solid fa-code-branch",
+					"ObjectInstanceOf": "Form6"
 				}
 			],
-			"RowStyle": "row m-0 border-bottom border-right",
-			"RowAfterElements": 5,
+			"RowStyle": "row m-0 border-dark-subtle border-bottom",
+			"RowAfterElements": 3,
 			"ColStyle": [
-				"dummy",
-				"col-md-3 p-3 border-end",
-				"col-md-3 p-3 border-end",
-				"col-md-3 p-3 border-end",
-				"col-md-3 p-3"
+				"col-md-2 p-2 border-dark-subtle border-end",
+				"col-md-5 p-2 border-dark-subtle border-end",
+				"col-md-5 p-2"
 			]
 		}
 	}
-
 }

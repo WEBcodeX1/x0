@@ -8,7 +8,7 @@ logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger()
 
 
-with open("../config/app-config.json") as fh:
+with open("../kubernetes/app-config.json") as fh:
 
     sys_config = json.load(fh)
 

@@ -66,22 +66,6 @@ sysRequestDataHandler.prototype.merge = function(DataObject)
 
 
 //------------------------------------------------------------------------------
-//- METHOD "removePrefix"
-//------------------------------------------------------------------------------
-
-sysRequestDataHandler.prototype.removePrefix = function(Prefix)
-{
-    for (DataKey in this.RequestData) {
-        if (DataKey.includes(Prefix)) {
-            const NewKey = DataKey.replace(Prefix, '');
-            this.RequestData[NewKey] = this.RequestData[DataKey];
-            delete this.RequestData[DataKey];
-        }
-    }
-}
-
-
-//------------------------------------------------------------------------------
 //- METHOD "transform"
 //------------------------------------------------------------------------------
 

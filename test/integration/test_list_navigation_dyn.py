@@ -4,8 +4,6 @@ import time
 import pytest
 import logging
 
-import globalconf
-
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.action_chains import ActionChains
@@ -17,38 +15,13 @@ logger = logging.getLogger()
 
 wd_options = webdriver.ChromeOptions()
 wd_options.add_argument('ignore-certificate-errors')
-wd_options.add_argument('window-size=1920,2400')
 wd_options.add_argument('headless')
 
 
 @pytest.fixture(scope='module')
 def config():
 
-    try:
-        run_namespace = os.environ['RUN_NAMESPACE']
-    except Exception as e:
-        run_namespace = None
-
-    try:
-        run_kube_env = os.environ['KUBERNETES_SERVICE_HOST']
-    except Exception as e:
-        run_kube_env = None
-
-    try:
-        domain_suffix = '.' + run_namespace
-    except Exception as e:
-        domain_suffix = ''
-
-    if run_kube_env is not None:
-        domain_suffix += '.svc.cluster.local'
-
-    vhost_test_urls = globalconf.setup()
-
-    logger.info('test urls:{}'.format(vhost_test_urls))
-
-    selenium_server_url = 'http://selenium-server-0{}:4444'.format(domain_suffix)
-
-    logger.info('selenium server url:{}'.format(selenium_server_url))
+    selenium_server_url = 'http://selenium-server-local:4444'
 
     wd = webdriver.Remote(
         command_executor=selenium_server_url,
@@ -56,10 +29,10 @@ def config():
     )
 
     confparams = {}
-    confparams["timeout"] = 10
+    confparams["timeout"] = 3
     confparams["driver"] = wd
 
-    get_url = '{}/python/Index.py?appid=test_list_navigation_dyn'.format(vhost_test_urls['x0-app'])
+    get_url = 'http://x0-app.x0.localnet/python/Index.py?appid=test_list_navigation_dyn'
 
     logger.info('test (get) url:{}'.format(get_url))
 
@@ -70,16 +43,16 @@ def config():
 
 class TestDynamicListNavigation:
 
-    def test_add_rows_nav(self, config):
+    def test_table_add_rows_navigate_context_menu(self, config):
         """Check adding rows and dynamic navigation buttons"""
 
         d, w = config["driver"], config["timeout"]
         wait = WebDriverWait(d, w)
 
-        col1_ff_text = wait.until(EC.presence_of_element_located((By.ID, "ListCol1")))
-        col2_ff_text = wait.until(EC.presence_of_element_located((By.ID, "ListCol2")))
-        col3_ff_text = wait.until(EC.presence_of_element_located((By.ID, "ListCol3")))
-        button_add = wait.until(EC.presence_of_element_located((By.ID, "Screen1_AddListEntryButton")))
+        col1_ff_text = wait.until(EC.presence_of_element_located((By.ID, "FormfieldListSrcListCol1")))
+        col2_ff_text = wait.until(EC.presence_of_element_located((By.ID, "FormfieldListSrcListCol2")))
+        col3_ff_text = wait.until(EC.presence_of_element_located((By.ID, "FormfieldListSrcListCol3")))
+        button_add = wait.until(EC.presence_of_element_located((By.ID, "AddListEntryButton")))
 
         col1_ff_text.send_keys('val1-1')
         col2_ff_text.send_keys('val1-2')
@@ -126,20 +99,20 @@ class TestDynamicListNavigation:
         col3_ff_text.send_keys('val6-3')
         button_add.click()
 
-        button_nav2 = wait.until(EC.presence_of_element_located((By.ID, "Screen1_ListDst_nav-row_col-nav-ct_col-nav-ct2_bt-page-item-2_button-right")))
+        button_nav2 = wait.until(EC.presence_of_element_located((By.ID, "ListDstPaginationMainRowBtRight")))
         button_nav2.click()
 
-        table = wait.until(EC.presence_of_element_located((By.ID, "Screen1_ListDst")))
+        table = wait.until(EC.presence_of_element_located((By.ID, "ListDst")))
 
         r1 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_5")))
         r2 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_5_r3")))
 
         c1 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_5_r3_c1")))
-        c2 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_5_r3_c1_ListCol15")))
+        c2 = wait.until(EC.presence_of_element_located((By.ID, "TC_ListDst_ListCol1_r5")))
         c3 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_5_r3_c2")))
-        c4 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_5_r3_c2_ListCol25")))
+        c4 = wait.until(EC.presence_of_element_located((By.ID, "TC_ListDst_ListCol2_r5")))
         c5 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_5_r3_c3")))
-        c6 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_5_r3_c3_ListCol35")))
+        c6 = wait.until(EC.presence_of_element_located((By.ID, "TC_ListDst_ListCol3_r5")))
 
         assert c2.get_attribute("innerHTML") == 'val6-1' , "Row value must be val6-1"
         assert c4.get_attribute("innerHTML") == 'val6-2' , "Row value must be val6-2"
@@ -201,13 +174,13 @@ class TestDynamicListNavigation:
         col3_ff_text.send_keys('val13-3')
         button_add.click()
 
-        button_nav4 = wait.until(EC.presence_of_element_located((By.ID, "Screen1_ListDst_nav-row_col-nav-ct_col-nav-ct2_bt-page-item-4_button-right")))
+        button_nav4 = wait.until(EC.presence_of_element_located((By.ID, "ListDstPaginationMainRowBtPageItem4")))
         button_nav4.click()
 
-        button_nav2 = wait.until(EC.presence_of_element_located((By.ID, "Screen1_ListDst_nav-row_col-nav-ct_col-nav-ct2_bt-page-item-2_button-right")))
+        button_nav2 = wait.until(EC.presence_of_element_located((By.ID, "ListDstPaginationMainRowBtPageItem2")))
         button_nav2.click()
 
-        table = wait.until(EC.presence_of_element_located((By.ID, "Screen1_ListDst")))
+        table = wait.until(EC.presence_of_element_located((By.ID, "ListDst")))
 
         r1 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_4")))
         r2 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_5")))
@@ -216,25 +189,25 @@ class TestDynamicListNavigation:
 
         r1.click()
         r2.click()
-        r4.click();
+        r4.click()
 
         actions = ActionChains(d)
         actions.context_click(r2).perform()
 
-        ctxtm_remove_selected = wait.until(EC.presence_of_element_located((By.ID, "ContextMenuCtMenu_ListDst_CMenuCtMenu_ListDst_CMenuRowRemoveSelected")))
+        ctxtm_remove_selected = wait.until(EC.presence_of_element_located((By.ID, "CtMenuListDstItemDisplay2")))
         ctxtm_remove_selected.click()
 
-        table = wait.until(EC.presence_of_element_located((By.ID, "Screen1_ListDst")))
+        table = wait.until(EC.presence_of_element_located((By.ID, "ListDst")))
 
         r1 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_4")))
         r2 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_4_r3")))
 
         c1 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_4_r3_c1")))
-        c2 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_4_r3_c1_ListCol14")))
+        c2 = wait.until(EC.presence_of_element_located((By.ID, "TC_ListDst_ListCol1_r4")))
         c3 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_4_r3_c2")))
-        c4 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_4_r3_c2_ListCol24")))
+        c4 = wait.until(EC.presence_of_element_located((By.ID, "TC_ListDst_ListCol2_r4")))
         c5 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_4_r3_c3")))
-        c6 = wait.until(EC.presence_of_element_located((By.ID, "TR_ListDst_4_r3_c3_ListCol34")))
+        c6 = wait.until(EC.presence_of_element_located((By.ID, "TC_ListDst_ListCol3_r4")))
 
         assert c2.get_attribute("innerHTML") == 'val7-1' , "Row value must be val6-1"
         assert c4.get_attribute("innerHTML") == 'val7-2' , "Row value must be val6-2"
@@ -296,7 +269,8 @@ class TestDynamicListNavigation:
         col3_ff_text.send_keys('val20-3')
         button_add.click()
 
-        button_nav5 = wait.until(EC.presence_of_element_located((By.ID, "Screen1_ListDst_nav-row_col-nav-ct_col-nav-ct2_bt-page-item-5_button-right")))
+        button_nav5 = wait.until(EC.presence_of_element_located((By.ID, "ListDstPaginationMainRowBtPageItem5")))
         button_nav5.click()
 
+        # Quit driver after test run has been finished
         config["driver"].quit()

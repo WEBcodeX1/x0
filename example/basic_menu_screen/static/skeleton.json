@@ -2,12 +2,6 @@
 	"Screen1":
 	[
 		{
-			"HelloWorldText":
-			{
-				"RefID": "Screen1"
-			}
-		},
-		{
 			"TestList1Connector":
 			{
 				"RefID": "Screen1"
@@ -30,17 +24,35 @@
 			}
 		},
 		{
-			"Formlist1":
+			"CSSContainerTab1":
 			{
 				"RefID": "TabContainer1",
 				"ElementID": "Tab1Content"
 			}
 		},
 		{
-			"HelloWorldText2":
+			"HelloWorldText":
+			{
+				"RefID": "CSSContainerTab1"
+			}
+		},
+		{
+			"Formlist1":
+			{
+				"RefID": "CSSContainerTab1"
+			}
+		},
+		{
+			"CSSContainerTab2":
 			{
 				"RefID": "TabContainer1",
 				"ElementID": "Tab2Content"
+			}
+		},
+		{
+			"HelloWorldText2":
+			{
+				"RefID": "CSSContainerTab2"
 			}
 		}
 	]

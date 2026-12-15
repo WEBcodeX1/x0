@@ -75,7 +75,7 @@ if [ "$1" = "configure" ]; then
 
     # install python-dbpool
     if [ "$(pip3 list | grep pgdbpool | cut -d ' ' -f1)" != "pgdbpool" ]; then
-        pip3 install --no-index --no-build-isolation ${BASEDIR}/bin/pgdbpool-1.0.2.tar.gz --break-system-packages
+        pip3 install --no-index --no-build-isolation ${BASEDIR}/bin/pgdbpool-1.0.3.tar.gz --break-system-packages
     fi
 
     # copy DB.py and DBMapping.py

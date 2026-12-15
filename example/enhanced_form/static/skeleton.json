@@ -2,45 +2,105 @@
 	"Screen1":
 	[
 		{
+			"HostingNewHostsMainRow":
+			{
+				"RefID": "Screen1"
+			}
+		},
+		{
+			"HostingNewHostsColLeft":
+			{
+				"RefID": "HostingNewHostsMainRow"
+			}
+		},
+		{
+			"HostingNewHostsColRight":
+			{
+				"RefID": "HostingNewHostsMainRow"
+			}
+		},
+		{
+			"HostingNewHostsCardContainer":
+			{
+				"RefID": "HostingNewHostsColLeft"
+			}
+		},
+		{
+			"HostingNewHostsHeaderContainer":
+			{
+				"RefID": "HostingNewHostsCardContainer"
+			}
+		},
+		{
+			"HostingNewHostsHeaderContainerRow":
+			{
+				"RefID": "HostingNewHostsHeaderContainer"
+			}
+		},
+		{
+			"HostingNewHostsHeaderContainerColHeader":
+			{
+				"RefID": "HostingNewHostsHeaderContainerRow"
+			}
+		},
+		{
+			"HostingNewHostsHeaderContainerColIcon":
+			{
+				"RefID": "HostingNewHostsHeaderContainerRow"
+			}
+		},
+		{
+			"HostingNewHostsHeader":
+			{
+				"RefID": "HostingNewHostsHeaderContainerColHeader"
+			}
+		},
+		{
+			"HostingNewHostsBodyContainer":
+			{
+				"RefID": "HostingNewHostsCardContainer"
+			}
+		},
+		{
 			"HostingNewHostsSelectedUser":
 			{
-				"RefID": "Screen1"
+				"RefID": "HostingNewHostsBodyContainer"
 			}
 		},
 		{
-			"HostingNewHostsSelectedDomain":
+			"SeparatorImg1":
 			{
-				"RefID": "Screen1"
+				"RefID": "HostingNewHostsBodyContainer"
 			}
 		},
 		{
-			"HostingNewHost":
+			"HostingNewHostRecord":
 			{
-				"RefID": "Screen1"
+				"RefID": "HostingNewHostsBodyContainer"
 			}
 		},
 		{
 			"HostDNSRecordErrorContainer":
 			{
-				"RefID": "Screen1"
+				"RefID": "HostingNewHostsColLeft"
 			}
 		},
 		{
 			"HostingNewHostAddHostButton":
 			{
-				"RefID": "Screen1"
+				"RefID": "HostingNewHostsColLeft"
 			}
 		},
 		{
 			"HostingNewHostsListErrorContainer":
 			{
-				"RefID": "Screen1"
+				"RefID": "HostingNewHostsColRight"
 			}
 		},
 		{
 			"HostingNewHostsListContainer":
 			{
-				"RefID": "Screen1"
+				"RefID": "HostingNewHostsColRight"
 			}
 		},
 		{
@@ -52,7 +112,7 @@
 		{
 			"HostingNewHostsSubmit":
 			{
-				"RefID": "Screen1"
+				"RefID": "HostingNewHostsColRight"
 			}
 		}
 	]

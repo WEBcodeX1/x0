@@ -23,7 +23,8 @@ function sysFunctionDispatcher()
         "get-set-data": this.ObjectGetSetData,
         "remove": this.ObjectRemove,
         "remove-selected": this.ObjectRemoveSelected,
-        "reset": this.ObjectReset
+        "reset": this.ObjectReset,
+        "set-screen-global-var": this.SetScreenGlobalVar
     }
 }
 
@@ -38,7 +39,7 @@ sysFunctionDispatcher.prototype.dispatchFunction = function(FunctionID, ObjectRe
         this.Functions[FunctionID](ObjectRef, Attributes);
     }
     catch(err) {
-        console.log('::functionDispatcher dispatchFunction() FunctionID:%s err:%s', FunctionID, err);
+        console.error('::sysFunctionDispatcher dispatchFunction() FunctionID:%s err:%s', FunctionID, err);
     }
 }
 
@@ -72,6 +73,26 @@ sysFunctionDispatcher.prototype.ObjectGetSetData = function(ObjectRef, Attribute
     const SrcData = ObjectRef.getObjectData();
     const DstObject = sysFactory.getObjectByID(Attributes.DstObjectID);
     DstObject.setObjectData(SrcData);
+}
+
+
+//------------------------------------------------------------------------------
+//- METHOD "SetScreenGlobalVar"
+//------------------------------------------------------------------------------
+
+sysFunctionDispatcher.prototype.SetScreenGlobalVar = function(ObjectRef, Attributes)
+{
+    const SrcData = sysConvertSysData2KeyValue(
+        ObjectRef.getObjectData()
+    );
+
+    const DstScreen = sysFactory.getScreenByID(
+        Attributes.DstScreenID
+    );
+
+    const KeyID = Attributes.DataSrcKeyID;
+    console.debug('::sysFunctionDispatcher SetScreenGlobalVar() SrcData:%o DstScreen:%o KeyID:%s', SrcData, DstScreen, KeyID);
+    DstScreen.setGlobalVar(KeyID, SrcData[KeyID]);
 }
 
 

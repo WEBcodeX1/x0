@@ -18,12 +18,59 @@
 	"Screen2":
 	[
 		{
-			"TabContainer1":
+			"ScreenOverlayCardContainer":
 			{
 				"RefID": "Screen2"
 			}
 		},
-
+		{
+			"ScreenOverlayHeaderContainer":
+			{
+				"RefID": "ScreenOverlayCardContainer"
+			}
+		},
+		{
+			"ScreenOverlayHeaderContainerRow":
+			{
+				"RefID": "ScreenOverlayHeaderContainer"
+			}
+		},
+		{
+			"ScreenOverlayHeaderContainerColHeader":
+			{
+				"RefID": "ScreenOverlayHeaderContainerRow"
+			}
+		},
+		{
+			"ScreenOverlayHeaderContainerColIcon":
+			{
+				"RefID": "ScreenOverlayHeaderContainerRow"
+			}
+		},
+		{
+			"ScreenOverlayCloseButton":
+			{
+				"RefID": "ScreenOverlayHeaderContainerColHeader"
+			}
+		},
+		{
+			"ScreenOverlayHeader":
+			{
+				"RefID": "ScreenOverlayHeaderContainerColHeader"
+			}
+		},
+		{
+			"ScreenOverlayBodyContainer":
+			{
+				"RefID": "ScreenOverlayCardContainer"
+			}
+		},
+		{
+			"TabContainer1":
+			{
+				"RefID": "ScreenOverlayBodyContainer"
+			}
+		},
 		{
 			"HelloWorldText2":
 			{
@@ -31,7 +78,6 @@
 				"ElementID": "Tab2Content"
 			}
 		},
-
 		{
 			"FileUpload":
 			{

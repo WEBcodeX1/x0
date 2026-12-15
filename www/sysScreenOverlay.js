@@ -34,7 +34,7 @@ sysScreenOverlay.prototype.activateOverlay = function(ScreenID, OverrideStyle)
     ScreenRootObj.setDOMElementStyle();
     ScreenRootObj.VisibleState = 'visible';
     ScreenRootObj.setDOMVisibleState();
-    ScreenRootObj.DOMStyleZIndex = 300;
+    ScreenRootObj.DOMStyleZIndex = 200;
     ScreenRootObj.setDOMElementZIndex();
 }
 

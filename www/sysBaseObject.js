@@ -103,21 +103,35 @@ sysBaseObject.prototype.rerenderObject = function()
 
 sysBaseObject.prototype.processEventListener = function()
 {
-    if (this.EventListeners != null || this.EventListeners !== undefined)
+    if (this.EventListeners !== undefined)
     {
-        let ListenerKeys = Object.keys(this.EventListeners);
-        if (ListenerKeys.length > 0)
+        for (const ListenerKey in this.EventListeners)
         {
-            for (const ListenerKey in this.EventListeners)
-            {
-                EventListener = this.EventListeners[ListenerKey];
-                this.DOMaddEventListener(EventListener.Type, EventListener.Element);
-            }
+            const EventListenerItem = this.EventListeners[ListenerKey];
+            this.DOMaddEventListener(EventListenerItem.Type, EventListenerItem.Element);
         }
     }
 
     for (const ChildItem of this.ChildObjects) {
         ChildItem.processEventListener();
+    }
+}
+
+
+//------------------------------------------------------------------------------
+//- METHOD "retriggerEvents"
+//------------------------------------------------------------------------------
+
+sysBaseObject.prototype.retriggerEvents = function()
+{
+    if (this.EventListeners !== undefined)
+    {
+        for (const ListenerKey in this.EventListeners)
+        {
+            const EventListenerItem = this.EventListeners[ListenerKey];
+            const CurrentElement = this.getDOMElement();
+            CurrentElement.dispatchEvent(new CustomEvent(EventListenerItem.Type));
+        }
     }
 }
 
@@ -264,11 +278,9 @@ sysBaseObject.prototype.setActivated = function()
 {
     this.Deactivated = false;
 
-    /*
     for (const ChildItem of this.ChildObjects) {
         ChildItem.setActivated();
     }
-    */
 }
 
 
@@ -280,11 +292,9 @@ sysBaseObject.prototype.setDeactivated = function()
 {
     this.Deactivated = true;
 
-    /*
     for (const ChildItem of this.ChildObjects) {
         ChildItem.setDeactivated();
     }
-    */
 }
 
 
@@ -331,7 +341,7 @@ var getObjectDataRecursiveParentDataObject = null;
 sysBaseObject.prototype.getObjectData = function()
 {
     if (this.GetDataMechanism == 'Plain') {
-        this.RuntimeGetDataFunc(Data);
+        this.RuntimeGetDataFunc();
     }
     else {
         getObjectDataRecursiveResultData = {};
@@ -351,8 +361,6 @@ sysBaseObject.prototype.getObjectDataRecursive = function()
     if (typeof this.RuntimeGetDataFunc === 'function') {
         getObjectDataRecursiveResultData[this.ObjectID] = {
             "ObjectType": this.ObjectType,
-            "ParentObject": this.ParentObject,
-            "ParentDataObject": getObjectDataRecursiveParentDataObject,
             "KeyID": this.KeyID,
             "ObjectValue": this.RuntimeGetDataFunc()
         }
@@ -364,32 +372,6 @@ sysBaseObject.prototype.getObjectDataRecursive = function()
         }
     }
 }
-
-
-//------------------------------------------------------------------------------
-//- METHOD "getObjectDataRecursive"
-//------------------------------------------------------------------------------
-
-/*
-sysBaseObject.prototype.getObjectDataRecursive = function()
-{
-    let Result = new Object();
-    if (typeof this.RuntimeGetDataFunc === 'function') {
-        Result[this.ObjectID] = this.RuntimeGetDataFunc();
-    }
-    else {
-        let RecursiveResult = new Object();
-        for (const ChildItem of this.ChildObjects) {
-            let ChildResult = ChildItem.getObjectDataRecursive();
-            for (const Key in ChildResult) {
-                RecursiveResult[Key] = ChildResult[Key];
-            }
-        }
-        Result[this.ObjectID] = RecursiveResult;
-    }
-    return Result;
-}
-*/
 
 
 //------------------------------------------------------------------------------

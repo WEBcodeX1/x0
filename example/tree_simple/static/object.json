@@ -1,210 +1,577 @@
 {
-    "TreeSimpleElement1":
-    {
-        "Type": "TreeSimple",
-        "Attributes":
-        {
-            "TreeItems":
-            [
-                {
-                    "Type": "Node",
-                    "TextID": "TXT.NODE1",
-                    "Icon": "fa-solid fa-hexagon-nodes",
-                    "Children":
-                    [
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM1",
-                            "Icon": "fa-solid fa-code-branch",
-                            "ScreenID": "Screen1"
-                        },
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM2",
-                            "Icon": "fa-solid fa-lightbulb",
-                            "ScreenID": "Screen2"
-                        },
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM3",
-                            "Icon": "fa-solid fa-sack-dollar",
-                            "ScreenID": "Screen3"
-                        }
-                    ]
-                },
-                {
-                    "Type": "Node",
-                    "TextID": "TXT.NODE2",
-                    "Icon": "Icon5",
-                    "Children":
-                    [
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM4",
-                            "Icon": "fa-solid fa-hotdog",
-                            "ScreenID": "Screen2"
-                        },
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM5",
-                            "Icon": "fa-solid fa-power-off",
-                            "ScreenID": "Screen1"
-                        }
-                    ]
-                }
-            ]
-        }
-    },
+	"x0Logo":
+	{
+		"Type": "Image",
+		"Attributes": {
+			"Value": "/image/x0-logo-small.png",
+			"Style": "border rounded"
+		}
+	},
 
-    "TreeSimpleElement2":
-    {
-        "Type": "TreeSimple",
-        "Attributes":
-        {
-            "TreeItems":
-            [
-                {
-                    "Type": "Node",
-                    "TextID": "TXT.NODE1",
-                    "Icon": "fa-solid fa-hexagon-nodes",
-                    "Children":
-                    [
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM1",
-                            "Icon": "fa-solid fa-code-branch",
-                            "ScreenID": "Screen1"
-                        },
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM2",
-                            "Icon": "fa-solid fa-lightbulb",
-                            "ScreenID": "Screen2"
-                        },
-                        {
-                            "Type": "Node",
-                            "TextID": "TXT.NODE3",
-                            "Icon": "fa-solid fa-hexagon-nodes",
-                            "Children":
-                            [
-                                {
-                                    "Type": "Item",
-                                    "TextID": "TXT.ITEM6",
-                                    "Icon": "fa-solid fa-print",
-                                    "ScreenID": "Screen1"
-                                },
-                                {
-                                    "Type": "Item",
-                                    "TextID": "TXT.ITEM7",
-                                    "Icon": "fa-solid fa-shuffle",
-                                    "ScreenID": "Screen2"
-                                }
-                            ]
-                        },
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM3",
-                            "Icon": "fa-solid fa-sack-dollar",
-                            "ScreenID": "Screen3"
-                        }
-                    ]
-                },
-                {
-                    "Type": "Node",
-                    "TextID": "TXT.NODE2",
-                    "Icon": "Icon5",
-                    "Children":
-                    [
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM4",
-                            "Icon": "fa-solid fa-hotdog",
-                            "ScreenID": "Screen2"
-                        },
-                        {
-                            "Type": "Node",
-                            "TextID": "TXT.NODE4",
-                            "Icon": "fa-solid fa-hexagon-nodes",
-                            "Children":
-                            [
-                                {
-                                    "Type": "Item",
-                                    "TextID": "TXT.ITEM8",
-                                    "Icon": "fa-solid fa-sliders",
-                                    "ScreenID": "Screen1"
-                                },
-                                {
-                                    "Type": "Item",
-                                    "TextID": "TXT.ITEM9",
-                                    "Icon": "fa-solid fa-bolt-lightning",
-                                    "ScreenID": "Screen2"
-                                }
-                            ]
-                        },
-                        {
-                            "Type": "Item",
-                            "TextID": "TXT.ITEM5",
-                            "Icon": "fa-solid fa-power-off",
-                            "ScreenID": "Screen1"
-                        }
-                    ]
-                }
-            ]
-        }
-    },
+	"TreeSimpleElementMenu":
+	{
+		"Type": "TreeSimple",
+		"Attributes":
+		{
+			"TreeItems":
+			[
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE1",
+					"Icon": "fa-solid fa-hexagon-nodes",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.SCREEN1_LINK",
+							"Icon": "fa-solid fa-code-branch",
+							"Selected": true,
+							"ScreenID": "Screen1"
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.SCREEN2_LINK",
+							"Icon": "fa-solid fa-lightbulb",
+							"ScreenID": "Screen2"
+						},
+						{
+							"Type": "Node",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE3",
+							"Icon": "fa-solid fa-hexagon-nodes",
+							"Children":
+							[
+								{
+									"Type": "Item",
+									"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM6",
+									"Icon": "fa-solid fa-print"
+								},
+								{
+									"Type": "Item",
+									"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM7",
+									"Icon": "fa-solid fa-shuffle"
+								}
+							]
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM3",
+							"Icon": "fa-solid fa-sack-dollar"
+						}
+					]
+				},
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE2",
+					"Icon": "Icon5",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM4",
+							"Icon": "fa-solid fa-hotdog"
+						},
+						{
+							"Type": "Node",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE4",
+							"Icon": "fa-solid fa-hexagon-nodes",
+							"Children":
+							[
+								{
+									"Type": "Item",
+									"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM8",
+									"Icon": "fa-solid fa-sliders"
+								},
+								{
+									"Type": "Item",
+									"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM9",
+									"Icon": "fa-solid fa-bolt-lightning"
+								}
+							]
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM5",
+							"Icon": "fa-solid fa-power-off"
+						}
+					]
+				}
+			]
+		}
+	},
 
-    "OpenCloseElement1":
-    {
-        "Type": "OpenCloseContainer",
-        "Attributes": {
-            "TextID": "TXT.TREE-OPENCLOSE1-HEADER",
-            "Style": "TreeOpenCloseContainerLeft"
-        }
-    },
+	"TreeSimpleElementScreen1Left":
+	{
+		"Type": "TreeSimple",
+		"Attributes":
+		{
+			"TreeItems":
+			[
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE1",
+					"Icon": "fa-solid fa-hexagon-nodes",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM1",
+							"Icon": "fa-solid fa-code-branch"
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM2",
+							"Icon": "fa-solid fa-lightbulb",
+							"Selected": true
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM3",
+							"Icon": "fa-solid fa-sack-dollar"
+						}
+					]
+				},
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE2",
+					"Icon": "Icon5",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.LOAD_TABLE_DATA",
+							"Icon": "fa-solid fa-hotdog",
+							"FireEvents": [ "LoadTableData" ]
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM5",
+							"Icon": "fa-solid fa-power-off"
+						}
+					]
+				}
+			]
+		}
+	},
 
-    "OpenCloseElement2":
-    {
-        "Type": "OpenCloseContainer",
-        "Attributes": {
-            "TextID": "TXT.TREE-OPENCLOSE2-HEADER",
-            "Style": "TreeOpenCloseContainerLeft"
-        }
-    },
+	"OpenCloseElement1Ctr":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row"
+		}
+	},
 
-    "OpenCloseElement3":
-    {
-        "Type": "OpenCloseContainer",
-        "Attributes": {
-            "TextID": "TXT.TREE-OPENCLOSE3-HEADER",
-            "Style": "TreeOpenCloseContainerLeft"
-        }
-    },
+	"OpenCloseElement1ColLeft":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-3"
+		}
+	},
 
-    "OpenCloseElement4":
-    {
-        "Type": "OpenCloseContainer",
-        "Attributes": {
-            "TextID": "TXT.TREE-OPENCLOSE4-HEADER",
-            "Style": "TreeOpenCloseContainerLeft"
-        }
-    },
+	"OpenCloseElement1ColRight":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-9"
+		}
+	},
 
-    "OpenCloseElement5":
-    {
-        "Type": "OpenCloseContainer",
-        "Attributes": {
-            "TextID": "TXT.TREE-OPENCLOSE5-HEADER",
-            "Style": "TreeOpenCloseContainerLeft"
-        }
-    },
+	"OpenCloseElement1":
+	{
+		"Type": "OpenCloseContainer",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLE_SIMPLE_TREE_OPENCLOSE_HEADER1"
+		}
+	},
 
-    "OpenCloseElement6":
-    {
-        "Type": "OpenCloseContainer",
-        "Attributes": {
-            "TextID": "TXT.TREE-OPENCLOSE6-HEADER",
-            "Style": "TreeOpenCloseContainerRight"
-        }
-    }
 
+	"OpenCloseElement2":
+	{
+		"Type": "OpenCloseContainer",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLE_SIMPLE_TREE_OPENCLOSE_HEADER2"
+		}
+	},
+
+	"OpenCloseElement3":
+	{
+		"Type": "OpenCloseContainer",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLE_SIMPLE_TREE_OPENCLOSE_HEADER3"
+		}
+	},
+
+	"OpenCloseElement4":
+	{
+		"Type": "OpenCloseContainer",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLE_SIMPLE_TREE_OPENCLOSE_HEADER4"
+		}
+	},
+
+	"OpenCloseElement5":
+	{
+		"Type": "OpenCloseContainer",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLE_SIMPLE_TREE_OPENCLOSE_HEADER5"
+		}
+	},
+
+	"OpenCloseElement6":
+	{
+		"Type": "OpenCloseContainer",
+		"Attributes": {
+			"TextID": "TXT.EXAMPLE_SIMPLE_TREE_OPENCLOSE_HEADER6"
+		}
+	},
+
+	"TestList1Connector":
+	{
+		"Type": "ServiceConnector",
+		"Attributes":
+		{
+			"OnEvent":
+			{
+				"Events": [ "LoadTableData" ],
+				"ServiceCall": "/python/IntegrationTestGetTableData.py"
+			}
+		}
+	},
+
+	"TestList1":
+	{
+		"Type": "List",
+		"Attributes":
+		{
+			"Style": "p-2",
+			"HeaderRowStyle": "row fw-bold fs-0 m-0 border-bottom border-dark-subtle",
+			"RowCount": 3,
+			"RowsSelectable": false,
+			"Navigation": true,
+			"SrcDataObjects":
+			{
+				"Dummy":
+				{
+					"Type": "HardcodedValues",
+					"Values": {
+						"LimitRows": "10"
+					}
+				}
+			},
+			"Columns": [
+				{
+					"ID": "col1",
+					"HeaderTextID": "TXT.EXAMPLE_SIMPLE_TREE_OPENCLOSE.HEADER.COL1",
+					"HeaderStyle": "col-md-1 m-0 p-3 border-end border-dark-subtle text-primary-emphasis h3",
+					"HeaderIconStyle": "fa-solid fa-server"
+				},
+				{
+					"ID": "col2",
+					"HeaderTextID": "TXT.EXAMPLE_SIMPLE_TREE_OPENCLOSE.HEADER.COL2",
+					"HeaderStyle": "col-md-11 m-0 p-3 text-primary-emphasis h3",
+					"HeaderIconStyle": "fa-solid fa-upload",
+					"ObjectType": "FileUpload",
+					"ObjectAttributes": {
+						"Style": "md-3",
+						"UploadScript": "/python/Upload.py"
+					}
+				}
+			],
+			"RowStyle": "row m-0 border-bottom border-dark-subtle",
+			"RowAfterElements": 2,
+			"ColStyle": [
+				"col-md-1 p-3 border-end border-dark-subtle",
+				"col-md-11 p-3"
+			]
+		}
+	},
+
+	"OpenCloseElement2Ctr":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "row"
+		}
+	},
+
+	"OpenCloseElement2ColLeft":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-3"
+		}
+	},
+
+	"OpenCloseElement2ColMidLeft":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-3"
+		}
+	},
+
+	"OpenCloseElement2ColMidRight":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-3"
+		}
+	},
+
+	"OpenCloseElement2ColRight":
+	{
+		"Type": "DivUnique",
+		"Attributes": {
+			"Style": "col col-md-3"
+		}
+	},
+
+	"TreeSimpleElementScreen2Left":
+	{
+		"Type": "TreeSimple",
+		"Attributes":
+		{
+			"TreeItems":
+			[
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE1",
+					"Icon": "fa-solid fa-hexagon-nodes",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM1",
+							"Icon": "fa-solid fa-code-branch"
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM2",
+							"Icon": "fa-solid fa-lightbulb"
+						},
+						{
+							"Type": "Node",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE3",
+							"Icon": "fa-solid fa-hexagon-nodes",
+							"Children":
+							[
+								{
+									"Type": "Item",
+									"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM6",
+									"Icon": "fa-solid fa-print"
+								},
+								{
+									"Type": "Item",
+									"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM7",
+									"Icon": "fa-solid fa-shuffle"
+								}
+							]
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM3",
+							"Icon": "fa-solid fa-sack-dollar"
+						}
+					]
+				},
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE2",
+					"Icon": "Icon5",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM4",
+							"Icon": "fa-solid fa-hotdog"
+						},
+						{
+							"Type": "Node",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE4",
+							"Icon": "fa-solid fa-hexagon-nodes",
+							"Children":
+							[
+								{
+									"Type": "Item",
+									"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM8",
+									"Icon": "fa-solid fa-sliders",
+									"Selected": true
+								},
+								{
+									"Type": "Item",
+									"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM9",
+									"Icon": "fa-solid fa-bolt-lightning"
+								}
+							]
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.ITEM5",
+							"Icon": "fa-solid fa-power-off"
+						}
+					]
+				}
+			]
+		}
+	},
+
+	"TreeSimpleElementScreen2MidLeft":
+	{
+		"Type": "TreeSimple",
+		"Attributes":
+		{
+			"TreeItems":
+			[
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE1",
+					"Icon": "fa-solid fa-hexagon-nodes",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM1",
+							"Icon": "fa-solid fa-code-branch"
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM2",
+							"Icon": "fa-solid fa-lightbulb"
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM3",
+							"Icon": "fa-solid fa-sack-dollar"
+						}
+					]
+				},
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE2",
+					"Icon": "Icon5",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM4",
+							"Icon": "fa-solid fa-hotdog",
+							"Selected": true
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM5",
+							"Icon": "fa-solid fa-power-off"
+						}
+					]
+				}
+			]
+		}
+	},
+
+	"TreeSimpleElementScreen2MidRight":
+	{
+		"Type": "TreeSimple",
+		"Attributes":
+		{
+			"TreeItems":
+			[
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE1",
+					"Icon": "fa-solid fa-hexagon-nodes",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM1",
+							"Icon": "fa-solid fa-code-branch"
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM2",
+							"Icon": "fa-solid fa-lightbulb",
+							"Selected": true
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM3",
+							"Icon": "fa-solid fa-sack-dollar"
+						}
+					]
+				},
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE2",
+					"Icon": "Icon5",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM4",
+							"Icon": "fa-solid fa-hotdog"
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM5",
+							"Icon": "fa-solid fa-power-off"
+						}
+					]
+				}
+			]
+		}
+	},
+
+	"TreeSimpleElementScreen2Right":
+	{
+		"Type": "TreeSimple",
+		"Attributes":
+		{
+			"TreeItems":
+			[
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE1",
+					"Icon": "fa-solid fa-hexagon-nodes",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM1",
+							"Icon": "fa-solid fa-code-branch"
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM2",
+							"Icon": "fa-solid fa-lightbulb",
+							"Selected": true
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM3",
+							"Icon": "fa-solid fa-sack-dollar"
+						}
+					]
+				},
+				{
+					"Type": "Node",
+					"TextID": "TXT.EXAMPLE_SIMPLE_TREE.NODE2",
+					"Icon": "Icon5",
+					"Children":
+					[
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM4",
+							"Icon": "fa-solid fa-hotdog"
+						},
+						{
+							"Type": "Item",
+							"TextID": "TXT.EXAMPLE_SIMPLE_TREE.TREE2.ITEM5",
+							"Icon": "fa-solid fa-power-off"
+						}
+					]
+				}
+			]
+		}
+	}
 }

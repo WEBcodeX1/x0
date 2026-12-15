@@ -291,6 +291,12 @@
 			}
 		},
 		{
+			"ExamplesBasicSlidersErrorContainer":
+			{
+				"RefID": "ExamplesBasicSlidersColLeft"
+			}
+		},
+		{
 			"ExamplesBasicSlidersSlider1":
 			{
 				"RefID": "ExamplesBasicSlidersColLeft"
@@ -331,6 +337,13 @@
 			{
 				"RefID": "ExamplesBasicTabs",
 				"ElementID": "TabExamplesCombinedObjectsContent"
+			}
+		},
+		{
+			"ExamplesBasicEditableListErrorOutput":
+			{
+				"RefID": "ExamplesBasicTabs",
+				"ElementID": "TabExamplesEditableListContent"
 			}
 		},
 		{
@@ -437,6 +450,13 @@
 			}
 		},
 		{
+			"ExamplesCopyPasteDestinationListErrorOutput":
+			{
+				"RefID": "ExamplesCopyPasteDestinationTabs",
+				"ElementID": "TabExamplesCopyPasteDestinationListContent"
+			}
+		},
+		{
 			"ExamplesCopyPasteDestinationList":
 			{
 				"RefID": "ExamplesCopyPasteDestinationTabs",
@@ -532,6 +552,12 @@
 			}
 		},
 		{
+			"ExamplesBasicEditableTemplate1ErrorContainer":
+			{
+				"RefID": "ExamplesBasicEditableTemplatesColLeft"
+			}
+		},
+		{
 			"ExamplesBasicEditableTemplate1AddItemButton":
 			{
 				"RefID": "ExamplesBasicEditableTemplatesColLeft"
@@ -559,6 +585,60 @@
 
 	"ExamplesDragDrop":
 	[
+		{
+			"ExamplesDragDropCardContainer":
+			{
+				"RefID": "ExamplesDragDrop"
+			}
+		},
+		{
+			"ExamplesDragDropHeaderContainer":
+			{
+				"RefID": "ExamplesDragDropCardContainer"
+			}
+		},
+		{
+			"ExamplesDragDropHeaderContainerRow":
+			{
+				"RefID": "ExamplesDragDropHeaderContainer"
+			}
+		},
+		{
+			"ExamplesDragDropHeaderContainerColHeader":
+			{
+				"RefID": "ExamplesDragDropHeaderContainerRow"
+			}
+		},
+		{
+			"ExamplesDragDropHeaderContainerColIcon":
+			{
+				"RefID": "ExamplesDragDropHeaderContainerRow"
+			}
+		},
+		{
+			"ExamplesDragDropHeader":
+			{
+				"RefID": "ExamplesDragDropHeaderContainerColHeader"
+			}
+		},
+		{
+			"ExamplesDragDropBodyContainer":
+			{
+				"RefID": "ExamplesDragDropCardContainer"
+			}
+		},
+		{
+			"ExamplesDragDropBodyInfo":
+			{
+				"RefID": "ExamplesDragDropBodyContainer"
+			}
+		},
+		{
+			"ExamplesDragDropSpacerTop":
+			{
+				"RefID": "ExamplesDragDropBodyContainer"
+			}
+		}
 	],
 
 	"ExamplesOverlay":
@@ -645,6 +725,12 @@
 			"ExamplesOverlayFormlist":
 			{
 				"RefID": "ExamplesOverlayColFormlist"
+			}
+		},
+		{
+			"ExamplesOverlayListErrorOutput":
+			{
+				"RefID": "ExamplesOverlayColList"
 			}
 		},
 		{
@@ -951,6 +1037,12 @@
 			}
 		},
 		{
+			"ExamplesOverlayEditOverlayDataHeaderCloseButton":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataHeaderContainerColHeader"
+			}
+		},
+		{
 			"ExamplesOverlayEditOverlayDataHeader":
 			{
 				"RefID": "ExamplesOverlayEditOverlayDataHeaderContainerColHeader"
@@ -969,9 +1061,522 @@
 			}
 		},
 		{
-			"ExamplesOverlayEditOverlayDataFormWorkerDetail":
+			"ExamplesOverlayEditOverlayDataTabs":
 			{
 				"RefID": "ExamplesOverlayEditOverlayDataBodyContainer"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPersonalData":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataTabs",
+				"ElementID": "TabExamplesOverlayEditOverlayDataPersonalDataContent"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerBankDataStyle":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataTabs",
+				"ElementID": "TabExamplesOverlayEditOverlayDataBankDataContent"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerBankData":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerBankDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerBankDataDiffOwner":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerBankDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerOccupationData":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataTabs",
+				"ElementID": "TabExamplesOverlayEditOverlayDataContractDataContent"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerSchoolDataStyle":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataTabs",
+				"ElementID": "TabExamplesOverlayEditOverlayDataSchoolDataContent"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerSchoolData":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerSchoolDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerTrainingData":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerSchoolDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerContractDataStyle":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataTabs",
+				"ElementID": "TabExamplesOverlayEditOverlayDataWorkingHoursDataContent"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerWorkingHoursVacation":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerContractDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerContractData":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerContractDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataTabs",
+				"ElementID": "TabExamplesOverlayEditOverlayDataTaxDataContent"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerTaxData":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerTaxDataSeparator":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerSocialSecurityData":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentSeparator":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentHeader":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentCtr":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentErrorContainer":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentCtr"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPriorEmployment":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentCtr"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentAddButton":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPriorEmploymentAdd":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerTaxDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerAssetsDataStyle":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataTabs",
+				"ElementID": "TabExamplesOverlayEditOverlayDataAssetsDataContent"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerAssetsDataHeader":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAssetsDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerAssetsDataCtrTable":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAssetsDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPaymentErrorContainer":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAssetsDataCtrTable"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPayment":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAssetsDataCtrTable"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPaymentAddButton":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAssetsDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPaymentAdd":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAssetsDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerPaymentSeparator":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAssetsDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerAssetsAccumulationBenefitsHeader":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAssetsDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerAssetsData":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAssetsDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataStyle":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataTabs",
+				"ElementID": "TabExamplesOverlayEditOverlayDataAdditionalDataContent"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataChildrenHeader":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerChildrenCtr":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerChildrenErrorContainer":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerChildrenCtr"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerChildren":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerChildrenCtr"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerChildrenAddButton":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerChildrenAdd":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerCarsSeparator":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerCarsHeader":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerCars":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerAdditionalDataStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataTabs",
+				"ElementID": "TabExamplesOverlayEditOverlayDataConclusionContent"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionHeader":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionText":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerSignature1Separator":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerHeader":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerRow":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColLeft":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerRow"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColMid":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerRow"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColRight":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerRow"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerDateLabel":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColLeft"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerDate":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColLeft"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerUploadLabel":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColMid"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerUpload":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColMid"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerBtnSignLabel":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColRight"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerBtnSign":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureWorkerColRight"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerSignature2Separator":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsHeader":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsSelect":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsRow":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColLeft":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsRow"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColMid":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsRow"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColRight":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsRow"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsDateLabel":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColLeft"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsDate":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColLeft"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsUploadLabel":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColMid"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsUpload":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColMid"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsBtnSignLabel":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColRight"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsBtnSign":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureMinorsColRight"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerSignature3Separator":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerHeader":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerRow":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColLeft":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerRow"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColMid":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerRow"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColRight":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerRow"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerDateLabel":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColLeft"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerDate":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColLeft"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerUploadLabel":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColMid"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerUpload":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColMid"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerBtnSignLabel":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColRight"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerBtnSign":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionSignatureEmployerColRight"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerSignature4Separator":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
+			}
+		},
+		{
+			"ExamplesOverlayEditOverlayDataFormWorkerBtnSaveDataBackend":
+			{
+				"RefID": "ExamplesOverlayEditOverlayDataFormWorkerConclusionStyle"
 			}
 		}
 	],
