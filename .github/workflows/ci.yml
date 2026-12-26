@@ -42,31 +42,7 @@ jobs:
         shell: bash
         env:
           IMAGE_TAG: sha-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
-        run: |
-          set -euo pipefail
-          version="$(dpkg-parsechangelog -l x0/debian/changelog -SVersion)"
-          version="${version#*:}"
-          cp x0/docker/apt-config/apt-sources.list x0/docker/tmp/apt-sources.list
-          printf "export PSQL_x0_PWD='ci-only'\n" > x0/docker/tmp/environment-app.sh
-          printf "export PSQL_x0_PWD='ci-only'\nexport PSQL_ROOT_PWD='ci-only'\n" > x0/docker/tmp/environment-db.sh
-
-          images=(x0-app x0-db x0-db-install x0-db-install-tpl x0-test x0-test-github x0-msg-server x0-static)
-          for image in "${images[@]}"; do
-            args=()
-            case "$image" in
-              x0-db) args+=(--build-arg "DB_DEB_FILE=x0-db_${version}_all.deb") ;;
-              x0-test-github) args+=(--build-arg "APP_DEB_FILE=x0-test_${version}_all.deb") ;;
-              x0-static) ;;
-              *) args+=(--build-arg "APP_DEB_FILE=${image}_${version}_all.deb") ;;
-            esac
-            docker build --progress=plain \
-              --label "org.opencontainers.image.source=${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}" \
-              "${args[@]}" -f "x0/docker/${image}.dockerfile" \
-              -t "ghcr.io/webcodex1/${image}:${IMAGE_TAG}" .
-          done
-          for image in "${images[@]}"; do
-            docker push "ghcr.io/webcodex1/${image}:${IMAGE_TAG}"
-          done
+        run: bash x0/docker/build-and-push-ci-images.sh
 
   # test runner job
   test-runner-job:
