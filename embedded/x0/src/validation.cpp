@@ -2,12 +2,16 @@
 #include <cmath>
 #include <cstdlib>
 
-namespace x0 {
-static bool digits(std::string_view text) {
+// Validation rules for form values (compare sysFormfieldValidate.js).
+namespace x0::ui {
+namespace {
+using std::string;
+
+bool digits(std::string_view text) {
     return !text.empty() && text.find_first_not_of("0123456789") == string::npos;
 }
 
-static bool date(const string& text, bool german) {
+bool date(const string& text, bool german) {
     if (text.size() != 10) return false;
     const std::string_view input(text);
     const auto year = input.substr(german ? 6 : 0, 4);
@@ -21,7 +25,7 @@ static bool date(const string& text, bool german) {
     return y > 0 && m >= 1 && m <= 12 && d >= 1 && d <= days[m] + (leap && m == 2);
 }
 
-static bool within(const string& text, const Json& a) {
+bool within(const string& text, const JsonMinimal& a) {
     char* end;
     float n = std::strtof(text.c_str(), &end);
     if (text.empty() || *end || !std::isfinite(n)) return false;
@@ -33,9 +37,10 @@ static bool within(const string& text, const Json& a) {
     }
     return true;
 }
+}
 
 // Avoid bringing std::regex and its exception paths into ESP-IDF builds.
-bool check_value(const string& rule, const Json& value, const Json& a) {
+bool checkValue(const string& rule, const JsonMinimal& value, const JsonMinimal& a) {
     const auto s = display(value);
     const string letters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
     const string alnum = letters + "0123456789";
@@ -77,7 +82,7 @@ bool check_value(const string& rule, const Json& value, const Json& a) {
         digits(s.substr(0, s.size()-3)) && digits(s.substr(s.size()-2));
     if (rule == "MinMax" || rule == "Float") return within(s, a);
     if (rule == "DateInternational" || rule == "DateGerman") return date(s, rule == "DateGerman");
-    Json result;
+    JsonMinimal result;
     return invoke("validate", rule, value, result) && result == true;
 }
 }

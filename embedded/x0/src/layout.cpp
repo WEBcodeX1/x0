@@ -1,23 +1,37 @@
 #include "internal.hpp"
 #include <cstdlib>
 
-namespace x0 {
-static Theme theme;
-void set_theme(Theme fn) { theme = fn; }
+// Layout and styling helpers of SysObjBase.
+namespace x0::ui {
+namespace {
+Theme theme = nullptr;
 
-void visible(lv_obj_t* obj, bool show) {
-    if (show) lv_obj_remove_flag(obj, LV_OBJ_FLAG_HIDDEN);
-    else lv_obj_add_flag(obj, LV_OBJ_FLAG_HIDDEN);
+void setHidden(lv_obj_t* widget, bool hidden) {
+    if (hidden) lv_obj_add_flag(widget, LV_OBJ_FLAG_HIDDEN);
+    else lv_obj_remove_flag(widget, LV_OBJ_FLAG_HIDDEN);
 }
 
-void disabled(lv_obj_t* obj, bool disable) {
-    if (disable) lv_obj_add_state(obj, LV_STATE_DISABLED);
-    else lv_obj_remove_state(obj, LV_STATE_DISABLED);
-    for (uint32_t i = 0; i < lv_obj_get_child_count(obj); ++i)
-        disabled(lv_obj_get_child(obj, i), disable);
+void disableTree(lv_obj_t* widget, bool disabled) {
+    if (disabled) lv_obj_add_state(widget, LV_STATE_DISABLED);
+    else lv_obj_remove_state(widget, LV_STATE_DISABLED);
+    for (uint32_t i = 0; i < lv_obj_get_child_count(widget); ++i)
+        disableTree(lv_obj_get_child(widget, i), disabled);
 }
 
-lv_obj_t* box(lv_obj_t* parent, bool row) {
+const JsonMinimal& cycle(const JsonMinimal& value, size_t index) {
+    if (!value.is_array()) return value;
+    return value.empty() ? kNull : value[index % value.size()];
+}
+}
+
+void setTheme(Theme fn) { theme = fn; }
+
+void SysObjBase::setVisible(bool visible) { setHidden(obj_, !visible); }
+void SysObjBase::setDisabled(bool disabled) { disableTree(obj_, disabled); }
+bool SysObjBase::isDisabled() const { return lv_obj_has_state(obj_, LV_STATE_DISABLED); }
+void SysObjBase::applyStyle(const std::string& classes) { applyStyle(obj_, classes); }
+
+lv_obj_t* SysObjBase::createBox(lv_obj_t* parent, bool row) {
     auto* obj = lv_obj_create(parent);
     lv_obj_remove_style_all(obj);
     lv_obj_remove_flag(obj, LV_OBJ_FLAG_CLICKABLE);
@@ -27,7 +41,7 @@ lv_obj_t* box(lv_obj_t* parent, bool row) {
     return obj;
 }
 
-void style(lv_obj_t* obj, const string& classes) {
+void SysObjBase::applyStyle(lv_obj_t* obj, const std::string& classes) {
     size_t start = 0;
     while (start < classes.size()) {
         auto end = classes.find(' ', start);
@@ -41,7 +55,7 @@ void style(lv_obj_t* obj, const string& classes) {
                 lv_obj_set_width(obj, lv_pct(n * 100 / 12));
             }
         } else if (token == "w-100") lv_obj_set_width(obj, lv_pct(100));
-        else if (token == "d-none") visible(obj, false);
+        else if (token == "d-none") setHidden(obj, true);
         else if (token == "border") lv_obj_set_style_border_width(obj, 1, 0);
         else if (token == "border-4") lv_obj_set_style_border_width(obj, 4, 0);
         else if (token == "border-secondary") lv_obj_set_style_border_color(obj, lv_color_hex(0x6c757d), 0);
@@ -67,23 +81,18 @@ void style(lv_obj_t* obj, const string& classes) {
             if (token[1] == 's' || token[1] == 'x') lv_obj_set_style_pad_left(obj, n, 0);
             if (token[1] == 'e' || token[1] == 'x') lv_obj_set_style_pad_right(obj, n, 0);
         }
-        if (end == string::npos) break;
+        if (end == std::string::npos) break;
         start = end + 1;
     }
     if (theme && !classes.empty()) theme(obj, classes);
 }
 
-static const Json& cycle(const Json& value, size_t index) {
-    if (!value.is_array()) return value;
-    return value.empty() ? empty : value[index % value.size()];
-}
-
 // Both counters count source elements, not generated wrappers. Each pattern
 // cycles independently, e.g. RowAfterElements:[4,2], ColAfterElements:2.
-lv_obj_t* grid_cell(lv_obj_t* root, const Json& a, size_t index) {
-    auto& grid = data(root)["Grid"];
-    if (index == 0) grid = Json::object();
-    auto advance = [&](const string& axis, lv_obj_t* parent) {
+lv_obj_t* SysObjBase::gridCell(const JsonMinimal& a, std::size_t index) {
+    auto& grid = state()["Grid"];
+    if (index == 0) grid = JsonMinimal::object();
+    auto advance = [&](const std::string& axis, lv_obj_t* parent) {
         int next = number(grid, axis);
         if (next > static_cast<int>(index)) return lv_obj_get_child(parent, -1);
         int pos = number(grid, axis + "Index");
@@ -95,14 +104,14 @@ lv_obj_t* grid_cell(lv_obj_t* root, const Json& a, size_t index) {
         }
         grid[axis] = next + width;
         grid[axis + "Index"] = pos + 1;
-        auto* child = box(parent, axis == "Row");
+        auto* child = createBox(parent, axis == "Row");
         if (axis == "Col") lv_obj_set_flex_grow(child, 1);
-        style(child, display(cycle(get(a, axis + "Style"), pos)));
+        applyStyle(child, display(cycle(get(a, axis + "Style"), pos)));
         return child;
     };
-    auto* row = advance("Row", root);
+    auto* row = advance("Row", obj_);
     auto* cell = row ? advance("Col", row) : nullptr;
-    if (!cell && row) fail(id_of(root) + ": column spans a row boundary");
+    if (!cell && row) fail(id() + ": column spans a row boundary");
     return cell;
 }
 }

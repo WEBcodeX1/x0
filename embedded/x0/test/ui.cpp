@@ -2,14 +2,14 @@
 #include <cassert>
 
 using namespace x0;
-static Json last_request;
-static Json callback;
+static JsonMinimal last_request;
+static JsonMinimal callback;
 static std::string language = "a";
-static bool handler(const char* operation, const std::string& id, const Json& args, Json& result) {
+static bool handler(const char* operation, const std::string& id, const JsonMinimal& args, JsonMinimal& result) {
     const std::string op = operation;
     if (op == "text") result = language + ":" + id;
     if (op == "request") {
-        if (id == "Dynamic") result = Json::parse(R"([{"Value":7,"Display":"seven"}])");
+        if (id == "Dynamic") result = JsonMinimal::parse(R"([{"Value":7,"Display":"seven"}])");
         else last_request = args;
     }
     if (op == "callback") callback = args;
@@ -67,7 +67,7 @@ int main() {
 
     assert(load("static/meta", "ExamplesOverlay"));
     assert(mount(screen, "ExamplesOverlay", handler));
-    assert(!set_value("ExamplesOverlayList", Json::object()));
+    assert(!set_value("ExamplesOverlayList", JsonMinimal::object()));
     assert(!lv_obj_has_flag(widget("ExamplesOverlayListErrorOutput"), LV_OBJ_FLAG_HIDDEN));
     assert(set_value("ExamplesOverlayFormlistWorkerName", "Ada"));
     assert(set_value("ExamplesOverlayFormlistWorkerSurename", "Lovelace"));
@@ -78,9 +78,9 @@ int main() {
     assert(lv_obj_has_flag(widget("ExamplesOverlayListErrorOutput"), LV_OBJ_FLAG_HIDDEN));
     const auto& rows = state("ExamplesOverlayList")->at("Value");
     assert(rows.at(0).at("WorkerName") == "Ada" && rows.at(0).at("PersonalNr") == 1);
-    Json batch = Json::array();
+    JsonMinimal batch = JsonMinimal::array();
     for (int i = 0; i < 8; ++i) {
-        Json row;
+        JsonMinimal row;
         row["WorkerName"] = std::to_string(i);
         row["WorkerSurename"] = "Test";
         row["PersonalNr"] = 99;
@@ -110,7 +110,7 @@ int main() {
     assert(set_value("ExamplesOverlayFormlistTeamGroup", 10));
     assert(lv_dropdown_get_selected(widget("ExamplesOverlayFormlistTeamGroup")) == 0);
     assert(create(screen, "ExamplesOverlayEditOverlayDataFormWorkerPayment"));
-    assert(set_value("ExamplesOverlayEditOverlayDataFormWorkerPayment", Json::object()));
+    assert(set_value("ExamplesOverlayEditOverlayDataFormWorkerPayment", JsonMinimal::object()));
     send("TC_ExamplesOverlayEditOverlayDataFormWorkerPayment_BtnRemove_r0", LV_EVENT_PRESSED);
     assert(state("ExamplesOverlayEditOverlayDataFormWorkerPayment")->at("Value").empty());
 
@@ -136,15 +136,15 @@ int main() {
     assert(last_request.at("RequestData").at("FormHidden").at("KeyID") == "tag");
     assert(last_request.at("RequestData").at("FormName").at("ObjectValue") == "Ada");
     auto ticket = last_request.at("RequestID").get<std::uint32_t>();
-    assert(complete("Save", ticket, Json::object()));
+    assert(complete("Save", ticket, JsonMinimal::object()));
     assert(lv_obj_has_flag(widget("Save"), LV_OBJ_FLAG_HIDDEN));
-    assert(!complete("Save", ticket, Json::object()));
+    assert(!complete("Save", ticket, JsonMinimal::object()));
     lv_obj_add_state(widget("FormCheck"), LV_STATE_CHECKED);
     send("FormCheck", LV_EVENT_VALUE_CHANGED);
     assert(lv_obj_has_state(widget("FormName"), LV_STATE_DISABLED));
     unmount();
     assert(!state("Form") && !widget("Save"));
-    assert(!complete("Save", ticket, Json::object()));
+    assert(!complete("Save", ticket, JsonMinimal::object()));
 #ifndef X0_LVGL_DOUBLE
     lv_display_delete(display);
     lv_deinit();

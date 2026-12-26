@@ -1,83 +1,106 @@
 #include "sysObjContextMenu.hpp"
-#include "sysObjSQLText.hpp"
 #include "sysObjList.hpp"
+#include <algorithm>
 
-namespace x0 {
-static lv_obj_t* menu;
+namespace x0::ui {
+namespace {
+const char* const kMenu = "$menu";
 
-void close_menu() {
-    if (menu) lv_obj_delete(menu);
-}
-
-static void clicked(lv_event_t* event) {
-    auto* button = target(event);
-    const string owner = str(data(menu), "Owner");
-    auto* obj = widget(owner);
-    const auto& item = attrs(button);
-    if (!obj || item.is_null()) {
-        close_menu();
-        return;
-    }
+// Runs the function of a menu item for the component that opened the menu.
+void execute(const JsonMinimal& item, const std::string& owner) {
+    auto* obj = SysObjFactory::find(owner);
+    if (!obj || item.is_null()) return;
     const auto& fn = str(item, "InternalFunction");
-    auto& clipboard = globals["Clipboard"];
+    auto& clipboard = globals()["Clipboard"];
     if (fn == "get-data") {
-        clipboard = Json::object();
-        collect(obj, clipboard);
+        clipboard = JsonMinimal::object();
+        obj->getData(clipboard);
     } else if (fn == "set-data") {
         if (!clipboard.is_object()) fail("empty clipboard");
-        else x0::apply(obj, clipboard);
+        else obj->setData(clipboard);
     } else if (fn == "get-set-data" || fn == "set-screen-global-var") {
-        Json values;
-        collect(obj, values);
+        JsonMinimal values;
+        obj->getData(values);
         if (fn == "get-set-data") {
             const auto& id = str(item, "DstObjectID");
-            if (auto* destination = widget(id)) x0::apply(destination, values);
+            if (auto* destination = SysObjFactory::find(id)) destination->setData(values);
             else emit("set", id, values);
         } else {
             const auto& key = str(item, "DataSrcKeyID");
-            globals[str(item, "DstScreenID")][key] = get(values, key);
+            globals()[str(item, "DstScreenID")][key] = get(values, key);
         }
-    } else if (fn == "remove" || fn == "remove-selected") remove_rows(obj, fn == "remove-selected");
-    else if (fn == "reset") reset(owner);
+    } else if (fn == "remove" || fn == "remove-selected") SysObjList::removeRows(*obj, fn == "remove-selected");
+    else if (fn == "reset") obj->reset();
     else if (!fn.empty()) emit(fn.c_str(), owner, item);
     if (item.contains("CallbackFunction")) emit("callback", owner, item);
     if (item.contains("OverlayScreenID")) emit("openoverlay", str(item, "OverlayScreenID"), item);
-    fire(get(item, "FireEvents"));
-    close_menu();
+    fireEvents(get(item, "FireEvents"));
 }
 
-static void open(lv_event_t* event) {
-    auto* obj = target(event);
-    if (lv_obj_has_state(obj, LV_STATE_DISABLED)) return;
-    const auto& items = *static_cast<const Json*>(lv_event_get_user_data(event));
-    close_menu();
-    menu = bind_widget(lv_list_create(lv_layer_top()), "$menu", "ContextMenu", empty);
+// One entry of the menu. The entry without attributes closes the menu.
+class SysObjContextMenuItem final : public SysObjBase {
+private:
+    lv_obj_t* createWidget(lv_obj_t* parent) const override {
+        const auto text = attributes().is_null() ?
+            LV_SYMBOL_CLOSE " " + translate("TXT.CONTEXTMENU.HEADER") : caption(attributes());
+        return lv_list_add_button(parent, nullptr, text.c_str());
+    }
+
+    bool init(const JsonMinimal*) override {
+        listen(LV_EVENT_CLICKED);
+        return true;
+    }
+
+    // Removing rows renders the list again, which destroys the row that opened
+    // the menu and with it the menu and this entry: nothing below may use
+    // the entry after execute().
+    void onClick() override {
+        const auto& item = attributes();
+        const auto* menu = SysObjFactory::find(kMenu);
+        const std::string owner = menu ? str(menu->state(), "Owner") : std::string();
+        execute(item, owner);
+        SysObjContextMenu::close();
+    }
+};
+}
+
+bool SysObjContextMenu::available(const SysObjBase& owner, const JsonMinimal& items) {
+    if (items.is_null()) return false;
+    return items.is_array() || fail(owner.id() + ": expected menu items array");
+}
+
+void SysObjContextMenu::open(const SysObjBase& owner, const JsonMinimal& items) {
+    if (owner.isDisabled()) return;
+    close();
+    auto* menu = SysObjFactory::emplace<SysObjContextMenu>(lv_layer_top(), kMenu, "ContextMenu", kNull);
     if (!menu) return;
-    lv_obj_add_event_cb(menu, [](lv_event_t*) { menu = nullptr; }, LV_EVENT_DELETE, nullptr);
-    data(menu)["Owner"] = id_of(obj);
+    menu->state()["Owner"] = owner.id();
     lv_point_t pos{};
     if (auto* input = lv_indev_active()) lv_indev_get_point(input, &pos);
-    lv_obj_set_pos(menu, pos.x, pos.y);
-    auto add = [](const string& id, const Json& a, const string& text) {
-        auto* entry = bind_widget(lv_list_add_button(menu, nullptr, text.c_str()), id, "MenuItem", a);
-        if (entry) lv_obj_add_event_cb(entry, clicked, LV_EVENT_CLICKED, nullptr);
-    };
-    add("$menu.close", empty, LV_SYMBOL_CLOSE " " + translate("TXT.CONTEXTMENU.HEADER"));
+    lv_obj_set_pos(menu->handle(), pos.x, pos.y);
+    const std::string prefix = std::string(kMenu) + ".";
+    SysObjFactory::emplace<SysObjContextMenuItem>(menu->handle(), prefix + "close", "MenuItem", kNull);
     size_t index = 0;
-    for (const auto& item : items) add("$menu." + std::to_string(++index), item, caption(item));
-    lv_obj_update_layout(menu);
+    for (const auto& item : items)
+        SysObjFactory::emplace<SysObjContextMenuItem>(
+            menu->handle(), prefix + std::to_string(++index), "MenuItem", item);
+    lv_obj_update_layout(menu->handle());
     auto* layer = lv_layer_top();
-    lv_obj_set_pos(menu, std::max<int32_t>(0, std::min(pos.x, lv_obj_get_width(layer) - lv_obj_get_width(menu))),
-                   std::max<int32_t>(0, std::min(pos.y, lv_obj_get_height(layer) - lv_obj_get_height(menu))));
+    lv_obj_set_pos(menu->handle(),
+                   std::max<int32_t>(0, std::min(pos.x, lv_obj_get_width(layer) - lv_obj_get_width(menu->handle()))),
+                   std::max<int32_t>(0, std::min(pos.y, lv_obj_get_height(layer) - lv_obj_get_height(menu->handle()))));
 }
 
-void context_menu(lv_obj_t* obj, const Json& items) {
-    if (items.is_null()) return;
-    if (!items.is_array()) {
-        fail(id_of(obj) + ": expected menu items array");
-        return;
-    }
-    lv_obj_add_flag(obj, LV_OBJ_FLAG_CLICKABLE);
-    lv_obj_add_event_cb(obj, open, LV_EVENT_LONG_PRESSED, const_cast<Json*>(&items));
+void SysObjContextMenu::close() {
+    if (auto* menu = SysObjFactory::find(kMenu)) SysObjFactory::destroy(*menu);
+}
+
+void SysObjContextMenu::close(const SysObjBase& owner) {
+    const auto* menu = SysObjFactory::find(kMenu);
+    if (menu && str(menu->state(), "Owner") == owner.id()) close();
+}
+
+lv_obj_t* SysObjContextMenu::createWidget(lv_obj_t* parent) const {
+    return lv_list_create(parent);
 }
 }

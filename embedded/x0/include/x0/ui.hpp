@@ -1,8 +1,13 @@
 #pragma once
 
 #include "json.hpp"
+#include "sysObjBase.hpp"
+#include "sysObjFactory.hpp"
 #include <lvgl.h>
 
+// Application interface of the engine. The functions address components by
+// their x0 ID; x0::ui::SysObjFactory and x0::ui::SysObjBase give access to the
+// components themselves and take additional component classes.
 namespace x0 {
 
 // Initialize LVGL and mount the filesystem on the board before calling load().
@@ -14,7 +19,7 @@ namespace x0 {
 // Event, callback, notify, error, switchscreen, openoverlay and closeoverlay
 // operations deliver x0 IDs and JSON payloads to the board application.
 using Handler = bool (*)(const char* operation, const std::string& id,
-                         const Json& arguments, Json& result);
+                         const JsonMinimal& arguments, JsonMinimal& result);
 
 // Optional board theme: apply application fonts, DOMType hints and CSS
 // tokens after the portable LVGL defaults, including generated grid cells.
@@ -35,18 +40,18 @@ lv_obj_t* create(lv_obj_t* parent, const std::string& id);
 lv_obj_t* widget(const std::string& id);
 // Borrowed references: widget state expires on deletion/page change;
 // definitions expire on load(). Reserve LVGL object user_data for x0.
-const Json& attributes(const std::string& id);
-const Json* state(const std::string& id);
+const JsonMinimal& attributes(const std::string& id);
+const JsonMinimal* state(const std::string& id);
 // A list accepts a row object (append) or row array (replace); forms accept
 // values keyed by KeyID. Direct changes do not synthesize user input events.
-bool set_value(const std::string& id, const Json& value);
+bool set_value(const std::string& id, const JsonMinimal& value);
 bool set_callback(const std::string& id, const std::string& owner,
-                  const std::string& function, const Json& arguments);
+                  const std::string& function, const JsonMinimal& arguments);
 bool validate(const std::string& id);
 bool reset(const std::string& id);
 bool switch_tab(const std::string& id, const std::string& tab);
-bool complete(const std::string& id, std::uint32_t request, const Json& result);
-void fire(const Json& events);
+bool complete(const std::string& id, std::uint32_t request, const JsonMinimal& result);
+void fire(const JsonMinimal& events);
 void refresh_text();
 
 }

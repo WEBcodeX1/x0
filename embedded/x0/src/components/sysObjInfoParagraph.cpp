@@ -1,24 +1,21 @@
 #include "sysObjInfoParagraph.hpp"
-#include "sysObjSQLText.hpp"
 
-namespace x0 {
-lv_obj_t* paragraph(lv_obj_t* parent, const string& id, const Json& a) {
-    const auto& texts = get(a, "Text");
-    if (!texts.is_array()) {
-        fail(id + ": Text must be an array");
-        return nullptr;
-    }
-    auto* obj = bind_widget(box(parent), id, "InfoParagraph", a);
-    if (!a.contains("Style")) style(obj, "p-3 border rounded bg-info");
-    auto* column = box(obj);
+namespace x0::ui {
+lv_obj_t* SysObjInfoParagraph::createWidget(lv_obj_t* parent) const {
+    return createBox(parent);
+}
+
+bool SysObjInfoParagraph::init(const JsonMinimal*) {
+    const auto& texts = get(attributes(), "Text");
+    if (!texts.is_array()) return fail(id() + ": Text must be an array");
+    if (!attributes().contains("Style")) applyStyle("p-3 border rounded bg-info");
+    auto* column = createBox(handle());
     int index = 0;
     for (const auto& text : texts) {
-        if (!text.is_object() || !label(column, id + "Text" + std::to_string(++index), text)) {
-            fail(id + ": invalid Text entry");
-            lv_obj_delete(obj);
-            return nullptr;
-        }
+        if (!text.is_object() ||
+            !SysObjFactory::createOfType(column, id() + "Text" + std::to_string(++index), "SQLText", text))
+            return fail(id() + ": invalid Text entry");
     }
-    return obj;
+    return true;
 }
 }

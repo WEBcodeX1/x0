@@ -1,5 +1,13 @@
 #pragma once
-#include "../internal.hpp"
-namespace x0 {
-void internal_pressed(lv_event_t* event);
+#include "sysObjButton.hpp"
+
+namespace x0::ui {
+
+// A button without a service call: validation, action and events only
+// (Types "ButtonInternal" and "Link").
+class SysObjButtonInternal final : public SysObjButton {
+private:
+    void onClick() override;
+};
+
 }

@@ -1,6 +1,16 @@
 #pragma once
 #include "../internal.hpp"
-namespace x0 {
-string caption(const Json& a);
-lv_obj_t* label(lv_obj_t* parent, const string& id, const Json& a);
+
+namespace x0::ui {
+
+// A translated text (Types "SQLText" and "Text"): a wrapping label.
+class SysObjSQLText final : public SysObjBase {
+public:
+    void refreshText() override;
+
+private:
+    lv_obj_t* createWidget(lv_obj_t* parent) const override;
+    bool init(const JsonMinimal* initial) override;
+};
+
 }

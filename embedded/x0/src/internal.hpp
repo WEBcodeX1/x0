@@ -1,75 +1,38 @@
 #pragma once
 
+// Engine services shared by the components. Not part of the public interface.
 #include <x0/ui.hpp>
-#include <algorithm>
-#include <string_view>
+#include "metadata.hpp"
 
-namespace x0 {
-using std::string;
-inline const Json empty;
-extern Json definitions, skeleton, globals;
-extern std::map<string, lv_obj_t*> widgets;
-extern Handler host;
+namespace x0::ui {
 
-inline const Json& get(const Json& obj, std::string_view key) {
-    auto i = obj.find(key);
-    return i == obj.end() ? empty : *i;
-}
+// The board application behind the x0::Handler.
+void setHost(Handler handler);
+bool hasHost();
+// Runs a host operation; reports an error if no handler accepts it.
+bool invoke(const char* operation, const std::string& id,
+            const JsonMinimal& arguments, JsonMinimal& result);
+bool emit(const char* operation, const std::string& id, const JsonMinimal& arguments);
 
-inline const string& str(const Json& obj, std::string_view key) {
-    static const string blank;
-    auto p = get(obj, key).get_ptr<const string*>();
-    return p ? *p : blank;
-}
+// The text for a text ID in the current language.
+std::string translate(const JsonMinimal& text);
+// The LVGL symbol for an icon style or icon markup.
+std::string icon(const JsonMinimal& token);
+// The caption described by TextID, DOMValue, HeaderTextID and icon attributes.
+std::string caption(const JsonMinimal& attributes);
 
-inline bool flag(const Json& obj, const string& key, bool fallback = false) {
-    return get(obj, key).is_boolean() ? obj.value(key, fallback) : fallback;
-}
+void setTheme(Theme theme);
 
-inline int number(const Json& obj, const string& key, int fallback = 0) {
-    return get(obj, key).is_number_integer() ? obj.value(key, fallback) : fallback;
-}
+// The live component id, or nullptr after reporting "missing <role>: <id>".
+SysObjBase* require(const std::string& id, const char* role);
+// Whether value is one of choices, comparing primitives by their text.
+bool matches(const JsonMinimal& choices, const JsonMinimal& value);
+// Runs the "Action" of a button or of a service result. source may be
+// destroyed by it.
+bool processAction(const JsonMinimal& action, SysObjBase& source);
+// Reports events to the host and updates the components waiting for them.
+void fireEvents(const JsonMinimal& events);
+// Checks value against a named validation rule; attributes carry its limits.
+bool checkValue(const std::string& rule, const JsonMinimal& value, const JsonMinimal& attributes);
 
-inline string display(const Json& value) {
-    if (value.is_string()) return value.get_ref<const string&>();
-    return value.is_primitive() && !value.is_null() ? value.dump() : "";
-}
-
-inline Json& data(lv_obj_t* obj) {
-    return *static_cast<Json*>(lv_obj_get_user_data(obj));
-}
-
-inline lv_obj_t* target(lv_event_t* e) {
-    return static_cast<lv_obj_t*>(lv_event_get_current_target(e));
-}
-
-inline const string& id_of(lv_obj_t* obj) { return str(data(obj), "ID"); }
-inline const string& type_of(lv_obj_t* obj) { return str(data(obj), "Type"); }
-inline const Json& attrs(lv_obj_t* obj) { return attributes(id_of(obj)); }
-
-bool fail(const string& message);
-bool invoke(const char* op, const string& id, const Json& args, Json& result);
-bool emit(const char* op, const string& id, const Json& args);
-void merge(Json& dest, const Json& src);
-lv_obj_t* bind_widget(lv_obj_t* obj, const string& id, const string& type, const Json& a);
-lv_obj_t* build(lv_obj_t* parent, const string& id, const string& type,
-                const Json& a, const Json* value = nullptr);
-lv_obj_t* instance(lv_obj_t* parent, const string& id, const string& ref,
-                   const Json* value = nullptr, const Json& overrides = empty);
-void style(lv_obj_t* obj, const string& classes);
-lv_obj_t* box(lv_obj_t* parent, bool row = false);
-lv_obj_t* grid_cell(lv_obj_t* root, const Json& a, size_t index);
-void disabled(lv_obj_t* obj, bool disable);
-void visible(lv_obj_t* obj, bool show);
-string translate(const Json& text);
-string icon(const Json& token);
-void collect(lv_obj_t* obj, Json& out, bool raw = false);
-bool apply(lv_obj_t* obj, const Json& values);
-bool action(const Json& a, lv_obj_t* source);
-bool request(lv_obj_t* obj);
-void changed(lv_obj_t* obj);
-void show_error(const Json& a, const string& message);
-bool check_value(const string& rule, const Json& value, const Json& a);
-bool owned(lv_obj_t* obj);
-void sync_cell(lv_obj_t* obj);
 }

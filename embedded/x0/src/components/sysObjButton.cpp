@@ -1,49 +1,80 @@
 #include "sysObjButton.hpp"
-#include "sysObjButtonInternal.hpp"
-#include "sysObjButtonCallback.hpp"
-#include "sysObjSQLText.hpp"
+#include "sysObjErrorContainer.hpp"
 
-namespace x0 {
-bool button_actions(lv_obj_t* obj) {
-    const auto& a = attrs(obj);
+namespace x0::ui {
+lv_obj_t* SysObjButton::createWidget(lv_obj_t* parent) const {
+    auto* button = lv_button_create(parent);
+    lv_obj_center(lv_label_create(button));
+    return button;
+}
+
+bool SysObjButton::init(const JsonMinimal*) {
+    setText(caption(attributes()));
+    listen(LV_EVENT_PRESSED);
+    return true;
+}
+
+void SysObjButton::setText(const std::string& text) {
+    lv_label_set_text(lv_obj_get_child(handle(), 0), text.c_str());
+}
+
+// A button without attributes keeps the text given by its creator.
+void SysObjButton::refreshText() {
+    if (attributes().is_object()) setText(caption(attributes()));
+}
+
+bool SysObjButton::processActions() {
+    const auto& a = attributes();
     const auto& checks = get(a, "Validate");
-    if (lv_obj_has_state(obj, LV_STATE_DISABLED)) return false;
-    if (checks.contains("SrcDataObject") && !validate(str(a, "SrcDataObject"))) {
-        show_error(checks, translate(get(checks, "ErrorText")));
-        return false;
-    }
-    if (checks.contains("FormlistsAll")) {
-        for (const auto& item : widgets)
-            if (type_of(item.second) == "FormfieldList" && !validate(item.first)) return false;
-    }
-    for (const auto& form : get(checks, "Formlists"))
-        if (!validate(display(form))) return false;
-    for (const auto& group : get(checks, "Objects")) {
-        Json result;
-        if (!invoke("validate", str(group, "FunctionRef"), group, result) || result != true) {
-            show_error(group, translate(get(group, "ValidateErrorTextID")));
+    if (isDisabled()) return false;
+    if (checks.contains("SrcDataObject")) {
+        auto* obj = require(str(a, "SrcDataObject"), "validation target");
+        if (!obj || !obj->validate()) {
+            SysObjErrorContainer::show(checks, translate(get(checks, "ErrorText")));
             return false;
         }
     }
-    const string id = id_of(obj);
-    if (!action(a, obj) || widget(id) != obj) return false;
-    fire(get(a, "FireEvents"));
-    return widget(id) == obj;
+    if (checks.contains("FormlistsAll")) {
+        bool valid = true;
+        SysObjFactory::forEach([&valid](SysObjBase& obj) {
+            if (valid && obj.type() == "FormfieldList") valid = obj.validate();
+        });
+        if (!valid) return false;
+    }
+    for (const auto& form : get(checks, "Formlists")) {
+        auto* obj = require(display(form), "validation target");
+        if (!obj || !obj->validate()) return false;
+    }
+    for (const auto& group : get(checks, "Objects")) {
+        JsonMinimal result;
+        if (!invoke("validate", str(group, "FunctionRef"), group, result) || result != true) {
+            SysObjErrorContainer::show(group, translate(get(group, "ValidateErrorTextID")));
+            return false;
+        }
+    }
+    // The action may remove the list row that contains this button.
+    const std::string self = id();
+    if (!processAction(a, *this) || SysObjFactory::find(self) != this) return false;
+    fireEvents(get(a, "FireEvents"));
+    return SysObjFactory::find(self) == this;
 }
 
-static void pressed(lv_event_t* e) {
-    auto* obj = target(e);
-    if (button_actions(obj) && !str(attrs(obj), "OnClick").empty()) request(obj);
+void SysObjButton::onClick() {
+    if (processActions() && !str(attributes(), "OnClick").empty())
+        callService("OnClick", "BackendServiceID");
 }
 
-lv_obj_t* button(lv_obj_t* parent, const string& id, const string& type, const Json& a) {
-    auto* obj = bind_widget(lv_button_create(parent), id, type, a);
-    if (!obj) return nullptr;
-    auto* text = lv_label_create(obj);
-    lv_label_set_text(text, caption(a).c_str());
-    lv_obj_center(text);
-    auto cb = type == "Button" ? pressed : type == "ButtonCallback" ? callback_pressed : internal_pressed;
-    lv_obj_add_event_cb(obj, cb, LV_EVENT_PRESSED, nullptr);
-    return obj;
+bool SysObjButton::onServiceResult(const JsonMinimal&) {
+    const auto& actions = get(attributes(), "OnResult");
+    const std::string self = id();
+    auto run = [this, &self](const JsonMinimal& item) {
+        if (SysObjFactory::find(self) != this || !processAction(item, *this)) return false;
+        fireEvents(get(item, "FireEvents"));
+        return true;
+    };
+    if (actions.is_array()) {
+        for (const auto& item : actions) if (!run(item)) return false;
+    } else if (actions.is_object() && !run(actions)) return false;
+    return true;
 }
 }

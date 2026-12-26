@@ -1,68 +1,88 @@
 #include "sysObjFormfieldList.hpp"
-#include "sysObjFormfieldItem.hpp"
 #include "sysObjContextMenu.hpp"
+#include "sysObjErrorContainer.hpp"
 
-namespace x0 {
-lv_obj_t* form(lv_obj_t* parent, const string& id, const Json& a) {
+namespace x0::ui {
+SysObjFormfieldList::~SysObjFormfieldList() {
+    SysObjContextMenu::close(*this);
+}
+
+lv_obj_t* SysObjFormfieldList::createWidget(lv_obj_t* parent) const {
+    return createBox(parent);
+}
+
+bool SysObjFormfieldList::init(const JsonMinimal*) {
+    const auto& a = attributes();
     const auto& fields = get(a, "ObjectIDs");
-    if (!fields.is_array()) {
-        fail(id + ": expected ObjectIDs array");
-        return nullptr;
-    }
-    auto* obj = bind_widget(box(parent), id, "FormfieldList", a);
+    if (!fields.is_array()) return fail(id() + ": expected ObjectIDs array");
     size_t index = 0;
     for (const auto& item : fields) {
         const auto key = display(item);
-        auto* cell = grid_cell(obj, a, index++);
-        auto* child = cell ? instance(cell, id + key, key) : nullptr;
-        if (!child) {
-            lv_obj_delete(obj);
-            return nullptr;
-        }
-        data(child)["Form"] = id;
-        if (!attrs(child).contains("KeyID")) data(child)["KeyID"] = key;
-        if (a.contains("Disable")) disabled(child, true);
+        auto* cell = gridCell(a, index++);
+        auto* child = cell ? SysObjFactory::create(cell, id() + key, key) : nullptr;
+        if (!child) return false;
+        child->state()["Form"] = id();
+        if (!child->attributes().contains("KeyID")) child->state()["KeyID"] = key;
+        if (a.contains("Disable")) child->setDisabled(true);
     }
-    data(obj).erase("Grid");
-    context_menu(obj, get(a, "ContextMenuItems"));
-    return obj;
+    state().erase("Grid");
+    if (SysObjContextMenu::available(*this, get(a, "ContextMenuItems"))) {
+        lv_obj_add_flag(handle(), LV_OBJ_FLAG_CLICKABLE);
+        listen(LV_EVENT_LONG_PRESSED);
+    }
+    return true;
 }
 
-bool validate_form(lv_obj_t* obj) {
-    const auto& a = attrs(obj);
-    lv_obj_t* first = nullptr;
+void SysObjFormfieldList::onLongPress() {
+    SysObjContextMenu::open(*this, get(attributes(), "ContextMenuItems"));
+}
+
+bool SysObjFormfieldList::validate() {
+    const auto& a = attributes();
+    SysObjBase* first = nullptr;
     for (const auto& item : get(a, "ObjectIDs")) {
-        auto* child = widget(id_of(obj) + display(item));
-        if (!child) return fail("missing form item: " + display(item));
-        if (!validate(id_of(child)) && !first) first = child;
+        auto* child = require(id() + display(item), "form item");
+        if (!child) return false;
+        if (!child->validate() && !first) first = child;
     }
     if (first) {
-        lv_obj_set_style_border_width(first, 4, 0);
-        style(first, str(attrs(first), "StyleValidateFailFirst"));
-        const auto& key = get(attrs(first), "ValidateErrorTextID");
-        show_error(a, key.is_string() ? translate(key) : translate("TXT.SYS.ERROR.FORMVALIDATE.DEFAULT"));
+        lv_obj_set_style_border_width(first->handle(), 4, 0);
+        first->applyStyle(str(first->attributes(), "StyleValidateFailFirst"));
+        const auto& key = get(first->attributes(), "ValidateErrorTextID");
+        SysObjErrorContainer::show(a, key.is_string() ? translate(key) :
+                                      translate("TXT.SYS.ERROR.FORMVALIDATE.DEFAULT"));
         return false;
     }
     for (const auto& group : get(a, "GroupValidate")) {
-        Json values, result;
-        collect(obj, values);
-        Json args;
-        for (const auto& id : get(group, "ObjectIDs"))
-            args[display(id)] = get(values, display(id));
+        JsonMinimal values, result;
+        getData(values);
+        JsonMinimal args;
+        for (const auto& key : get(group, "ObjectIDs"))
+            args[display(key)] = get(values, display(key));
         if (!invoke("validate", str(group, "FunctionRef"), args, result) || result != true) {
-            show_error(a, translate(get(group, "ValidateErrorTextID")));
+            SysObjErrorContainer::show(a, translate(get(group, "ValidateErrorTextID")));
             return false;
         }
     }
     for (const auto& item : get(a, "ObjectIDs")) {
-        auto* child = widget(id_of(obj) + display(item));
-        if (data(child).contains("Valid")) {
-            lv_obj_remove_local_style_prop(child, LV_STYLE_BORDER_WIDTH, 0);
-            lv_obj_remove_local_style_prop(child, LV_STYLE_BORDER_COLOR, 0);
-            style(child, str(attrs(child), "Style"));
+        auto* child = SysObjFactory::find(id() + display(item));
+        if (child && child->state().contains("Valid")) {
+            lv_obj_remove_local_style_prop(child->handle(), LV_STYLE_BORDER_WIDTH, 0);
+            lv_obj_remove_local_style_prop(child->handle(), LV_STYLE_BORDER_COLOR, 0);
+            child->applyStyle(str(child->attributes(), "Style"));
         }
     }
-    show_error(a, "");
+    SysObjErrorContainer::show(a, "");
+    return true;
+}
+
+bool SysObjFormfieldList::reset() {
+    const auto& a = attributes();
+    for (const auto& item : get(a, "ObjectIDs")) {
+        auto* child = require(id() + display(item), "reset target");
+        if (!child || !child->reset()) return false;
+    }
+    SysObjErrorContainer::show(a, "");
     return true;
 }
 }

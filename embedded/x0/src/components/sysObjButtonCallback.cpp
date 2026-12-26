@@ -1,34 +1,41 @@
 #include "sysObjButtonCallback.hpp"
-#include "sysObjButton.hpp"
 #include "sysObjList.hpp"
 
-namespace x0 {
-bool set_callback(const string& id, const string& owner, const string& function, const Json& arguments) {
-    auto* obj = widget(id);
-    if (!obj || type_of(obj) != "ButtonCallback") return fail("invalid callback button: " + id);
-    auto& config = data(obj);
+namespace x0::ui {
+namespace {
+const char* const kType = "ButtonCallback";
+}
+
+SysObjButtonCallback* SysObjButtonCallback::find(const std::string& id) {
+    auto* obj = SysObjFactory::find(id);
+    return obj && obj->type() == kType ? static_cast<SysObjButtonCallback*>(obj) : nullptr;
+}
+
+SysObjButtonCallback* SysObjButtonCallback::create(
+        lv_obj_t* parent, const std::string& id, const std::string& owner,
+        const std::string& function, const JsonMinimal& arguments, const std::string& text) {
+    if (!SysObjFactory::createOfType(parent, id, kType, kNull)) return nullptr;
+    auto* button = find(id);
+    if (!button) return nullptr;
+    button->setCallback(owner, function, arguments);
+    button->setText(text);
+    return button;
+}
+
+void SysObjButtonCallback::setCallback(const std::string& owner, const std::string& function,
+                                       const JsonMinimal& arguments) {
+    auto& config = state();
     config["Owner"] = owner;
     config["Function"] = function;
     config["Argument"] = arguments;
-    return true;
 }
 
-void callback_pressed(lv_event_t* event) {
-    auto* obj = target(event);
-    if (lv_obj_has_state(obj, LV_STATE_DISABLED)) return;
-    const auto& config = data(obj);
-    auto* owner = widget(str(config, "Owner"));
-    if (owner && type_of(owner) == "List")
-        navigate(owner, str(config, "Function"), number(config, "Argument"));
-    else emit("callback", id_of(obj), config);
-}
-
-lv_obj_t* callback_button(lv_obj_t* parent, const string& id, const string& owner,
-                          const string& function, int argument, const string& label) {
-    auto* obj = button(parent, id, "ButtonCallback", empty);
-    if (!obj) return nullptr;
-    set_callback(id, owner, function, argument);
-    lv_label_set_text(lv_obj_get_child(obj, 0), label.c_str());
-    return obj;
+void SysObjButtonCallback::onClick() {
+    if (isDisabled()) return;
+    const auto& config = state();
+    // Navigating renders the list again, which destroys its pagination buttons.
+    if (auto* list = SysObjList::find(str(config, "Owner")))
+        list->navigate(str(config, "Function"), number(config, "Argument"));
+    else emit("callback", id(), config);
 }
 }
