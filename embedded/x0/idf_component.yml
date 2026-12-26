@@ -1,0 +1,11 @@
+description: x0 metadata-driven LVGL widgets
+targets:
+  - esp32s3
+dependencies:
+  idf: ">=5.0"
+  lvgl/lvgl:
+    version: "^9.2.0"
+    public: true
+  johboh/nlohmann-json:
+    version: "^3.11.3"
+    public: true
