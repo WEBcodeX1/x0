@@ -1,49 +1,103 @@
-# github-action "test-runner"
-#
-# - triggered on label creation
-# - runs-on "ubuntu-latest" github action VM
-# - starts services (docker container)
-#   1. x0-app:latest from ghcr.io
-#   2. x0-db:latest from ghcr.io
-#   3. selenium-server-0 from docker hub
-# - runs
-#   1. x0-test-github:latest from ghcr.io (test executer)
-
 name: x0-test-runner
 permissions:
   contents: read
   packages: read
 
-# run only on current-release branch
 on:
   push:
     branches:
-      - current-release
+      - current-release-candidate
 
-# run jobs
 jobs:
+  build-images:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: x0
+
+      - name: Install Debian build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y devscripts debhelper
+
+      - name: Build Debian packages
+        working-directory: x0
+        run: |
+          # CI-only images must not contain deployment credentials or be used in production.
+          printf '%s\n' '{"installer":{"type":"x0"},"database":{"name":"x0","su_password":"ci-only","x0_password":"ci-only","repl_password":"ci-only"},"env_list":["default"],"vhosts":{"x0-app":{"apps":["x0"],"env":{"default":{"dns":{"hostname":"x0-app","domain":"x0.localnet"}}}}}}' > config/app-config.json
+          debuild -us -uc -b
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push images
+        shell: bash
+        env:
+          IMAGE_TAG: sha-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          version="$(dpkg-parsechangelog -l x0/debian/changelog -SVersion)"
+          version="${version#*:}"
+          cp x0/docker/apt-config/apt-sources.list x0/docker/tmp/apt-sources.list
+          printf "export PSQL_x0_PWD='ci-only'\n" > x0/docker/tmp/environment-app.sh
+          printf "export PSQL_x0_PWD='ci-only'\nexport PSQL_ROOT_PWD='ci-only'\n" > x0/docker/tmp/environment-db.sh
+
+          images=(x0-app x0-db x0-db-install x0-db-install-tpl x0-test x0-test-github x0-msg-server x0-static)
+          for image in "${images[@]}"; do
+            args=()
+            case "$image" in
+              x0-db) args+=(--build-arg "DB_DEB_FILE=x0-db_${version}_all.deb") ;;
+              x0-test-github) args+=(--build-arg "APP_DEB_FILE=x0-test_${version}_all.deb") ;;
+              x0-static) ;;
+              *) args+=(--build-arg "APP_DEB_FILE=${image}_${version}_all.deb") ;;
+            esac
+            docker build --progress=plain \
+              --label "org.opencontainers.image.source=${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}" \
+              "${args[@]}" -f "x0/docker/${image}.dockerfile" \
+              -t "ghcr.io/webcodex1/${image}:${IMAGE_TAG}" .
+          done
+          for image in "${images[@]}"; do
+            docker push "ghcr.io/webcodex1/${image}:${IMAGE_TAG}"
+          done
+
   # test runner job
   test-runner-job:
+    needs: build-images
     runs-on: ubuntu-latest
     name: test-runner
     container:
-      image: ghcr.io/webcodex1/x0-test-github:latest
+      image: ghcr.io/webcodex1/x0-test-github:sha-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
       credentials:
-        username: ${{ github.repository_owner }}
-        password: ${{ secrets.GHCR_PAT }}
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
 
     services:
       # x0-app apache/wsgi using hostname x0-app.x0.localnet
       x0-app.x0.localnet:
-        image: ghcr.io/webcodex1/x0-app:latest
+        image: ghcr.io/webcodex1/x0-app:sha-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+        credentials:
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
 
       # x0-db container using hostname mypostgres
       mypostgres:
-        image: ghcr.io/webcodex1/x0-db:latest
+        image: ghcr.io/webcodex1/x0-db:sha-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+        credentials:
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
 
       # selenium-server container using hostname selenium-server-0
       selenium-server-0:
         image: selenium/standalone-chrome:latest
+        options: --network-alias selenium-server-local
 
     # start tests inside test-container
     steps:
