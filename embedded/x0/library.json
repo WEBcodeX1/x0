@@ -1,0 +1,13 @@
+{
+  "name": "x0",
+  "version": "0.1.0",
+  "description": "Metadata-driven LVGL components for ESP32-S3",
+  "platforms": ["espressif32", "native"],
+  "dependencies": {
+    "lvgl/lvgl": "^9.2.0",
+    "nlohmann/json": "^3.11.3"
+  },
+  "build": {
+    "flags": ["-std=gnu++17"]
+  }
+}

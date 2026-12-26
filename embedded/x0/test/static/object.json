@@ -1,0 +1,16 @@
+{
+    "Name": {"Type":"FormfieldText","Attributes":{"ValidateRef":"DefaultAtoZ"}},
+    "Notes": {"Type":"FormfieldTextarea","Attributes":{"AutoUpdateOnChange":true,"Rows":2}},
+    "Hidden": {"Type":"FormfieldHidden","Attributes":{"Value":"original","KeyID":"tag"}},
+    "BirthDate": {"Type":"FormfieldText","Attributes":{"Type":"date"}},
+    "Dynamic": {"Type":"FormfieldDynPulldown","Attributes":{"ServiceURL":"/options"}},
+    "Callback": {"Type":"ButtonCallback","Attributes":{"TextID":"TXT.CUSTOM"}},
+    "Check": {"Type":"FormfieldCheckbox","Attributes":{
+        "OnChange":{"DisableOnValues":[true],"EnableOnValues":[false],"ObjectID":"FormName"}
+    }},
+    "Form": {"Type":"FormfieldList","Attributes":{"ObjectIDs":["Name","Check","Notes","Hidden","BirthDate"],"RowAfterElements":[2,3]}},
+    "Save": {"Type":"Button","Attributes":{
+        "TextID":"TXT.SAVE","OnClick":"/save","Validate":{"Formlists":["Form"]},
+        "OnResult":{"Action":"disable","DstObjectID":"Save"}
+    }}
+}
